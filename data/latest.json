@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-27-pm",
-  "slot": "evening",
-  "date": "2026-11-27",
-  "dateLabel": "Fri, Nov 27, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-11-28T01:21:12.539Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "SAP plans 10k AI job cuts, Anthropic CEO warns on junior roles, and ElevenLabs eyes $33B valuation.",
-  "storyCount": 11,
+  "id": "2026-11-28-am",
+  "slot": "morning",
+  "date": "2026-11-28",
+  "dateLabel": "Sat, Nov 28, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-11-28T18:52:47.760Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "A $6B bank collapse, AI software bugs, and venture capital moves dominating the weekend.",
+  "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
     "asOf": "Close, Nov 27",
@@ -46,24 +46,20 @@
     ]
   },
   "lead": {
-    "headline": "SAP Prepares to Cut 10,000 Jobs in AI Restructuring",
-    "body": "European software leader SAP is drawing up plans to cut at least 10,000 jobs as part of an effort to realign for artificial intelligence. If executed, the restructuring would affect roughly 9% of the company's global workforce.",
+    "headline": "Federal regulators shut down United Fidelity in the largest US bank failure in over two years",
+    "body": "Federal regulators shut down Indiana-based United Fidelity on Friday night, marking the biggest US bank failure since April 2024. First Citizens has stepped in to assume all of the failed lender's deposits.",
     "sources": [
       {
-        "name": "Euronews.com",
-        "url": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say"
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
       }
     ],
-    "why": "Tech giants are actively shifting capital from headcount to AI infrastructure. Understanding these operational pivots gives you clearer context when analyzing enterprise tech stocks.",
-    "kicker": "Tech & Restructuring",
+    "why": "Understanding how commercial banks fail and how assets get absorbed via FDIC receivership is vital case study material for your finance and corporate strategy classes.",
+    "kicker": "Banking + Regulation",
     "figures": [
       {
-        "value": "10,000",
-        "label": "Planned job cuts"
-      },
-      {
-        "value": "9%",
-        "label": "Of global workforce affected"
+        "value": "$6 billion",
+        "label": "total assets"
       }
     ]
   },
@@ -73,26 +69,15 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Greg Abel Drives Berkshire Hathaway to Record Highs",
-          "body": "Warren Buffett's successor, Greg Abel, has led Berkshire Hathaway to record stock highs. Nearly $163 billion, or 47% of its $346 billion equity portfolio, remains concentrated in three top stock bets.",
+          "headline": "Anthropic reports record-breaking $81 billion IPO filings with surprising pharmaceutical ambitions",
+          "body": "Anthropic's massive public offering reveals deep financial ties to the Gates Foundation for AI vaccine research and healthcare development. The capital injection highlights how AI giants are expanding far past software into biotech.",
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-successor-greg-abel-102602983.html"
+              "name": "Natural News",
+              "url": "https://www.naturalnews.com/2026-11-28-tracing-from-ais-ipo-to-vaccine-control.html"
             }
           ],
-          "why": "High portfolio concentration is a core value investing strategy. Watching how top asset managers maintain conviction helps you refine your own approach to equity research."
-        },
-        {
-          "headline": "China's 'National Team' Buying Spree Lifts Markets",
-          "body": "China's government signaled a expanded role for state-backed 'national team' funds in domestic markets. The announcement drove benchmark equity indexes to their strongest single-day gains in over two years.",
-          "sources": [
-            {
-              "name": "Bnn Bloomberg",
-              "url": "https://www.bnnbloomberg.ca/business/international/2026/11/27/what-is-chinas-national-team-and-can-it-stop-the-stock-market-slide/"
-            }
-          ],
-          "why": "State interventions can instantly alter market liquidity and trader sentiment. Tracking sovereign fund flows helps you evaluate emerging market investment risks."
+          "why": "This shows how top-tier tech companies leverage high valuations to fund heavy R&D in entirely new sectors, giving you a template for modern corporate diversification."
         }
       ]
     },
@@ -101,30 +86,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "ElevenLabs Targets $33 Billion Valuation as ARR Reaches $700 Million",
-          "body": "Voice AI startup ElevenLabs is holding early talks to raise capital at a $33 billion valuation. The London-based company's annual recurring revenue recently crossed $700 million.",
+          "headline": "GIGABYTE fires control center team after AI analysis uncovers hardware frame-pacing bugs",
+          "body": "GIGABYTE reportedly dismissed its software development team after AI-assisted reverse engineering revealed that its RGB module was causing performance issues on NVIDIA GPUs. The incident underscores how automated code analysis can instantly expose engineering flaws.",
           "sources": [
             {
-              "name": "Analytics India Magazine",
-              "url": "https://analyticsindiamag.com/ai-news/elevenlabs-targets-33-billion-valuation-in-fresh-funding-round-report"
+              "name": "Wccftech",
+              "url": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/"
             }
           ],
-          "why": "Fast-growing AI startups are scaling to public-market revenue levels in record time. Monitoring these valuation metrics helps you gauge private equity and venture capital benchmarks."
+          "why": "As a business student looking at tech operations, this highlights how AI is transforming internal quality control and accountability for software teams."
         },
         {
-          "headline": "McKinsey Report Highlights Tightening Enterprise AI Budgets",
-          "body": "A new McKinsey report shows corporate leaders are enforcing stricter spending controls on artificial intelligence. Companies are abandoning generic solutions for specialized, cheaper models to ensure better investment returns.",
+          "headline": "OpenAI escalates legal feud with Apple by filing trade secret theft countersuit",
+          "body": "OpenAI has officially filed a countersuit against Apple in California federal court, escalating their legal battle over alleged trade secret theft. The dispute intensifies the race for dominance in consumer artificial intelligence ecosystems.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/mckinsey-report-says-companies-refine-ai-budgets-as-costs-rise/tldr"
-            },
-            {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/business/ai-spending-comes-under-scrutiny-as-costs-surge-mckinsey-reveals-how-companies-can-maximise-returns"
+              "name": "The News International",
+              "url": "https://www.thenews.com.pk/latest/1425499-openai-countersues-apple-over-alleged-trade-secret-theft"
             }
           ],
-          "why": "Consultants are guiding enterprise clients through AI cost optimization. Knowing how companies measure tech ROI prepares you directly for strategy and tech consulting work."
+          "why": "Keep this intellectual property battle in mind for strategy discussions about how platform gatekeepers and AI pure-plays compete and litigate."
         }
       ]
     },
@@ -133,30 +114,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Anthropic CEO Warns AI Could Displace 80% of Junior Roles",
-          "body": "Anthropic chief executive Dario Amodei warned that artificial intelligence could eliminate up to 80% of entry-level jobs across consulting, finance, and law over the next five years.",
+          "headline": "McKinsey report reveals companies are tightening AI spending controls as operational costs surge",
+          "body": "A new McKinsey study highlights that businesses are reining in their tech budgets, adopting more efficient models, and optimizing spending to ensure better returns on AI. Companies are moving away from blanket investments toward targeted cost management.",
           "sources": [
             {
-              "name": "City A.M.",
-              "url": "https://www.cityam.com/anthropic-boss-warns-ai-could-wipe-out-80-per-cent-of-junior-city-jobs/"
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/mckinsey-report-says-companies-refine-ai-budgets-as-costs-rise/tldr"
             }
           ],
-          "why": "Analyst workloads are shifting fast. Combining strong domain knowledge in corporate finance with practical AI skills will help safeguard your future recruiting competitiveness."
+          "why": "When you enter consulting or corporate strategy, understanding how to tie AI investments to hard ROI rather than hype will be a core skill."
         },
         {
-          "headline": "LinkedIn CEO Points to Gen Z Advantage in AI Adoption",
-          "body": "Despite a tight labor market, LinkedIn CEO Daniel Shapero noted that companies favor Gen Z applicants who possess solid AI skills, relying on younger hires to help implement new technology.",
+          "headline": "LinkedIn CEO says Gen Z job-seekers hold an edge as firms look for AI fluency",
+          "body": "While entry-level white-collar hiring remains tough, LinkedIn CEO Daniel Shapero notes that companies are turning to younger candidates who naturally understand how to work alongside artificial intelligence. Organizations view digital natives as better equipped for AI adoption.",
           "sources": [
             {
               "name": "Firstpost",
               "url": "https://www.firstpost.com/vantage/linkedin-ceo-daniel-shapero-says-ai-savvy-gen-z-has-the-edge-in-frozen-job-market-vantage-vd2337486/"
-            },
-            {
-              "name": "NDTV Profit",
-              "url": "https://www.ndtvprofit.com/business/ai-is-replacing-entry-level-jobs-yet-gen-z-may-have-advantage-linkedin-ceo-explains-why-12374071"
             }
           ],
-          "why": "Firms expect incoming graduates to bring tech fluency to the team. Demonstrating practical AI projects on your resume can give you an edge in internship screens."
+          "why": "This is a direct playbook for positioning your own skillset and internship applications around practical AI tool mastery."
         }
       ]
     },
@@ -165,12 +142,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UCI Researchers Build Physics-Guided AI for Fluid Dynamics",
-          "body": "Researchers at UC Irvine developed a computational method that combines physical laws with artificial intelligence. The system reconstructs complete fluid flow patterns using noisy, incomplete medical scan data.",
+          "headline": "UC Irvine officially surpasses Disneyland to become Orange County's largest employer",
+          "body": "Following a significant workforce increase, UC Irvine has officially overtaken the Disneyland Resort to claim the title of Orange County's largest employer.",
           "sources": [
             {
-              "name": "Phys.org",
-              "url": "https://phys.org/news/2026-11-physics-ai-reconstructs-fluid-sparse.html"
+              "name": "wdwnt.com",
+              "url": "https://wdwnt.com/2026/11/disneyland-loses-top-title-as-orange-countys-largest-employer-in-todays-daily-recap-for-11-25-2026/"
             }
           ]
         }
@@ -181,16 +158,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Carlos Alcaraz Wins ATP Finals; ATP Approves Unified Commercial Arm",
-          "body": "Carlos Alcaraz claimed his maiden ATP Finals trophy in Turin, acknowledging his physiotherapist after battling mid-season injuries. Off the court, the ATP created 'ATP Ventures' to consolidate fragmented media, data, and sponsorship rights by 2028.",
+          "headline": "Over 150 players sign open letter calling proposed ATP doubles changes 'catastrophic'",
+          "body": "More than 150 current and former players have signed an open letter imploring the ATP to reconsider its controversial proposal to halve doubles draw sizes and prize money.",
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://www.cnbctv18.com/sports/atp-seeks-to-centralise-rights-to-boost-revenue-20043259.htm"
-            },
-            {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/sports/tennis/together-we-are-the-best-team-carlos-alcaraz-expresses-gratitude-to-physio-after-atp-finals-glory-article-156575943"
+              "name": "ABC (Australian Broadcasting Corporation)",
+              "url": "https://www.abc.net.au/listen/programs/best-of-abc-sport-podcast/summer-grandstand-paul-mcnamee-doubles-tennis-changes/107438380"
             }
           ]
         }
@@ -198,22 +171,22 @@
     }
   ],
   "term": {
-    "name": "Annual Recurring Revenue (ARR)",
-    "definition": "A key financial metric used by subscription-based software companies to measure predictable revenue expected over a full year. It excludes one-time fees and helps investors evaluate growth rates and enterprise valuations, as seen in ElevenLabs reaching $700 million in ARR while negotiating a $33 billion valuation.",
+    "name": "Patient Capital",
+    "definition": "Long-term investment money provided by investors who do not demand quick short-term returns or immediate liquidity. As highlighted in recent startup and family office reports, patient capital allows founders to focus on building foundational tech rather than rushing to hit quarterly milestones. It is the financial lifeblood for capital-intensive sectors like hardware, biotech, and deep tech.",
     "sources": [
       {
-        "name": "Analytics India Magazine",
-        "url": "https://analyticsindiamag.com/ai-news/elevenlabs-targets-33-billion-valuation-in-fresh-funding-round-report"
+        "name": "ThePrint",
+        "url": "https://theprint.in/india/family-offices-emerging-as-key-source-of-patient-capital-for-startups-ficci-report/3111182/"
       }
     ]
   },
   "serve": {
-    "headline": "Lute raises $20M for touch-trained robotics AI",
-    "body": "Warsaw robotics startup Lute secured $20 million in seed funding co-led by OTB Ventures and FORWARD.one. The company builds AI models for robots that learn through physical touch and tactile feedback.",
+    "headline": "Warsaw startup Lute raises $20M to build physical AI robots that learn from touch",
+    "body": "Physical AI startup Lute secured a seed round co-led by OTB Ventures and FORWARD.one to develop robot models trained on tactile feedback. Their touch-trained systems outperformed competitors in rigorous object-handling tests.",
     "questions": [
-      "How could tactile feedback improve how campus delivery robots navigate tight indoor spaces?",
-      "What advantages do hardware-software hybrid startups have when pitching seed funds versus pure software apps?",
-      "If physical touch data becomes an AI moat, how would you gather training data efficiently?"
+      "How would you price a B2B hardware subscription versus an upfront equipment purchase for a tactile robotics startup?",
+      "What customer acquisition channels make the most sense when selling physical automation to traditional manufacturing plants?",
+      "If you were advising Lute's founders, how would you pitch their competitive advantage against software-only AI startups?"
     ],
     "sources": [
       {
@@ -224,25 +197,25 @@
   },
   "emailItems": [
     {
-      "headline": "SAP plans 10,000 job cuts in AI shift.",
-      "blurb": "The German software giant aims to restructure nearly 9% of its global workforce."
+      "headline": "Regulators shut down United Fidelity",
+      "blurb": "First Citizens assumes deposits in the largest US bank failure in over two years."
     },
     {
-      "headline": "Anthropic CEO warns AI could disrupt 80% of junior roles.",
-      "blurb": "Entry-level consulting, finance, and legal positions face heavy automation pressure within five years."
+      "headline": "Anthropic files for record $81B IPO",
+      "blurb": "The massive public offering reveals surprising funding ties to biotech and vaccine research."
     },
     {
-      "headline": "ElevenLabs eyes $33 billion valuation on $700 million ARR.",
-      "blurb": "The voice AI startup is negotiating a massive new funding round as revenue accelerates."
+      "headline": "GIGABYTE fires team over AI bug find",
+      "blurb": "Automated code analysis revealed software issues causing frame-pacing drops on GPUs."
     },
     {
-      "headline": "McKinsey report finds corporate AI spending under scrutiny.",
-      "blurb": "Businesses are deploying specialized, cost-effective models to manage rising tech expenses."
+      "headline": "McKinsey warns on surging AI costs",
+      "blurb": "Firms are tightening spending controls and seeking better return on investment."
     },
     {
-      "headline": "Greg Abel leads Berkshire Hathaway to record highs.",
-      "blurb": "Buffett's successor has placed 47% of Berkshire's $346 billion equity portfolio into three top bets."
+      "headline": "LinkedIn CEO highlights Gen Z edge",
+      "blurb": "Companies navigating a tough job market are prioritizing candidates with AI fluency."
     }
   ],
-  "emailQuestion": "How could tactile feedback improve how campus delivery robots navigate tight indoor spaces?"
+  "emailQuestion": "How would you price a B2B hardware subscription versus an upfront equipment purchase for a tactile robotics startup?"
 }
