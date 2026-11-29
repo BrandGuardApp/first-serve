@@ -1,15 +1,15 @@
 {
-  "id": "2026-11-28-am",
-  "slot": "morning",
+  "id": "2026-11-28-pm",
+  "slot": "evening",
   "date": "2026-11-28",
   "dateLabel": "Sat, Nov 28, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-11-28T18:52:47.760Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "A $6B bank collapse, AI software bugs, and venture capital moves dominating the weekend.",
-  "storyCount": 10,
-  "readMinutes": 3,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-11-29T08:36:31.787Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "TSMC expands in Arizona, SpaceX plans orbital AI data centers, and campus recruiting gets more selective.",
+  "storyCount": 11,
+  "readMinutes": 4,
   "scoreboard": {
     "asOf": "Close, Nov 27",
     "rows": [
@@ -46,20 +46,24 @@
     ]
   },
   "lead": {
-    "headline": "Federal regulators shut down United Fidelity in the largest US bank failure in over two years",
-    "body": "Federal regulators shut down Indiana-based United Fidelity on Friday night, marking the biggest US bank failure since April 2024. First Citizens has stepped in to assume all of the failed lender's deposits.",
+    "headline": "TSMC breaks ground on massive Arizona semiconductor hub expansion",
+    "body": "President Donald Trump is traveling to Phoenix to break ground on Taiwan Semiconductor Manufacturing Co.'s latest factory expansion. The project is part of a $265 billion push to boost domestic chip production and ease supply chain bottlenecks across tech and automotive industries. Officials project the facility will create 21,000 jobs.",
     "sources": [
       {
-        "name": "CNN",
-        "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+        "name": "New York Post",
+        "url": "https://nypost.com/2026/11/28/business/trump-to-break-ground-on-massive-arizona-chip-plant-expansion-projected-to-generate-21000-jobs/"
       }
     ],
-    "why": "Understanding how commercial banks fail and how assets get absorbed via FDIC receivership is vital case study material for your finance and corporate strategy classes.",
-    "kicker": "Banking + Regulation",
+    "why": "Onshoring chip fabrication reshapes operations, logistics, and capital expenditure models you will analyze in Merage supply chain and finance courses.",
+    "kicker": "Hardware + Manufacturing",
     "figures": [
       {
-        "value": "$6 billion",
-        "label": "total assets"
+        "value": "$265B",
+        "label": "TSMC US push"
+      },
+      {
+        "value": "21,000",
+        "label": "Projected jobs"
       }
     ]
   },
@@ -69,15 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Anthropic reports record-breaking $81 billion IPO filings with surprising pharmaceutical ambitions",
-          "body": "Anthropic's massive public offering reveals deep financial ties to the Gates Foundation for AI vaccine research and healthcare development. The capital injection highlights how AI giants are expanding far past software into biotech.",
+          "headline": "Jensen Huang faces congressional hearings after White House ballroom donation",
+          "body": "Nvidia CEO Jensen Huang is set to testify before three House committees and the Senate Banking Committee regarding export controls and corporate governance. The scrutiny follows reports that Nvidia contributed $25 million to a White House ballroom project before Huang was restored as CEO on November 23.",
           "sources": [
             {
-              "name": "Natural News",
-              "url": "https://www.naturalnews.com/2026-11-28-tracing-from-ais-ipo-to-vaccine-control.html"
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/"
             }
           ],
-          "why": "This shows how top-tier tech companies leverage high valuations to fund heavy R&D in entirely new sectors, giving you a template for modern corporate diversification."
+          "why": "This shows how political ties and regulatory oversight can quickly alter risk profiles for dominant market leaders."
+        },
+        {
+          "headline": "Wall Street raises questions over Nvidia's circular data center financing",
+          "body": "Nvidia teamed up with six Wall Street firms to raise $500 billion for data centers, acquiring equity stakes while guaranteeing the resale value of its own chips. Financial analysts and regulators are warning that vendor guarantees can distort real market demand.",
+          "sources": [
+            {
+              "name": "The New Indian Express",
+              "url": "https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Nov/28/circular-logic-nvidia-and-echoes-of-enron"
+            }
+          ],
+          "why": "When evaluating company multiples for investing, check whether revenue comes from organic cash flows or vendor-backed financing structures."
         }
       ]
     },
@@ -86,26 +101,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "GIGABYTE fires control center team after AI analysis uncovers hardware frame-pacing bugs",
-          "body": "GIGABYTE reportedly dismissed its software development team after AI-assisted reverse engineering revealed that its RGB module was causing performance issues on NVIDIA GPUs. The incident underscores how automated code analysis can instantly expose engineering flaws.",
+          "headline": "SpaceX secures FCC approval for orbital AI data center satellites",
+          "body": "The Federal Communications Commission approved SpaceX to build a network of one million satellites for an orbital AI data center project named Starmind. The plan aims to bypass ground-level electricity and cooling limits by placing compute infrastructure directly into space.",
           "sources": [
             {
-              "name": "Wccftech",
-              "url": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/"
+              "name": "DW.com",
+              "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166"
             }
           ],
-          "why": "As a business student looking at tech operations, this highlights how AI is transforming internal quality control and accountability for software teams."
+          "why": "Energy access is the primary constraint holding back large models, making space-based infrastructure a serious theme for tech investors."
         },
         {
-          "headline": "OpenAI escalates legal feud with Apple by filing trade secret theft countersuit",
-          "body": "OpenAI has officially filed a countersuit against Apple in California federal court, escalating their legal battle over alleged trade secret theft. The dispute intensifies the race for dominance in consumer artificial intelligence ecosystems.",
+          "headline": "Advances in AI math research trigger digital encryption security concerns",
+          "body": "Recent breakthroughs by OpenAI and Anthropic in solving complex computing problems have sparked debate over whether AI could weaken standard digital encryption. While banking encryption remains unbroken today, institutions face pressure to prepare defensive upgrades against future mathematical exploits.",
           "sources": [
             {
-              "name": "The News International",
-              "url": "https://www.thenews.com.pk/latest/1425499-openai-countersues-apple-over-alleged-trade-secret-theft"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/world/us/ai-encryption-breakthrough-fears-could-openai-and-anthropic-expose-bank-transactions-private-emails-and-government-secrets-with-a-hidden-mathematical-discovery/articleshow/136249744.cms"
             }
           ],
-          "why": "Keep this intellectual property battle in mind for strategy discussions about how platform gatekeepers and AI pure-plays compete and litigate."
+          "why": "Enterprise risk and cybersecurity budgets will expand rapidly as financial firms prepare their systems for automated decryption tools."
         }
       ]
     },
@@ -114,26 +129,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey report reveals companies are tightening AI spending controls as operational costs surge",
-          "body": "A new McKinsey study highlights that businesses are reining in their tech budgets, adopting more efficient models, and optimizing spending to ensure better returns on AI. Companies are moving away from blanket investments toward targeted cost management.",
+          "headline": "Campus recruiters pivot to selective hiring and higher pay for specialized grads",
+          "body": "Companies are automating routine entry-level tasks with AI, leading campus recruiters to reduce junior headcount while offering higher compensation for specialized hires. Interviewers for the 2027 batch are placing greater weight on ethics, data regulations, and strategic judgment over standard technical tasks.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/mckinsey-report-says-companies-refine-ai-budgets-as-costs-rise/tldr"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html"
             }
           ],
-          "why": "When you enter consulting or corporate strategy, understanding how to tie AI investments to hard ROI rather than hype will be a core skill."
+          "why": "To stand out for consulting and analyst roles, focus on case interview problem solving and business judgment rather than basic spreadsheet tasks."
         },
         {
-          "headline": "LinkedIn CEO says Gen Z job-seekers hold an edge as firms look for AI fluency",
-          "body": "While entry-level white-collar hiring remains tough, LinkedIn CEO Daniel Shapero notes that companies are turning to younger candidates who naturally understand how to work alongside artificial intelligence. Organizations view digital natives as better equipped for AI adoption.",
+          "headline": "Deloitte study finds only 20% of firms turn AI investments into revenue growth",
+          "body": "A Deloitte report showed that while 74% of organizations adopted AI to expand revenue, only 20% have actually seen top-line growth. Meanwhile, 59% of technology professionals report burnout as companies race to implement tools without clear operational roadmaps.",
           "sources": [
             {
-              "name": "Firstpost",
-              "url": "https://www.firstpost.com/vantage/linkedin-ceo-daniel-shapero-says-ai-savvy-gen-z-has-the-edge-in-frozen-job-market-vantage-vd2337486/"
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/ai-race-human-weakness-technology-leadership"
             }
           ],
-          "why": "This is a direct playbook for positioning your own skillset and internship applications around practical AI tool mastery."
+          "why": "Consulting firms will win major client work by diagnosing why expensive enterprise AI rollouts fail to produce measurable financial returns."
         }
       ]
     },
@@ -142,12 +157,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine officially surpasses Disneyland to become Orange County's largest employer",
-          "body": "Following a significant workforce increase, UC Irvine has officially overtaken the Disneyland Resort to claim the title of Orange County's largest employer.",
+          "headline": "UC Irvine engineers use physics-guided AI to reconstruct heart blood flow",
+          "body": "Researchers at UC Irvine developed a computational method combining fundamental physics with AI to reconstruct fluid dynamics from sparse, noisy measurements. The approach enables physicians to map blood flow through the human heart with greater precision than standard medical imaging allows.",
           "sources": [
             {
-              "name": "wdwnt.com",
-              "url": "https://wdwnt.com/2026/11/disneyland-loses-top-title-as-orange-countys-largest-employer-in-todays-daily-recap-for-11-25-2026/"
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-11-physics-ai-reconstructs-fluid-sparse.html"
             }
           ]
         }
@@ -158,12 +173,16 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Over 150 players sign open letter calling proposed ATP doubles changes 'catastrophic'",
-          "body": "More than 150 current and former players have signed an open letter imploring the ATP to reconsider its controversial proposal to halve doubles draw sizes and prize money.",
+          "headline": "Elena Rybakina finishes 2026 as world No. 1 after two Grand Slam titles",
+          "body": "Elena Rybakina completed a dominant 2026 campaign by locking in the year-end world No. 1 ranking, becoming the first player from Kazakhstan to achieve the milestone. After winning the Australian Open and US Open this season, she is targeting Roland Garros to complete a career Grand Slam.",
           "sources": [
             {
-              "name": "ABC (Australian Broadcasting Corporation)",
-              "url": "https://www.abc.net.au/listen/programs/best-of-abc-sport-podcast/summer-grandstand-paul-mcnamee-doubles-tennis-changes/107438380"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/sports/tennis/the-year-rybakina-fulfilled-her-promise/articleshow/136253367.cms"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/11/28/tennis-rybakina-turns-focus-to-roland-garros-after-landmark-season"
             }
           ]
         }
@@ -171,51 +190,51 @@
     }
   ],
   "term": {
-    "name": "Patient Capital",
-    "definition": "Long-term investment money provided by investors who do not demand quick short-term returns or immediate liquidity. As highlighted in recent startup and family office reports, patient capital allows founders to focus on building foundational tech rather than rushing to hit quarterly milestones. It is the financial lifeblood for capital-intensive sectors like hardware, biotech, and deep tech.",
+    "name": "Expense Ratio",
+    "definition": "The annual percentage fee that mutual funds and ETFs deduct from your balance to cover operating and management costs. Direct plans feature lower expense ratios because they eliminate distributor commissions, leaving more of your capital invested to compound over time. Regular plans charge higher expense ratios in exchange for broker guidance and financial advising.",
     "sources": [
       {
-        "name": "ThePrint",
-        "url": "https://theprint.in/india/family-offices-emerging-as-key-source-of-patient-capital-for-startups-ficci-report/3111182/"
+        "name": "Livemint",
+        "url": "https://www.livemint.com/money/personal-finance/direct-vs-regular-mutual-funds-sips-through-distributors-stay-invested-longer-but-do-higher-costs-eat-into-returns-11795800153602.html"
       }
     ]
   },
   "serve": {
-    "headline": "Warsaw startup Lute raises $20M to build physical AI robots that learn from touch",
-    "body": "Physical AI startup Lute secured a seed round co-led by OTB Ventures and FORWARD.one to develop robot models trained on tactile feedback. Their touch-trained systems outperformed competitors in rigorous object-handling tests.",
+    "headline": "Bariflo Cybernetics secures ₹2 crore for industrial water tech",
+    "body": "Bariflo Cybernetics closed a ₹2 crore milestone-based funding round to expand its deep-tech water management systems. The Indian startup builds robotics and automation for industrial water sustainability and aims to reach $2 million in revenue over the next year.",
     "questions": [
-      "How would you price a B2B hardware subscription versus an upfront equipment purchase for a tactile robotics startup?",
-      "What customer acquisition channels make the most sense when selling physical automation to traditional manufacturing plants?",
-      "If you were advising Lute's founders, how would you pitch their competitive advantage against software-only AI startups?"
+      "How could campus facilities at UC Irvine use automated robotics to cut industrial water waste?",
+      "What recurring revenue model would help a hardware startup scale beyond one-off equipment installations?",
+      "If you were pitching an environmental robotics seed round, what key unit economics would venture capitalists ask for first?"
     ],
     "sources": [
       {
-        "name": "TNW",
-        "url": "https://thenextweb.com/news/lute-20m-seed-robots-touch-physical-ai"
+        "name": "THE WEEK",
+        "url": "https://www.theweek.in/news/biz-tech/2026/11/28/deep-tech-startup-water-sustainability.html"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Regulators shut down United Fidelity",
-      "blurb": "First Citizens assumes deposits in the largest US bank failure in over two years."
+      "headline": "TSMC breaks ground on a massive Arizona chip plant expansion.",
+      "blurb": "The $265 billion initiative aims to create 21,000 domestic jobs and relieve semiconductor supply chains."
     },
     {
-      "headline": "Anthropic files for record $81B IPO",
-      "blurb": "The massive public offering reveals surprising funding ties to biotech and vaccine research."
+      "headline": "Jensen Huang faces four congressional panels over trade controls and White House ties.",
+      "blurb": "Nvidia's restored CEO faces scrutiny following a $25 million ballroom project donation."
     },
     {
-      "headline": "GIGABYTE fires team over AI bug find",
-      "blurb": "Automated code analysis revealed software issues causing frame-pacing drops on GPUs."
+      "headline": "SpaceX won FCC approval for one million orbital AI data center satellites.",
+      "blurb": "The Starmind venture attempts to solve ground-based power bottlenecks by computing in space."
     },
     {
-      "headline": "McKinsey warns on surging AI costs",
-      "blurb": "Firms are tightening spending controls and seeking better return on investment."
+      "headline": "Campus recruiters cut junior headcount while raising compensation for elite talent.",
+      "blurb": "Firms are filtering candidates on ethics and strategic judgment as AI automates routine entry-level tasks."
     },
     {
-      "headline": "LinkedIn CEO highlights Gen Z edge",
-      "blurb": "Companies navigating a tough job market are prioritizing candidates with AI fluency."
+      "headline": "Elena Rybakina locked up the year-end world No. 1 ranking after two major titles.",
+      "blurb": "Her Australian Open and US Open victories put her one French Open away from a career Grand Slam."
     }
   ],
-  "emailQuestion": "How would you price a B2B hardware subscription versus an upfront equipment purchase for a tactile robotics startup?"
+  "emailQuestion": "How could campus facilities at UC Irvine use automated robotics to cut industrial water waste?"
 }
