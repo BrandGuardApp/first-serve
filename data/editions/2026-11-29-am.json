@@ -1,0 +1,246 @@
+{
+  "id": "2026-11-29-am",
+  "slot": "morning",
+  "date": "2026-11-29",
+  "dateLabel": "Sun, Nov 29, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-11-29T17:41:19.929Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Black Friday breaks online records, TSMC expands in Arizona, and FIIs return to Indian equities.",
+  "storyCount": 12,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Nov 27",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "+1.60%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,130",
+        "change": "+2.31%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,775",
+        "change": "+1.18%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.94%",
+        "change": "+9 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,669",
+        "change": "+2.91%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Black Friday online sales hit $13.1 billion, topping Adobe forecasts",
+    "body": "Online spending on Black Friday reached $13.1 billion, marking an 11% increase from last year. Shoppers headed online to chase holiday deals despite ongoing inflation and pressure on household budgets, pushing totals past Adobe Analytics' projections.",
+    "sources": [
+      {
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
+      }
+    ],
+    "why": "Understanding consumer spending resilience helps you analyze retail demand and pricing power in your finance and marketing classes.",
+    "kicker": "Business + Consumer Spending",
+    "figures": [
+      {
+        "value": "$13.1B",
+        "label": "Black Friday online sales"
+      },
+      {
+        "value": "11%",
+        "label": "increase from last year"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Foreign investors pump ₹1.43 lakh crore into Indian markets in November",
+          "body": "Foreign institutional investors made a record comeback to Indian equities, recovering nearly 50% of the money withdrawn over the prior 10 months. The inflows arrived amid strong earnings and a shifting global tech landscape.",
+          "sources": [
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/fiis-make-record-comeback-with-143-lakh-crore-inflows-nearly-50-of-money-withdrawn-in-10-months-returns-in-november"
+            }
+          ],
+          "why": "This massive capital rotation gives you a clear data point for tracking emerging market liquidity and cross-border portfolio flows."
+        },
+        {
+          "headline": "Wall Street banks near $400 million settlement in bond price-fixing case",
+          "body": "Major Wall Street banks are close to settling a federal class-action lawsuit for more than $400 million. The municipalities involved had accused institutions like JPMorgan Chase, Morgan Stanley, and Goldman Sachs of price-fixing in the municipal bond market.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/wall-street-banks-to-pay-400m-to-settle-price-fixing-lawsuit/story"
+            }
+          ],
+          "why": "It is a vital case study in market manipulation and regulatory compliance that you will likely discuss in corporate finance or ethics modules."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Trump to break ground on TSMC's Arizona expansion",
+          "body": "Donald Trump will travel to Phoenix to break ground on the fifth phase of TSMC's semiconductor hub. The project is part of a larger push to expand domestic chip manufacturing capacity as demand driven by artificial intelligence surges.",
+          "sources": [
+            {
+              "name": "Republic World",
+              "url": "https://www.republicworld.com/world-news/trump-to-break-ground-on-tsmcs-arizona-expansion-expected-to-generate-21000-jobs-2026-11-29-142111"
+            }
+          ],
+          "why": "Semiconductor supply chains dictate the hardware costs for every software and AI startup you might want to build or invest in."
+        },
+        {
+          "headline": "Binance expands stock trading to include over 1,000 Hong Kong equities",
+          "body": "Binance is pushing further into traditional finance by allowing users to trade Hong Kong-listed stocks and exchange-traded funds using USDC stablecoins starting December 1.",
+          "sources": [
+            {
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance-12391345"
+            }
+          ],
+          "why": "This convergence of crypto infrastructure and traditional equities represents a major shift in fintech product design."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Campus interviews get tougher as hiring narrows for entry-level roles",
+          "body": "As artificial intelligence automates routine entry-level tasks, campus recruiters are offering higher pay packages while hiring fewer candidates. Companies are testing applicants more rigorously on data rules, ethics, and global industry shifts.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html"
+            }
+          ],
+          "why": "You need to build specialized data and AI skills early to stand out in a much more selective Merage recruitment cycle."
+        },
+        {
+          "headline": "LinkedIn CEO says AI-savvy Gen Z has an edge in a frozen job market",
+          "body": "LinkedIn CEO Daniel Shapero notes that while the entry-level job market remains tight, younger job seekers benefit because companies specifically look for talent well-versed in artificial intelligence to help drive internal adoption.",
+          "sources": [
+            {
+              "name": "Firstpost",
+              "url": "https://www.firstpost.com/vantage/linkedin-ceo-daniel-shapero-says-ai-savvy-gen-z-has-the-edge-in-frozen-job-market-vantage-vd2337486/"
+            }
+          ],
+          "why": "Highlighting practical AI tools on your resume can become your primary differentiator for upcoming summer internships."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball edges Seattle in overtime thriller",
+          "body": "Nils Cooper scored 18 points and Olivier Rioux added a double-double as the UC Irvine men's basketball team snapped a three-game losing streak with an 83-80 road victory over Seattle University.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/11/28/uc-irvine-men-edge-seattle-in-overtime-thriller/"
+            }
+          ]
+        },
+        {
+          "headline": "UC Irvine surpasses Disneyland to become Orange County's largest employer",
+          "body": "Following a significant workforce increase, the University of California, Irvine has officially overtaken the Disneyland Resort to become the largest employer in Orange County.",
+          "sources": [
+            {
+              "name": "wdwnt.com",
+              "url": "https://wdwnt.com/2026/11/disneyland-loses-top-title-as-orange-countys-largest-employer-in-todays-daily-recap-for-11-25-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Elena Rybakina reflects on historic 2026 season as world No. 1",
+          "body": "Following a dominant campaign featuring Australian Open and US Open titles, Elena Rybakina has set her sights on a French Open title in 2027 to complete a career Grand Slam after finishing the year as world No. 1.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/11/28/tennis-rybakina-turns-focus-to-roland-garros-after-landmark-season"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Correction",
+    "definition": "A market correction occurs when a major stock index drops by 10% or more from its recent all-time high. Recent volatility in tech and broader markets has pushed major indexes into this territory. For investors, corrections are often viewed as a normal cooling-off period rather than a full bear market.",
+    "sources": [
+      {
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Bariflo Cybernetics secured ₹2 crore in milestone-based funding",
+    "body": "The Indian deep-tech startup focuses on industrial water sustainability solutions and aims to generate at least $2 million in revenue over the next year. The fresh capital will help scale its operations.",
+    "questions": [
+      "How can deep-tech startups build strong recurring revenue models when dealing with long industrial sales cycles?",
+      "What pricing strategy works best for B2B sustainability solutions where clients care deeply about upfront capital costs?",
+      "If you were pitching this water-tech startup to an accelerator, what metric would you highlight first?"
+    ],
+    "sources": [
+      {
+        "name": "THE WEEK",
+        "url": "https://www.theweek.in/news/biz-tech/2026/11/28/deep-tech-startup-water-sustainability.html"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Black Friday online sales hit $13.1 billion",
+      "blurb": "Shoppers drove spending up 11% despite persistent inflation."
+    },
+    {
+      "headline": "Foreign institutional investors inject ₹1.43 lakh crore",
+      "blurb": "Indian markets recover nearly half of earlier 10-month outflows in November."
+    },
+    {
+      "headline": "Wall Street banks near $400M bond settlement",
+      "blurb": "A major municipal bond price-fixing class action is close to resolving."
+    },
+    {
+      "headline": "TSMC breaks ground on Arizona expansion",
+      "blurb": "The fifth phase of the chip hub scales domestic manufacturing."
+    },
+    {
+      "headline": "Binance adds Hong Kong stock trading",
+      "blurb": "The crypto exchange expands into traditional equities using USDC."
+    }
+  ],
+  "emailQuestion": "How can deep-tech startups build strong recurring revenue models when dealing with long industrial sales cycles?"
+}
