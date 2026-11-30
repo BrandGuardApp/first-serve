@@ -1,0 +1,252 @@
+{
+  "id": "2026-11-29-pm",
+  "slot": "evening",
+  "date": "2026-11-29",
+  "dateLabel": "Sun, Nov 29, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-11-30T07:51:57.478Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Wall Street caps off its rebound, FPIs pour billions into India, and crypto tokens take a hit.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Nov 27",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "+1.60%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,130",
+        "change": "+2.31%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,775",
+        "change": "+1.18%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.94%",
+        "change": "+9 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,684",
+        "change": "+0.41%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Wall Street caps off its rebound as investors return to the AI aisle",
+    "body": "Traders finished a volatile week with a solid rally, driven by a strong rebound in AI-linked chip stocks and upbeat market sentiment. Wall Street booked its best week in over a year following a sharp pullback earlier in the month. Meanwhile, foreign investors pumped a record ₹1.54 lakh crore into Indian equities in November, setting a new monthly high.",
+    "sources": [
+      {
+        "name": "ABC (Australian Broadcasting Corporation)",
+        "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+      },
+      {
+        "name": "Markets Insider",
+        "url": "https://markets.businessinsider.com/news/stocks/market-currents-shopping-the-dip-1036807129"
+      },
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+      }
+    ],
+    "why": "Understanding how macro market sentiment and foreign portfolio flows react to sector corrections helps you spot broader capital allocation trends for your finance classes.",
+    "kicker": "Markets & AI",
+    "figures": [
+      {
+        "value": "₹1.54L Cr",
+        "label": "FPI equity inflow in November"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Crypto startup token tied to the Trump family drops sharply",
+          "body": "The WLFI token from World Liberty Financial saw a steep overnight decline, falling more than 90% from its all-time high. The drop highlights ongoing volatility in digital asset markets.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+            }
+          ],
+          "why": "Token price collapses offer a clear look at liquidity risks and speculative bubbles in digital assets, which is vital for understanding startup valuations."
+        },
+        {
+          "headline": "Tata Sons prepares for high-stakes board meeting on IPO and leadership",
+          "body": "The Tata Sons board meets to discuss contentious issues including a potential stock market listing, leadership reappointments, and liquidity arrangements. The talks come amid internal shareholder disputes.",
+          "sources": [
+            {
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/business/chandras-reappointment-ipo-plans-funding-needs-tata-sons-three-point-agenda-for-nov-30-board-meet-12393543"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html"
+            }
+          ],
+          "why": "Large-scale conglomerate governance and potential public offerings give you a textbook case study in corporate restructuring and shareholder rights."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Google pauses data center construction projects in Belgium and Virginia",
+          "body": "Google halted work on its Farciennes site in Belgium after a permit was revoked, just days after a Virginia judge ordered construction to stop at another campus. Both regions are dealing with local policy hurdles.",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
+            }
+          ],
+          "why": "Physical infrastructure constraints can bottleneck tech expansion, affecting capital expenditure forecasts for major tech firms you might analyze."
+        },
+        {
+          "headline": "OpenAI code hints at deeper Android integration for ChatGPT",
+          "body": "Newly discovered code strings in the latest Android app indicate that OpenAI may soon allow ChatGPT to read contacts, make phone calls, and control music playback.",
+          "sources": [
+            {
+              "name": "ANI (Asian News International)",
+              "url": "https://www.aninews.in/news/tech/internet/chatgpt-may-soon-read-contacts-make-calls-and-control-music-on-android20261130005951/"
+            }
+          ],
+          "why": "Expanding assistant capabilities onto mobile operating systems shows how AI tools are fighting for native device dominance against established tech giants."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "AI skills command salary premiums for fresh graduates",
+          "body": "While general fresher recruitment remains cautious, graduates with practical artificial intelligence and machine learning skills are commanding salary premiums of 30% to 60%. Some specialized tracks are seeing packages several times higher than typical entry-level pay.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms"
+            }
+          ],
+          "why": "Building technical AI competency alongside your business degree creates an immediate competitive advantage in a tight job market."
+        },
+        {
+          "headline": "LinkedIn CEO says AI fluency gives Gen Z an edge",
+          "body": "LinkedIn CEO Daniel Shapero notes that although the entry-level job market faces challenges, young professionals well-versed in artificial intelligence are finding unique opportunities as companies look to upgrade their tech capabilities.",
+          "sources": [
+            {
+              "name": "Firstpost",
+              "url": "https://www.firstpost.com/vantage/linkedin-ceo-daniel-shapero-says-ai-savvy-gen-z-has-the-edge-in-frozen-job-market-vantage-vd2337486/"
+            }
+          ],
+          "why": "Leveraging your digital native status can help you carve out consulting or tech internships that traditional business majors might miss."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball edges Seattle in overtime thriller",
+          "body": "Nils Cooper scored 18 points, Olivier Rioux added a double-double, and Jovan Jester Jr. delivered a key defensive play as the Anteaters secured an 83-80 road victory in overtime to snap a three-game losing streak.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/11/28/uc-irvine-men-edge-seattle-in-overtime-thriller/"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/11/cooper-and-uc-irvine-win-83-80-in-ot-against-seattle-u/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Elena Rybakina looks toward French Open after historic season",
+          "body": "After becoming the first player from Kazakhstan to finish the tennis season as world number one following multiple Grand Slam titles, Elena Rybakina has set her sights on capturing a maiden Roland Garros crown.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/sports/tennis/the-year-rybakina-fulfilled-her-promise/articleshow/136253367.cms"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/11/28/tennis-rybakina-turns-focus-to-roland-garros-after-landmark-season"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Foreign Portfolio Investment (FPI)",
+    "definition": "Foreign Portfolio Investment involves an investor purchasing securities, such as equities or bonds, in another country. Unlike direct investment, FPI does not give the investor active control over a business enterprise. As seen in India this November, massive FPI inflows can trigger rapid market rebounds when global investors shift capital across borders.",
+    "sources": [
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "World Liberty Financial launched a crypto token that recently dropped 90% from its peak",
+    "body": "Co-founded by the Trump family, the decentralized finance startup issued the WLFI token, which suffered a steep 50% drop overnight amid wider market shifts. The project operates in the volatile crypto and tokenomics sector.",
+    "questions": [
+      "How would you value a token that lacks traditional revenue streams?",
+      "What governance structures could protect retail investors from sudden liquidity crunches?",
+      "How does political association impact a startup's consumer trust and fundraising?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Wall Street caps off its rebound as investors return to the AI aisle",
+      "blurb": "Traders finished a volatile week with a solid rally, driven by a strong rebound in AI-linked chip stocks."
+    },
+    {
+      "headline": "Crypto startup token tied to the Trump family drops sharply",
+      "blurb": "The WLFI token saw a steep decline, falling more than 90% from its all-time high."
+    },
+    {
+      "headline": "Tata Sons prepares for high-stakes board meeting on IPO",
+      "blurb": "The board meets to discuss a potential stock model listing and leadership reappointments."
+    },
+    {
+      "headline": "Google pauses data center construction projects in Belgium and Virginia",
+      "blurb": "Permit revocations and local court rulings have temporarily halted Google's infrastructure builds."
+    },
+    {
+      "headline": "AI skills command salary premiums for fresh graduates",
+      "blurb": "Candidates with practical AI and machine learning skills are commanding packages 30% to 60% higher than typical entry-level pay."
+    }
+  ],
+  "emailQuestion": "How would you value a token that lacks traditional revenue streams?"
+}

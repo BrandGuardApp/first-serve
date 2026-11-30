@@ -1,15 +1,15 @@
 {
-  "id": "2026-11-29-am",
-  "slot": "morning",
+  "id": "2026-11-29-pm",
+  "slot": "evening",
   "date": "2026-11-29",
   "dateLabel": "Sun, Nov 29, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-11-29T17:41:19.929Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Black Friday breaks online records, TSMC expands in Arizona, and FIIs return to Indian equities.",
-  "storyCount": 12,
-  "readMinutes": 4,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-11-30T07:51:57.478Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Wall Street caps off its rebound, FPIs pour billions into India, and crypto tokens take a hit.",
+  "storyCount": 11,
+  "readMinutes": 3,
   "scoreboard": {
     "asOf": "Close, Nov 27",
     "rows": [
@@ -39,31 +39,35 @@
       },
       {
         "name": "Gold",
-        "value": "$3,669",
-        "change": "+2.91%",
+        "value": "$3,684",
+        "change": "+0.41%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Black Friday online sales hit $13.1 billion, topping Adobe forecasts",
-    "body": "Online spending on Black Friday reached $13.1 billion, marking an 11% increase from last year. Shoppers headed online to chase holiday deals despite ongoing inflation and pressure on household budgets, pushing totals past Adobe Analytics' projections.",
+    "headline": "Wall Street caps off its rebound as investors return to the AI aisle",
+    "body": "Traders finished a volatile week with a solid rally, driven by a strong rebound in AI-linked chip stocks and upbeat market sentiment. Wall Street booked its best week in over a year following a sharp pullback earlier in the month. Meanwhile, foreign investors pumped a record ₹1.54 lakh crore into Indian equities in November, setting a new monthly high.",
     "sources": [
       {
-        "name": "Fox Business",
-        "url": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
-      }
-    ],
-    "why": "Understanding consumer spending resilience helps you analyze retail demand and pricing power in your finance and marketing classes.",
-    "kicker": "Business + Consumer Spending",
-    "figures": [
-      {
-        "value": "$13.1B",
-        "label": "Black Friday online sales"
+        "name": "ABC (Australian Broadcasting Corporation)",
+        "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
       },
       {
-        "value": "11%",
-        "label": "increase from last year"
+        "name": "Markets Insider",
+        "url": "https://markets.businessinsider.com/news/stocks/market-currents-shopping-the-dip-1036807129"
+      },
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+      }
+    ],
+    "why": "Understanding how macro market sentiment and foreign portfolio flows react to sector corrections helps you spot broader capital allocation trends for your finance classes.",
+    "kicker": "Markets & AI",
+    "figures": [
+      {
+        "value": "₹1.54L Cr",
+        "label": "FPI equity inflow in November"
       }
     ]
   },
@@ -73,26 +77,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Foreign investors pump ₹1.43 lakh crore into Indian markets in November",
-          "body": "Foreign institutional investors made a record comeback to Indian equities, recovering nearly 50% of the money withdrawn over the prior 10 months. The inflows arrived amid strong earnings and a shifting global tech landscape.",
+          "headline": "Crypto startup token tied to the Trump family drops sharply",
+          "body": "The WLFI token from World Liberty Financial saw a steep overnight decline, falling more than 90% from its all-time high. The drop highlights ongoing volatility in digital asset markets.",
           "sources": [
             {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/business/fiis-make-record-comeback-with-143-lakh-crore-inflows-nearly-50-of-money-withdrawn-in-10-months-returns-in-november"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
             }
           ],
-          "why": "This massive capital rotation gives you a clear data point for tracking emerging market liquidity and cross-border portfolio flows."
+          "why": "Token price collapses offer a clear look at liquidity risks and speculative bubbles in digital assets, which is vital for understanding startup valuations."
         },
         {
-          "headline": "Wall Street banks near $400 million settlement in bond price-fixing case",
-          "body": "Major Wall Street banks are close to settling a federal class-action lawsuit for more than $400 million. The municipalities involved had accused institutions like JPMorgan Chase, Morgan Stanley, and Goldman Sachs of price-fixing in the municipal bond market.",
+          "headline": "Tata Sons prepares for high-stakes board meeting on IPO and leadership",
+          "body": "The Tata Sons board meets to discuss contentious issues including a potential stock market listing, leadership reappointments, and liquidity arrangements. The talks come amid internal shareholder disputes.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/wall-street-banks-to-pay-400m-to-settle-price-fixing-lawsuit/story"
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/business/chandras-reappointment-ipo-plans-funding-needs-tata-sons-three-point-agenda-for-nov-30-board-meet-12393543"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html"
             }
           ],
-          "why": "It is a vital case study in market manipulation and regulatory compliance that you will likely discuss in corporate finance or ethics modules."
+          "why": "Large-scale conglomerate governance and potential public offerings give you a textbook case study in corporate restructuring and shareholder rights."
         }
       ]
     },
@@ -101,26 +109,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Trump to break ground on TSMC's Arizona expansion",
-          "body": "Donald Trump will travel to Phoenix to break ground on the fifth phase of TSMC's semiconductor hub. The project is part of a larger push to expand domestic chip manufacturing capacity as demand driven by artificial intelligence surges.",
+          "headline": "Google pauses data center construction projects in Belgium and Virginia",
+          "body": "Google halted work on its Farciennes site in Belgium after a permit was revoked, just days after a Virginia judge ordered construction to stop at another campus. Both regions are dealing with local policy hurdles.",
           "sources": [
             {
-              "name": "Republic World",
-              "url": "https://www.republicworld.com/world-news/trump-to-break-ground-on-tsmcs-arizona-expansion-expected-to-generate-21000-jobs-2026-11-29-142111"
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
             }
           ],
-          "why": "Semiconductor supply chains dictate the hardware costs for every software and AI startup you might want to build or invest in."
+          "why": "Physical infrastructure constraints can bottleneck tech expansion, affecting capital expenditure forecasts for major tech firms you might analyze."
         },
         {
-          "headline": "Binance expands stock trading to include over 1,000 Hong Kong equities",
-          "body": "Binance is pushing further into traditional finance by allowing users to trade Hong Kong-listed stocks and exchange-traded funds using USDC stablecoins starting December 1.",
+          "headline": "OpenAI code hints at deeper Android integration for ChatGPT",
+          "body": "Newly discovered code strings in the latest Android app indicate that OpenAI may soon allow ChatGPT to read contacts, make phone calls, and control music playback.",
           "sources": [
             {
-              "name": "NDTV Profit",
-              "url": "https://www.ndtvprofit.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance-12391345"
+              "name": "ANI (Asian News International)",
+              "url": "https://www.aninews.in/news/tech/internet/chatgpt-may-soon-read-contacts-make-calls-and-control-music-on-android20261130005951/"
             }
           ],
-          "why": "This convergence of crypto infrastructure and traditional equities represents a major shift in fintech product design."
+          "why": "Expanding assistant capabilities onto mobile operating systems shows how AI tools are fighting for native device dominance against established tech giants."
         }
       ]
     },
@@ -129,26 +137,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Campus interviews get tougher as hiring narrows for entry-level roles",
-          "body": "As artificial intelligence automates routine entry-level tasks, campus recruiters are offering higher pay packages while hiring fewer candidates. Companies are testing applicants more rigorously on data rules, ethics, and global industry shifts.",
+          "headline": "AI skills command salary premiums for fresh graduates",
+          "body": "While general fresher recruitment remains cautious, graduates with practical artificial intelligence and machine learning skills are commanding salary premiums of 30% to 60%. Some specialized tracks are seeing packages several times higher than typical entry-level pay.",
           "sources": [
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms"
             }
           ],
-          "why": "You need to build specialized data and AI skills early to stand out in a much more selective Merage recruitment cycle."
+          "why": "Building technical AI competency alongside your business degree creates an immediate competitive advantage in a tight job market."
         },
         {
-          "headline": "LinkedIn CEO says AI-savvy Gen Z has an edge in a frozen job market",
-          "body": "LinkedIn CEO Daniel Shapero notes that while the entry-level job market remains tight, younger job seekers benefit because companies specifically look for talent well-versed in artificial intelligence to help drive internal adoption.",
+          "headline": "LinkedIn CEO says AI fluency gives Gen Z an edge",
+          "body": "LinkedIn CEO Daniel Shapero notes that although the entry-level job market faces challenges, young professionals well-versed in artificial intelligence are finding unique opportunities as companies look to upgrade their tech capabilities.",
           "sources": [
             {
               "name": "Firstpost",
               "url": "https://www.firstpost.com/vantage/linkedin-ceo-daniel-shapero-says-ai-savvy-gen-z-has-the-edge-in-frozen-job-market-vantage-vd2337486/"
             }
           ],
-          "why": "Highlighting practical AI tools on your resume can become your primary differentiator for upcoming summer internships."
+          "why": "Leveraging your digital native status can help you carve out consulting or tech internships that traditional business majors might miss."
         }
       ]
     },
@@ -158,21 +166,15 @@
       "stories": [
         {
           "headline": "UC Irvine men's basketball edges Seattle in overtime thriller",
-          "body": "Nils Cooper scored 18 points and Olivier Rioux added a double-double as the UC Irvine men's basketball team snapped a three-game losing streak with an 83-80 road victory over Seattle University.",
+          "body": "Nils Cooper scored 18 points, Olivier Rioux added a double-double, and Jovan Jester Jr. delivered a key defensive play as the Anteaters secured an 83-80 road victory in overtime to snap a three-game losing streak.",
           "sources": [
             {
               "name": "Santa Ana Orange County Register",
               "url": "https://www.ocregister.com/2026/11/28/uc-irvine-men-edge-seattle-in-overtime-thriller/"
-            }
-          ]
-        },
-        {
-          "headline": "UC Irvine surpasses Disneyland to become Orange County's largest employer",
-          "body": "Following a significant workforce increase, the University of California, Irvine has officially overtaken the Disneyland Resort to become the largest employer in Orange County.",
-          "sources": [
+            },
             {
-              "name": "wdwnt.com",
-              "url": "https://wdwnt.com/2026/11/disneyland-loses-top-title-as-orange-countys-largest-employer-in-todays-daily-recap-for-11-25-2026/"
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/11/cooper-and-uc-irvine-win-83-80-in-ot-against-seattle-u/"
             }
           ]
         }
@@ -183,9 +185,13 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Elena Rybakina reflects on historic 2026 season as world No. 1",
-          "body": "Following a dominant campaign featuring Australian Open and US Open titles, Elena Rybakina has set her sights on a French Open title in 2027 to complete a career Grand Slam after finishing the year as world No. 1.",
+          "headline": "Elena Rybakina looks toward French Open after historic season",
+          "body": "After becoming the first player from Kazakhstan to finish the tennis season as world number one following multiple Grand Slam titles, Elena Rybakina has set her sights on capturing a maiden Roland Garros crown.",
           "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/sports/tennis/the-year-rybakina-fulfilled-her-promise/articleshow/136253367.cms"
+            },
             {
               "name": "The Star",
               "url": "https://www.thestar.com.my/sport/tennis/2026/11/28/tennis-rybakina-turns-focus-to-roland-garros-after-landmark-season"
@@ -196,51 +202,51 @@
     }
   ],
   "term": {
-    "name": "Correction",
-    "definition": "A market correction occurs when a major stock index drops by 10% or more from its recent all-time high. Recent volatility in tech and broader markets has pushed major indexes into this territory. For investors, corrections are often viewed as a normal cooling-off period rather than a full bear market.",
+    "name": "Foreign Portfolio Investment (FPI)",
+    "definition": "Foreign Portfolio Investment involves an investor purchasing securities, such as equities or bonds, in another country. Unlike direct investment, FPI does not give the investor active control over a business enterprise. As seen in India this November, massive FPI inflows can trigger rapid market rebounds when global investors shift capital across borders.",
     "sources": [
       {
-        "name": "The Motley Fool",
-        "url": "https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/"
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
       }
     ]
   },
   "serve": {
-    "headline": "Bariflo Cybernetics secured ₹2 crore in milestone-based funding",
-    "body": "The Indian deep-tech startup focuses on industrial water sustainability solutions and aims to generate at least $2 million in revenue over the next year. The fresh capital will help scale its operations.",
+    "headline": "World Liberty Financial launched a crypto token that recently dropped 90% from its peak",
+    "body": "Co-founded by the Trump family, the decentralized finance startup issued the WLFI token, which suffered a steep 50% drop overnight amid wider market shifts. The project operates in the volatile crypto and tokenomics sector.",
     "questions": [
-      "How can deep-tech startups build strong recurring revenue models when dealing with long industrial sales cycles?",
-      "What pricing strategy works best for B2B sustainability solutions where clients care deeply about upfront capital costs?",
-      "If you were pitching this water-tech startup to an accelerator, what metric would you highlight first?"
+      "How would you value a token that lacks traditional revenue streams?",
+      "What governance structures could protect retail investors from sudden liquidity crunches?",
+      "How does political association impact a startup's consumer trust and fundraising?"
     ],
     "sources": [
       {
-        "name": "THE WEEK",
-        "url": "https://www.theweek.in/news/biz-tech/2026/11/28/deep-tech-startup-water-sustainability.html"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Black Friday online sales hit $13.1 billion",
-      "blurb": "Shoppers drove spending up 11% despite persistent inflation."
+      "headline": "Wall Street caps off its rebound as investors return to the AI aisle",
+      "blurb": "Traders finished a volatile week with a solid rally, driven by a strong rebound in AI-linked chip stocks."
     },
     {
-      "headline": "Foreign institutional investors inject ₹1.43 lakh crore",
-      "blurb": "Indian markets recover nearly half of earlier 10-month outflows in November."
+      "headline": "Crypto startup token tied to the Trump family drops sharply",
+      "blurb": "The WLFI token saw a steep decline, falling more than 90% from its all-time high."
     },
     {
-      "headline": "Wall Street banks near $400M bond settlement",
-      "blurb": "A major municipal bond price-fixing class action is close to resolving."
+      "headline": "Tata Sons prepares for high-stakes board meeting on IPO",
+      "blurb": "The board meets to discuss a potential stock model listing and leadership reappointments."
     },
     {
-      "headline": "TSMC breaks ground on Arizona expansion",
-      "blurb": "The fifth phase of the chip hub scales domestic manufacturing."
+      "headline": "Google pauses data center construction projects in Belgium and Virginia",
+      "blurb": "Permit revocations and local court rulings have temporarily halted Google's infrastructure builds."
     },
     {
-      "headline": "Binance adds Hong Kong stock trading",
-      "blurb": "The crypto exchange expands into traditional equities using USDC."
+      "headline": "AI skills command salary premiums for fresh graduates",
+      "blurb": "Candidates with practical AI and machine learning skills are commanding packages 30% to 60% higher than typical entry-level pay."
     }
   ],
-  "emailQuestion": "How can deep-tech startups build strong recurring revenue models when dealing with long industrial sales cycles?"
+  "emailQuestion": "How would you value a token that lacks traditional revenue streams?"
 }
