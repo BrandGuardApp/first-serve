@@ -1,0 +1,226 @@
+{
+  "id": "2026-11-30-am",
+  "slot": "morning",
+  "date": "2026-11-30",
+  "dateLabel": "Mon, Nov 30, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-11-30T21:09:42.610Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Amazon takes on Microsoft, Astrobase raises $75M, and Lorenzo Musetti seals the Davis Cup.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Nov 30",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,345",
+        "change": "+0.65%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,479",
+        "change": "+1.45%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,824",
+        "change": "+0.10%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.92%",
+        "change": "−1 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,653",
+        "change": "−0.41%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Amazon expands its enterprise footprint with AWS Quick word, spreadsheet, and slide apps",
+    "body": "Amazon Web Services has introduced Quick, a new set of office applications including word processor, spreadsheet, and slide tools to compete directly with Microsoft's entrenched Word, Excel, and PowerPoint suite. The move comes as Microsoft's Azure cloud service has steadily gained market share against AWS, pushing Amazon to build deeper application-layer products for enterprise customers.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+      }
+    ],
+    "why": "As a business student tracking competitive strategy and cloud markets, watch how Amazon uses bundling to defend its infrastructure margins against enterprise software rivals.",
+    "kicker": "Cloud + Productivity",
+    "figures": []
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Tata Sons board weighs IPO roadmap and leadership continuation",
+          "body": "Tata Sons leadership is meeting to discuss a potential public listing roadmap, funding commitments for group companies, and whether Chairman N. Chandrasekaran will continue in his role. The crucial meeting follows earlier delays caused by scheduling tensions among board members.",
+          "sources": [
+            {
+              "name": "Zee News",
+              "url": "https://zeenews.india.com/business/article-tata-sons-board-to-discuss-ipo-roadmap-chandrasekarans-continuation-as-chairman-3163460"
+            }
+          ],
+          "why": "This is a masterclass in massive conglomerate governance and public market preparation, relevant if you look at corporate restructuring and large IPOs."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Sakana AI CEO warns that foundation models depreciate rapidly",
+          "body": "Sakana AI co-founder David Ha stated that foundation models depreciate very quickly as advances in artificial intelligence continue to slash the costs of training large models. Ha launched the startup in 2023 following a stint at Google, drawing a roughly $200 million Series A investment from Nvidia.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
+            }
+          ],
+          "why": "If you are analyzing tech startups or venture capital, this highlights the brutal depreciation risk of investing in AI infrastructure whose underlying tech gets commoditized overnight."
+        },
+        {
+          "headline": "Nvidia backs British quantum computing startup Riverlane in $140 million round",
+          "body": "Cambridge-based quantum computing startup Riverlane has secured $140 million in a funding round backed by Nvidia, valuing the company at $1.2 billion. The investment arrives as Nvidia CEO Jensen Huang prepares for congressional testimony on Capitol Hill.",
+          "sources": [
+            {
+              "name": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/11/30/nvidia-backs-british-quantum-computing-company-huang-return/"
+            }
+          ],
+          "why": "This shows how hardware giants like Nvidia strategically deploy venture capital to lock in next-generation computing architectures beyond classical silicon."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte research highlights the promotion trap for corporate professionals",
+          "body": "A study by Deloitte India reveals why high performers who consistently meet deadlines and handle extra tasks often get passed over for promotions. The findings emphasize that visibility, organizational ambition, and relationship-building matter just as much as baseline execution.",
+          "sources": [
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/jobs/deep-dive/story/the-promotion-trap-why-being-good-at-your-job-doesnt-always-get-you-promoted-educ-3049602-2026-11-29"
+            }
+          ],
+          "why": "Good to keep in mind for future corporate internships; pure task execution alone is rarely enough to climb the ladder in professional services."
+        },
+        {
+          "headline": "Recruiters narrow entry-level hiring and raise skill bars as AI automates junior work",
+          "body": "Campus recruiters are offering higher pay packages to fewer candidates as artificial intelligence automates entry-level tasks. Companies are shifting their interview evaluations toward critical thinking, ethical reasoning, and data compliance.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html"
+            }
+          ],
+          "why": "Directly impacts your first-year recruiting timeline, meaning you need to build higher-order analytical skills early to stand out for internships."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball edges Seattle in overtime thriller",
+          "body": "Nils Cooper scored 18 points, Olivier Rioux added a double-double, and Jovan Jester Jr. delivered a crucial defensive play as the UC Irvine Anteaters defeated Seattle University 83-80 on the road in overtime.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/11/28/uc-irvine-men-edge-seattle-in-overtime-thriller/"
+            }
+          ]
+        },
+        {
+          "headline": "UC Irvine surpasses Disneyland to become Orange County's largest employer",
+          "body": "Following a significant workforce expansion, the University of California, Irvine has officially overtaken the Disneyland Resort to become the largest employer in Orange County.",
+          "sources": [
+            {
+              "name": "wdwnt.com",
+              "url": "https://wdwnt.com/2026/11/disneyland-loses-top-title-as-orange-countys-largest-employer-in-todays-daily-recap-for-11-25-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Lorenzo Musetti leads Italy to successful Davis Cup defense in Bologna",
+          "body": "Lorenzo Musetti capped off a strong comeback season ten months after suffering an injury at the Australian Open by spearheading Italy's triumphant Davis Cup defense in Bologna.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/11/30/tennis-from-injury-setbacks-to-davis-cup-hero-musetti-ends-year-on-a-high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Valuation Expansion",
+    "definition": "Valuation expansion happens when investors are willing to pay more for each dollar of a company's earnings, usually because of higher optimism or market growth. Analysts note that recent stock market rallies leave less room for this kind of multiple expansion, meaning future stock gains must rely entirely on actual earnings growth rather than hype.",
+    "sources": [
+      {
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/markets/indias-market-rally-must-now-be-driven-by-earnings-not-re-rating-says-kotaks-sanjeev-prasad-12395935"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Astrobase raised $75M in Series A funding to scale reusable rocket manufacturing",
+    "body": "The Bengaluru-based spacetech startup plans to develop reusable rockets powered by advanced engine architectures modeled after SpaceX. Peak XV Partners led the all-equity round, which included participation from the Abu Dhabi Investment Authority and Stargazer Fund.",
+    "questions": [
+      "How does a hardware-heavy space startup justify a $75 million Series A burn rate to venture capitalists?",
+      "What pricing model could let an emerging rocket manufacturer compete with established players like SpaceX?",
+      "If you were pitching Peak XV Partners for this round, what key operational milestone would you promise by 2029?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Amazon launches AWS Quick office apps.",
+      "blurb": "The cloud giant introduces word, spreadsheet, and slide tools to challenge Microsoft."
+    },
+    {
+      "headline": "Sakana AI warns of rapid model depreciation.",
+      "blurb": "The Nvidia-backed CEO says foundation models lose value fast as training costs plummet."
+    },
+    {
+      "headline": "Tata Sons reviews IPO roadmap.",
+      "blurb": "The Indian conglomerate's board meets to discuss public listing plans and leadership."
+    },
+    {
+      "headline": "Nvidia backs quantum startup Riverlane.",
+      "blurb": "The chipmaker participates in a $140 million funding round valuing the firm at $1.2 billion."
+    },
+    {
+      "headline": "Campus hiring shifts as AI automates entry-level tasks.",
+      "blurb": "Recruiters are shrinking junior headcounts while demanding higher analytical skills."
+    }
+  ],
+  "emailQuestion": "How does a hardware-heavy space startup justify a $75 million Series A burn rate to venture capitalists?"
+}

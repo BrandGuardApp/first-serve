@@ -1,75 +1,62 @@
 {
-  "id": "2026-11-29-pm",
-  "slot": "evening",
-  "date": "2026-11-29",
-  "dateLabel": "Sun, Nov 29, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-11-30T07:51:57.478Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Wall Street caps off its rebound, FPIs pour billions into India, and crypto tokens take a hit.",
+  "id": "2026-11-30-am",
+  "slot": "morning",
+  "date": "2026-11-30",
+  "dateLabel": "Mon, Nov 30, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-11-30T21:09:42.610Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Amazon takes on Microsoft, Astrobase raises $75M, and Lorenzo Musetti seals the Davis Cup.",
   "storyCount": 11,
-  "readMinutes": 3,
+  "readMinutes": 4,
   "scoreboard": {
-    "asOf": "Close, Nov 27",
+    "asOf": "Close, Nov 30",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,297",
-        "change": "+1.60%",
+        "value": "7,345",
+        "change": "+0.65%",
         "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "24,130",
-        "change": "+2.31%",
+        "value": "24,479",
+        "change": "+1.45%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "50,775",
-        "change": "+1.18%",
+        "value": "50,824",
+        "change": "+0.10%",
         "direction": "up"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.94%",
-        "change": "+9 bp",
-        "direction": "up"
+        "value": "4.92%",
+        "change": "−1 bp",
+        "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,684",
-        "change": "+0.41%",
-        "direction": "up"
+        "value": "$3,653",
+        "change": "−0.41%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Wall Street caps off its rebound as investors return to the AI aisle",
-    "body": "Traders finished a volatile week with a solid rally, driven by a strong rebound in AI-linked chip stocks and upbeat market sentiment. Wall Street booked its best week in over a year following a sharp pullback earlier in the month. Meanwhile, foreign investors pumped a record ₹1.54 lakh crore into Indian equities in November, setting a new monthly high.",
+    "headline": "Amazon expands its enterprise footprint with AWS Quick word, spreadsheet, and slide apps",
+    "body": "Amazon Web Services has introduced Quick, a new set of office applications including word processor, spreadsheet, and slide tools to compete directly with Microsoft's entrenched Word, Excel, and PowerPoint suite. The move comes as Microsoft's Azure cloud service has steadily gained market share against AWS, pushing Amazon to build deeper application-layer products for enterprise customers.",
     "sources": [
       {
-        "name": "ABC (Australian Broadcasting Corporation)",
-        "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
-      },
-      {
-        "name": "Markets Insider",
-        "url": "https://markets.businessinsider.com/news/stocks/market-currents-shopping-the-dip-1036807129"
-      },
-      {
-        "name": "The Hindu",
-        "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
       }
     ],
-    "why": "Understanding how macro market sentiment and foreign portfolio flows react to sector corrections helps you spot broader capital allocation trends for your finance classes.",
-    "kicker": "Markets & AI",
-    "figures": [
-      {
-        "value": "₹1.54L Cr",
-        "label": "FPI equity inflow in November"
-      }
-    ]
+    "why": "As a business student tracking competitive strategy and cloud markets, watch how Amazon uses bundling to defend its infrastructure margins against enterprise software rivals.",
+    "kicker": "Cloud + Productivity",
+    "figures": []
   },
   "sections": [
     {
@@ -77,30 +64,15 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Crypto startup token tied to the Trump family drops sharply",
-          "body": "The WLFI token from World Liberty Financial saw a steep overnight decline, falling more than 90% from its all-time high. The drop highlights ongoing volatility in digital asset markets.",
+          "headline": "Tata Sons board weighs IPO roadmap and leadership continuation",
+          "body": "Tata Sons leadership is meeting to discuss a potential public listing roadmap, funding commitments for group companies, and whether Chairman N. Chandrasekaran will continue in his role. The crucial meeting follows earlier delays caused by scheduling tensions among board members.",
           "sources": [
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+              "name": "Zee News",
+              "url": "https://zeenews.india.com/business/article-tata-sons-board-to-discuss-ipo-roadmap-chandrasekarans-continuation-as-chairman-3163460"
             }
           ],
-          "why": "Token price collapses offer a clear look at liquidity risks and speculative bubbles in digital assets, which is vital for understanding startup valuations."
-        },
-        {
-          "headline": "Tata Sons prepares for high-stakes board meeting on IPO and leadership",
-          "body": "The Tata Sons board meets to discuss contentious issues including a potential stock market listing, leadership reappointments, and liquidity arrangements. The talks come amid internal shareholder disputes.",
-          "sources": [
-            {
-              "name": "NDTV Profit",
-              "url": "https://www.ndtvprofit.com/business/chandras-reappointment-ipo-plans-funding-needs-tata-sons-three-point-agenda-for-nov-30-board-meet-12393543"
-            },
-            {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html"
-            }
-          ],
-          "why": "Large-scale conglomerate governance and potential public offerings give you a textbook case study in corporate restructuring and shareholder rights."
+          "why": "This is a masterclass in massive conglomerate governance and public market preparation, relevant if you look at corporate restructuring and large IPOs."
         }
       ]
     },
@@ -109,26 +81,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Google pauses data center construction projects in Belgium and Virginia",
-          "body": "Google halted work on its Farciennes site in Belgium after a permit was revoked, just days after a Virginia judge ordered construction to stop at another campus. Both regions are dealing with local policy hurdles.",
+          "headline": "Sakana AI CEO warns that foundation models depreciate rapidly",
+          "body": "Sakana AI co-founder David Ha stated that foundation models depreciate very quickly as advances in artificial intelligence continue to slash the costs of training large models. Ha launched the startup in 2023 following a stint at Google, drawing a roughly $200 million Series A investment from Nvidia.",
           "sources": [
             {
-              "name": "Fortune",
-              "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
             }
           ],
-          "why": "Physical infrastructure constraints can bottleneck tech expansion, affecting capital expenditure forecasts for major tech firms you might analyze."
+          "why": "If you are analyzing tech startups or venture capital, this highlights the brutal depreciation risk of investing in AI infrastructure whose underlying tech gets commoditized overnight."
         },
         {
-          "headline": "OpenAI code hints at deeper Android integration for ChatGPT",
-          "body": "Newly discovered code strings in the latest Android app indicate that OpenAI may soon allow ChatGPT to read contacts, make phone calls, and control music playback.",
+          "headline": "Nvidia backs British quantum computing startup Riverlane in $140 million round",
+          "body": "Cambridge-based quantum computing startup Riverlane has secured $140 million in a funding round backed by Nvidia, valuing the company at $1.2 billion. The investment arrives as Nvidia CEO Jensen Huang prepares for congressional testimony on Capitol Hill.",
           "sources": [
             {
-              "name": "ANI (Asian News International)",
-              "url": "https://www.aninews.in/news/tech/internet/chatgpt-may-soon-read-contacts-make-calls-and-control-music-on-android20261130005951/"
+              "name": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/11/30/nvidia-backs-british-quantum-computing-company-huang-return/"
             }
           ],
-          "why": "Expanding assistant capabilities onto mobile operating systems shows how AI tools are fighting for native device dominance against established tech giants."
+          "why": "This shows how hardware giants like Nvidia strategically deploy venture capital to lock in next-generation computing architectures beyond classical silicon."
         }
       ]
     },
@@ -137,26 +109,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "AI skills command salary premiums for fresh graduates",
-          "body": "While general fresher recruitment remains cautious, graduates with practical artificial intelligence and machine learning skills are commanding salary premiums of 30% to 60%. Some specialized tracks are seeing packages several times higher than typical entry-level pay.",
+          "headline": "Deloitte research highlights the promotion trap for corporate professionals",
+          "body": "A study by Deloitte India reveals why high performers who consistently meet deadlines and handle extra tasks often get passed over for promotions. The findings emphasize that visibility, organizational ambition, and relationship-building matter just as much as baseline execution.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms"
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/jobs/deep-dive/story/the-promotion-trap-why-being-good-at-your-job-doesnt-always-get-you-promoted-educ-3049602-2026-11-29"
             }
           ],
-          "why": "Building technical AI competency alongside your business degree creates an immediate competitive advantage in a tight job market."
+          "why": "Good to keep in mind for future corporate internships; pure task execution alone is rarely enough to climb the ladder in professional services."
         },
         {
-          "headline": "LinkedIn CEO says AI fluency gives Gen Z an edge",
-          "body": "LinkedIn CEO Daniel Shapero notes that although the entry-level job market faces challenges, young professionals well-versed in artificial intelligence are finding unique opportunities as companies look to upgrade their tech capabilities.",
+          "headline": "Recruiters narrow entry-level hiring and raise skill bars as AI automates junior work",
+          "body": "Campus recruiters are offering higher pay packages to fewer candidates as artificial intelligence automates entry-level tasks. Companies are shifting their interview evaluations toward critical thinking, ethical reasoning, and data compliance.",
           "sources": [
             {
-              "name": "Firstpost",
-              "url": "https://www.firstpost.com/vantage/linkedin-ceo-daniel-shapero-says-ai-savvy-gen-z-has-the-edge-in-frozen-job-market-vantage-vd2337486/"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html"
             }
           ],
-          "why": "Leveraging your digital native status can help you carve out consulting or tech internships that traditional business majors might miss."
+          "why": "Directly impacts your first-year recruiting timeline, meaning you need to build higher-order analytical skills early to stand out for internships."
         }
       ]
     },
@@ -166,15 +138,21 @@
       "stories": [
         {
           "headline": "UC Irvine men's basketball edges Seattle in overtime thriller",
-          "body": "Nils Cooper scored 18 points, Olivier Rioux added a double-double, and Jovan Jester Jr. delivered a key defensive play as the Anteaters secured an 83-80 road victory in overtime to snap a three-game losing streak.",
+          "body": "Nils Cooper scored 18 points, Olivier Rioux added a double-double, and Jovan Jester Jr. delivered a crucial defensive play as the UC Irvine Anteaters defeated Seattle University 83-80 on the road in overtime.",
           "sources": [
             {
               "name": "Santa Ana Orange County Register",
               "url": "https://www.ocregister.com/2026/11/28/uc-irvine-men-edge-seattle-in-overtime-thriller/"
-            },
+            }
+          ]
+        },
+        {
+          "headline": "UC Irvine surpasses Disneyland to become Orange County's largest employer",
+          "body": "Following a significant workforce expansion, the University of California, Irvine has officially overtaken the Disneyland Resort to become the largest employer in Orange County.",
+          "sources": [
             {
-              "name": "WTOP",
-              "url": "https://wtop.com/college-sports/2026/11/cooper-and-uc-irvine-win-83-80-in-ot-against-seattle-u/"
+              "name": "wdwnt.com",
+              "url": "https://wdwnt.com/2026/11/disneyland-loses-top-title-as-orange-countys-largest-employer-in-todays-daily-recap-for-11-25-2026/"
             }
           ]
         }
@@ -185,16 +163,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Elena Rybakina looks toward French Open after historic season",
-          "body": "After becoming the first player from Kazakhstan to finish the tennis season as world number one following multiple Grand Slam titles, Elena Rybakina has set her sights on capturing a maiden Roland Garros crown.",
+          "headline": "Lorenzo Musetti leads Italy to successful Davis Cup defense in Bologna",
+          "body": "Lorenzo Musetti capped off a strong comeback season ten months after suffering an injury at the Australian Open by spearheading Italy's triumphant Davis Cup defense in Bologna.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/sports/tennis/the-year-rybakina-fulfilled-her-promise/articleshow/136253367.cms"
-            },
-            {
               "name": "The Star",
-              "url": "https://www.thestar.com.my/sport/tennis/2026/11/28/tennis-rybakina-turns-focus-to-roland-garros-after-landmark-season"
+              "url": "https://www.thestar.com.my/sport/tennis/2026/11/30/tennis-from-injury-setbacks-to-davis-cup-hero-musetti-ends-year-on-a-high"
             }
           ]
         }
@@ -202,51 +176,51 @@
     }
   ],
   "term": {
-    "name": "Foreign Portfolio Investment (FPI)",
-    "definition": "Foreign Portfolio Investment involves an investor purchasing securities, such as equities or bonds, in another country. Unlike direct investment, FPI does not give the investor active control over a business enterprise. As seen in India this November, massive FPI inflows can trigger rapid market rebounds when global investors shift capital across borders.",
+    "name": "Valuation Expansion",
+    "definition": "Valuation expansion happens when investors are willing to pay more for each dollar of a company's earnings, usually because of higher optimism or market growth. Analysts note that recent stock market rallies leave less room for this kind of multiple expansion, meaning future stock gains must rely entirely on actual earnings growth rather than hype.",
     "sources": [
       {
-        "name": "The Hindu",
-        "url": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/markets/indias-market-rally-must-now-be-driven-by-earnings-not-re-rating-says-kotaks-sanjeev-prasad-12395935"
       }
     ]
   },
   "serve": {
-    "headline": "World Liberty Financial launched a crypto token that recently dropped 90% from its peak",
-    "body": "Co-founded by the Trump family, the decentralized finance startup issued the WLFI token, which suffered a steep 50% drop overnight amid wider market shifts. The project operates in the volatile crypto and tokenomics sector.",
+    "headline": "Astrobase raised $75M in Series A funding to scale reusable rocket manufacturing",
+    "body": "The Bengaluru-based spacetech startup plans to develop reusable rockets powered by advanced engine architectures modeled after SpaceX. Peak XV Partners led the all-equity round, which included participation from the Abu Dhabi Investment Authority and Stargazer Fund.",
     "questions": [
-      "How would you value a token that lacks traditional revenue streams?",
-      "What governance structures could protect retail investors from sudden liquidity crunches?",
-      "How does political association impact a startup's consumer trust and fundraising?"
+      "How does a hardware-heavy space startup justify a $75 million Series A burn rate to venture capitalists?",
+      "What pricing model could let an emerging rocket manufacturer compete with established players like SpaceX?",
+      "If you were pitching Peak XV Partners for this round, what key operational milestone would you promise by 2029?"
     ],
     "sources": [
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Wall Street caps off its rebound as investors return to the AI aisle",
-      "blurb": "Traders finished a volatile week with a solid rally, driven by a strong rebound in AI-linked chip stocks."
+      "headline": "Amazon launches AWS Quick office apps.",
+      "blurb": "The cloud giant introduces word, spreadsheet, and slide tools to challenge Microsoft."
     },
     {
-      "headline": "Crypto startup token tied to the Trump family drops sharply",
-      "blurb": "The WLFI token saw a steep decline, falling more than 90% from its all-time high."
+      "headline": "Sakana AI warns of rapid model depreciation.",
+      "blurb": "The Nvidia-backed CEO says foundation models lose value fast as training costs plummet."
     },
     {
-      "headline": "Tata Sons prepares for high-stakes board meeting on IPO",
-      "blurb": "The board meets to discuss a potential stock model listing and leadership reappointments."
+      "headline": "Tata Sons reviews IPO roadmap.",
+      "blurb": "The Indian conglomerate's board meets to discuss public listing plans and leadership."
     },
     {
-      "headline": "Google pauses data center construction projects in Belgium and Virginia",
-      "blurb": "Permit revocations and local court rulings have temporarily halted Google's infrastructure builds."
+      "headline": "Nvidia backs quantum startup Riverlane.",
+      "blurb": "The chipmaker participates in a $140 million funding round valuing the firm at $1.2 billion."
     },
     {
-      "headline": "AI skills command salary premiums for fresh graduates",
-      "blurb": "Candidates with practical AI and machine learning skills are commanding packages 30% to 60% higher than typical entry-level pay."
+      "headline": "Campus hiring shifts as AI automates entry-level tasks.",
+      "blurb": "Recruiters are shrinking junior headcounts while demanding higher analytical skills."
     }
   ],
-  "emailQuestion": "How would you value a token that lacks traditional revenue streams?"
+  "emailQuestion": "How does a hardware-heavy space startup justify a $75 million Series A burn rate to venture capitalists?"
 }
