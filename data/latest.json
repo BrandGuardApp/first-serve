@@ -1,73 +1,81 @@
 {
-  "id": "2026-11-30-pm",
+  "id": "2026-12-01-pm",
   "slot": "evening",
-  "date": "2026-11-30",
-  "dateLabel": "Mon, Nov 30, 2026",
+  "date": "2026-12-01",
+  "dateLabel": "Tue, Dec 1, 2026",
   "editionLabel": "Evening edition",
   "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-01T10:37:27.298Z",
+  "generatedAt": "2026-12-02T08:45:41.550Z",
   "greeting": "Evening, Samrudh.",
-  "preheader": "Nvidia board changes, Anthropic tops $100, and UCI men's basketball wins in OT.",
+  "preheader": "Nvidia's wild ride continues, BlackRock shifts stance, and Meta launches its new $299 AI device.",
   "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Nov 30",
+    "asOf": "Close, Dec 1",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,345",
-        "change": "+0.65%",
+        "value": "7,404",
+        "change": "+0.81%",
         "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "24,479",
-        "change": "+1.45%",
+        "value": "24,800",
+        "change": "+1.31%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "50,824",
-        "change": "+0.10%",
+        "value": "50,935",
+        "change": "+0.22%",
         "direction": "up"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.92%",
-        "change": "−1 bp",
-        "direction": "down"
+        "value": "5.05%",
+        "change": "+13 bp",
+        "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,679",
-        "change": "+0.36%",
+        "value": "$3,649",
+        "change": "+0.60%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Nvidia weighs board changes as fallout continues over Jensen Huang's scandal",
-    "body": "Nvidia is reportedly weighing sweeping changes to its board following the recent scandal involving CEO Jensen Huang's extramarital affairs and subsequent brief ouster. The fallout has drawn heavy scrutiny from Washington over advanced chip access and export controls to China.",
+    "headline": "Nvidia's tumultuous weeks roll on as executives talk up growth and space computing",
+    "body": "Nvidia CFO Colette Kress told a UBS conference that the chip giant's growth plans remain intact following CEO Jensen Huang's brief resignation and reinstatement. Meanwhile, Nvidia announced a new supercomputer plan for AI data centers in space as Huang testified on Capitol Hill.",
     "sources": [
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil"
       },
       {
-        "name": "Decrypt",
-        "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats"
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/stocks-climb-as-ai-trade-revival-spurs-bond-losses-14093352.html"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/01/nvidia-cfo-colette-kress-speaks-up-about-recent-leadership-tumult-a-very-interesting-couple-of-weeks/"
+      },
+      {
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/nvidia-launches-major-space-computing-plan-as-huang-testifies-to-congress-12783993"
       }
     ],
-    "why": "This is a massive governance case study for your management classes, showing how quickly board dynamics and executive risk can upend even the most dominant tech giant.",
-    "kicker": "Markets + Semiconductor Leadership",
+    "why": "As a finance major tracking markets, pay attention to how quickly tech sentiment pivots on executive stability and regulatory chatter. These massive swings dictate valuation multiples for your future equity research or investing models.",
+    "kicker": "Markets + Tech",
     "figures": [
       {
-        "value": "$1.2B",
-        "label": "market valuation pressure"
+        "value": "3.5%",
+        "label": "Nvidia stock jump"
       },
       {
-        "value": "40%",
-        "label": "stock drop from recent highs"
+        "value": "1.8%",
+        "label": "Nasdaq 100 rise"
       }
     ]
   },
@@ -77,26 +85,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "China announces new export controls on robotics hardware and software",
-          "body": "China has introduced sweeping restrictions on exports of robots and related hardware that take effect by year's end. US companies like Tesla that rely on China's supply chain could face major hurdles accessing robotics tech.",
+          "headline": "BlackRock upgrades U.S. stocks to overweight after tech dip",
+          "body": "The BlackRock Investment Institute shifted its stance on U.S. equities to optimistic, arguing that November's tech selloff created a strong buying opportunity. The firm expects corporate profits to get a heavy boost from artificial intelligence adoption.",
           "sources": [
             {
-              "name": "Ars Technica",
-              "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/blackrock-upgrades-us-stocks-to-overweight-after-tech-sellof/articleshow/136346439.cms"
             }
           ],
-          "why": "Keep this on your radar for supply chain and global trade strategy, as restrictions like these directly impact hardware startups and manufacturing costs."
+          "why": "This is a great institutional thesis to test in your own portfolio strategies. Look at how large asset managers reallocate capital when sectors take a temporary dip."
         },
         {
-          "headline": "World Liberty Financial token slides further following weekend rout",
-          "body": "The Trump-backed crypto project saw its WLFI token lose over half its value over the weekend. The company announced it was selling off some crypto holdings just to pay down its debt.",
+          "headline": "Cyber Monday online sales reach a record $15.6 billion",
+          "body": "Consumer digital spending hit a record high on Cyber Monday, climbing 9.5% compared to the previous year according to new data from Adobe.",
           "sources": [
             {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/"
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/cyber-monday-online-shopping-hits-record-ai-tools-reshape-how-consumers-find-deals"
             }
           ],
-          "why": "A clear lesson in tokenomics and liquidity risk for any personal investing or digital asset analysis."
+          "why": "Retail metrics like this show how digital commerce platforms handle peak transactional loads, offering a practical case study for consumer discretionary business models."
         }
       ]
     },
@@ -105,30 +113,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Anthropic shares jump above $100 as CEO calls for AI speed limits",
-          "body": "Anthropic shares crossed $100 for the first time as the broader tech sector rebounded, even as CEO Dario Amodei advocated for safety guardrails on advanced models. The company also announced it is delaying training on its latest model by at least six weeks to ensure safety standards.",
+          "headline": "Meta launches its standalone AI device, the Muse Charm, for $299",
+          "body": "Meta's stopwatch-shaped wearable device officially went on sale Tuesday. CEO Mark Zuckerberg announced the rollout of the Tamagotchi-style AI agent hardware as a new test of consumer demand outside of traditional phones and smart glasses.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/11/30/business/anthropic-jumps-above-100-a-share-for-first-time-since-ipo/"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
             },
             {
-              "name": "Breitbart News Network",
-              "url": "https://www.breitbart.com/news/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/01/business/meta-launches-first-ai-powered-device-muse-charm-for-299/"
             }
           ],
-          "why": "Highlights the tension in AI investing between breakneck commercial growth and the heavy friction of safety compliance."
+          "why": "Hardware product launches with integrated AI agents will test whether consumers want dedicated gadgets or if software features on existing phones are enough."
         },
         {
-          "headline": "New benchmark measures AI limits in management consulting tasks",
-          "body": "ExpertCrowd released Top-MC, a new benchmark designed to evaluate how frontier AI models handle complex management consulting workflows. The tool exposes distinct performance limitations when AIs tackle strategic advisory problems.",
+          "headline": "Amazon unveils budget-friendly AI model Ergo to rival OpenAI and Anthropic",
+          "body": "Amazon introduced a new AI model named Ergo on Tuesday, positioning the system as a lower-cost alternative designed to undercut competitors in enterprise software deployment.",
           "sources": [
             {
-              "name": "PR Newswire UK",
-              "url": "https://www.prnewswire.co.uk/news-releases/top-mc-benchmark-released-exposes-frontier-model-limitations-in-management-consulting-302952712.html"
+              "name": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/12/01/amazon-launches-new-ai-model-undercut-anthropic-and-openai/"
             }
           ],
-          "why": "Directly relevant to your future career path in consulting, showing exactly where human strategic judgment still outperforms automation."
+          "why": "Price wars in infrastructure and foundation models compress margins for providers while cutting costs for startups building applications on top of them."
         }
       ]
     },
@@ -137,19 +145,15 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Recruiters narrow entry-level hiring and raise skill bars as AI automates junior work",
-          "body": "Companies are cutting back on traditional entry-level white-collar vacancies as automation handles routine tasks. Recruiters are instead focusing on higher-paying, highly specialized roles that demand critical thinking and AI fluency.",
+          "headline": "Recent graduates lean heavily on networking as AI reshapes entry-level hiring",
+          "body": "As employers increasingly rely on artificial intelligence tools to screen resumes and conduct initial interviews, recent college graduates note that direct networking has become essential for landing entry-level roles.",
           "sources": [
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html"
-            },
-            {
-              "name": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/city/mumbai/ai-could-shrink-entry-level-jobs-make-lifelong-learning-essential-experts/articleshow/136228896.cms"
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/california/story/2026-12-01/ai-hiring-tools-recent-college-grads-job-search"
             }
           ],
-          "why": "A crucial reminder for your upcoming internship searches to focus on building hard technical and strategic skills rather than relying on basic administrative proficiencies."
+          "why": "Since you are eyeing consulting and finance, this highlights why building real relationships with alumni and recruiters matters far more than just cold-applying online."
         }
       ]
     },
@@ -158,12 +162,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine men's basketball edges Seattle University in overtime thriller",
-          "body": "Nils Cooper scored 18 points and Olivier Rioux added a double-double as the Anteaters secured an 83-80 road victory in overtime to snap a three-game skid.",
+          "headline": "UC Irvine poll shows independents on the rise in Orange County",
+          "body": "A new survey from the UC Irvine School of Social Ecology reveals that a growing share of Orange County voters identify as independents following the midterm elections.",
           "sources": [
             {
-              "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/11/28/uc-irvine-men-edge-seattle-in-overtime-thriller/"
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/socal/daily-pilot/entertainment/story/2026-12-01/oc-independents-poll"
             }
           ]
         }
@@ -174,16 +178,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Italy defends Davis Cup title as Carlos Alcaraz reflects on tight season finish",
-          "body": "Italy successfully defended its Davis Cup crown in Bologna, led by Lorenzo Musetti, even while missing injured star Jannik Sinner. Meanwhile, Carlos Alcaraz enters the brief tennis offseason riding a 16-match singles winning streak despite a tough final defeat.",
+          "headline": "Carlos Alcaraz eyes historic Grand Slam feat at upcoming Australian Open",
+          "body": "Coming off a long winning streak and a tight season finish, seven-time Grand Slam champion Carlos Alcaraz has a chance at the Australian Open to become the first male player to defend a major title on hard, grass, and clay courts.",
           "sources": [
             {
-              "name": "Tsn (The Sports Network)",
-              "url": "https://www.tsn.ca/tennis/article/alcaraz-digesting-difficult-davis-cup-defeat-entering-tennis-brief-offseason/"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/sport/tennis/2026/11/30/tennis-from-injury-setbacks-to-davis-cup-hero-musetti-ends-year-on-a-high"
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/carlos-alcaraz-historic-record-australian-open-federer-nadal-djokovic-940311-20261201"
             }
           ]
         }
@@ -191,55 +191,55 @@
     }
   ],
   "term": {
-    "name": "Export Controls",
-    "definition": "Government laws and regulations that restrict the shipment of sensitive goods, hardware, or technology to foreign nations. They become critical market movers when geopolitical tensions threaten global supply chains for industries like robotics and semiconductors.",
+    "name": "Series A",
+    "definition": "A Series A is a startup's first major institutional venture capital round, usually raising between $2 million and $15 million. At this stage, founders have typically moved past the initial idea phase and have built a working product with early traction. Investors look closely at customer retention and revenue potential before writing these checks.",
     "sources": [
       {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/"
       },
       {
-        "name": "scanx.trade",
-        "url": "https://scanx.trade/stock-market-news/companies/jeffries-calls-meaningful-nvidia-export-controls/57615904"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
       }
     ]
   },
   "serve": {
-    "headline": "Chip startup Nuvacore raises over $200 million at a $2.2 billion valuation",
-    "body": "Nuvacore secured the massive Series B funding round to build a new central processor chip tailored specifically for AI data centers. The capital injection officially catapults the firm into unicorn status as infrastructure demand surges.",
+    "headline": "Petual raised $25 million in Series A funding to automate SOX compliance with AI agents",
+    "body": "The San Francisco-based AI startup builds tools to handle routine financial control testing and audit preparation for public companies. ICONIQ led the round with backing from Andreessen Horowitz.",
     "questions": [
-      "How does a chip startup differentiate its product architecture when giants like Nvidia dominate the market?",
-      "At a $2.2 billion valuation, what kind of revenue growth does Nuvacore need to show its investors to justify that price tag?",
-      "If you were advising Nuvacore's leadership team, would you target hyperscale cloud providers or sovereign AI initiatives first?"
+      "How can an early-stage startup convince heavily regulated public companies to trust compliance tasks to AI agents?",
+      "What pricing model makes the most sense when selling risk management software to enterprise clients?",
+      "If you were auditing Petual's financial controls, what failure point would you check first?"
     ],
     "sources": [
       {
-        "name": "The Star",
-        "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/chip-startup-nuvacore-raises-more-than-200-million-at-22-billion-valuation-to-build-new-cpu"
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nvidia weighs major board changes following the Jensen Huang scandal.",
-      "blurb": "The chipmaker is rethinking its governance after an intense week of executive drama and Washington scrutiny."
+      "headline": "Nvidia's leadership and growth plans stay in focus.",
+      "blurb": "Executives reaffirmed targets while the company pitched space computing."
     },
     {
-      "headline": "China introduces new export controls on robotics hardware.",
-      "blurb": "Upcoming restrictions could complicate supply chains for US companies relying on foreign robotics components."
+      "headline": "BlackRock shifts U.S. stocks to overweight.",
+      "blurb": "The firm views November's tech sector pullback as a strong buying window."
     },
     {
-      "headline": "Anthropic shares top $100 while pausing training on its newest AI model.",
-      "blurb": "The stock rebounded strongly even as management prioritized safety checks over raw development speed."
+      "headline": "Meta's Muse Charm goes on sale for $299.",
+      "blurb": "The stopwatch-sized wearable tests consumer demand for dedicated AI hardware."
     },
     {
-      "headline": "Recruiters tighten entry-level hiring requirements as AI absorbs junior tasks.",
-      "blurb": "Firms are scaling back routine white-collar openings while raising the bar for specialized human skills."
-    },
-    {
-      "headline": "Nuvacore banks over $200 million to build a new AI data center processor.",
-      "blurb": "The massive funding round pushes the hardware startup's valuation to $2.2 billion."
+      "headline": "Amazon debuts lower-cost Ergo AI model.",
+      "blurb": "The retail giant aims to undercut competitors on enterprise software pricing."
     }
   ],
-  "emailQuestion": "How does a chip startup differentiate its product architecture when giants like Nvidia dominate the market?"
+  "emailQuestion": "How can an early-stage startup convince heavily regulated public companies to trust compliance tasks to AI agents?"
 }

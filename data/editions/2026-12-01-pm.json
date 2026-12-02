@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-01-pm",
+  "slot": "evening",
+  "date": "2026-12-01",
+  "dateLabel": "Tue, Dec 1, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-02T08:45:41.550Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia's wild ride continues, BlackRock shifts stance, and Meta launches its new $299 AI device.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 1",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,404",
+        "change": "+0.81%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,800",
+        "change": "+1.31%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,935",
+        "change": "+0.22%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.05%",
+        "change": "+13 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,649",
+        "change": "+0.60%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia's tumultuous weeks roll on as executives talk up growth and space computing",
+    "body": "Nvidia CFO Colette Kress told a UBS conference that the chip giant's growth plans remain intact following CEO Jensen Huang's brief resignation and reinstatement. Meanwhile, Nvidia announced a new supercomputer plan for AI data centers in space as Huang testified on Capitol Hill.",
+    "sources": [
+      {
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil"
+      },
+      {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/stocks-climb-as-ai-trade-revival-spurs-bond-losses-14093352.html"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/01/nvidia-cfo-colette-kress-speaks-up-about-recent-leadership-tumult-a-very-interesting-couple-of-weeks/"
+      },
+      {
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/nvidia-launches-major-space-computing-plan-as-huang-testifies-to-congress-12783993"
+      }
+    ],
+    "why": "As a finance major tracking markets, pay attention to how quickly tech sentiment pivots on executive stability and regulatory chatter. These massive swings dictate valuation multiples for your future equity research or investing models.",
+    "kicker": "Markets + Tech",
+    "figures": [
+      {
+        "value": "3.5%",
+        "label": "Nvidia stock jump"
+      },
+      {
+        "value": "1.8%",
+        "label": "Nasdaq 100 rise"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "BlackRock upgrades U.S. stocks to overweight after tech dip",
+          "body": "The BlackRock Investment Institute shifted its stance on U.S. equities to optimistic, arguing that November's tech selloff created a strong buying opportunity. The firm expects corporate profits to get a heavy boost from artificial intelligence adoption.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/blackrock-upgrades-us-stocks-to-overweight-after-tech-sellof/articleshow/136346439.cms"
+            }
+          ],
+          "why": "This is a great institutional thesis to test in your own portfolio strategies. Look at how large asset managers reallocate capital when sectors take a temporary dip."
+        },
+        {
+          "headline": "Cyber Monday online sales reach a record $15.6 billion",
+          "body": "Consumer digital spending hit a record high on Cyber Monday, climbing 9.5% compared to the previous year according to new data from Adobe.",
+          "sources": [
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/cyber-monday-online-shopping-hits-record-ai-tools-reshape-how-consumers-find-deals"
+            }
+          ],
+          "why": "Retail metrics like this show how digital commerce platforms handle peak transactional loads, offering a practical case study for consumer discretionary business models."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Meta launches its standalone AI device, the Muse Charm, for $299",
+          "body": "Meta's stopwatch-shaped wearable device officially went on sale Tuesday. CEO Mark Zuckerberg announced the rollout of the Tamagotchi-style AI agent hardware as a new test of consumer demand outside of traditional phones and smart glasses.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+            },
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/01/business/meta-launches-first-ai-powered-device-muse-charm-for-299/"
+            }
+          ],
+          "why": "Hardware product launches with integrated AI agents will test whether consumers want dedicated gadgets or if software features on existing phones are enough."
+        },
+        {
+          "headline": "Amazon unveils budget-friendly AI model Ergo to rival OpenAI and Anthropic",
+          "body": "Amazon introduced a new AI model named Ergo on Tuesday, positioning the system as a lower-cost alternative designed to undercut competitors in enterprise software deployment.",
+          "sources": [
+            {
+              "name": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/12/01/amazon-launches-new-ai-model-undercut-anthropic-and-openai/"
+            }
+          ],
+          "why": "Price wars in infrastructure and foundation models compress margins for providers while cutting costs for startups building applications on top of them."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Recent graduates lean heavily on networking as AI reshapes entry-level hiring",
+          "body": "As employers increasingly rely on artificial intelligence tools to screen resumes and conduct initial interviews, recent college graduates note that direct networking has become essential for landing entry-level roles.",
+          "sources": [
+            {
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/california/story/2026-12-01/ai-hiring-tools-recent-college-grads-job-search"
+            }
+          ],
+          "why": "Since you are eyeing consulting and finance, this highlights why building real relationships with alumni and recruiters matters far more than just cold-applying online."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine poll shows independents on the rise in Orange County",
+          "body": "A new survey from the UC Irvine School of Social Ecology reveals that a growing share of Orange County voters identify as independents following the midterm elections.",
+          "sources": [
+            {
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/socal/daily-pilot/entertainment/story/2026-12-01/oc-independents-poll"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Carlos Alcaraz eyes historic Grand Slam feat at upcoming Australian Open",
+          "body": "Coming off a long winning streak and a tight season finish, seven-time Grand Slam champion Carlos Alcaraz has a chance at the Australian Open to become the first male player to defend a major title on hard, grass, and clay courts.",
+          "sources": [
+            {
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/carlos-alcaraz-historic-record-australian-open-federer-nadal-djokovic-940311-20261201"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Series A",
+    "definition": "A Series A is a startup's first major institutional venture capital round, usually raising between $2 million and $15 million. At this stage, founders have typically moved past the initial idea phase and have built a working product with early traction. Investors look closely at customer retention and revenue potential before writing these checks.",
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Petual raised $25 million in Series A funding to automate SOX compliance with AI agents",
+    "body": "The San Francisco-based AI startup builds tools to handle routine financial control testing and audit preparation for public companies. ICONIQ led the round with backing from Andreessen Horowitz.",
+    "questions": [
+      "How can an early-stage startup convince heavily regulated public companies to trust compliance tasks to AI agents?",
+      "What pricing model makes the most sense when selling risk management software to enterprise clients?",
+      "If you were auditing Petual's financial controls, what failure point would you check first?"
+    ],
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia's leadership and growth plans stay in focus.",
+      "blurb": "Executives reaffirmed targets while the company pitched space computing."
+    },
+    {
+      "headline": "BlackRock shifts U.S. stocks to overweight.",
+      "blurb": "The firm views November's tech sector pullback as a strong buying window."
+    },
+    {
+      "headline": "Meta's Muse Charm goes on sale for $299.",
+      "blurb": "The stopwatch-sized wearable tests consumer demand for dedicated AI hardware."
+    },
+    {
+      "headline": "Amazon debuts lower-cost Ergo AI model.",
+      "blurb": "The retail giant aims to undercut competitors on enterprise software pricing."
+    }
+  ],
+  "emailQuestion": "How can an early-stage startup convince heavily regulated public companies to trust compliance tasks to AI agents?"
+}
