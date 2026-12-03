@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-02-pm",
+  "slot": "evening",
+  "date": "2026-12-02",
+  "dateLabel": "Wed, Dec 2, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-03T11:14:48.974Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Jeff Dean raises a massive seed round, Salesforce drops on guidance, and regulatory heat hits Nvidia.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 2",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,401",
+        "change": "−0.04%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,689",
+        "change": "−0.45%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "51,257",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.08%",
+        "change": "+2 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,759",
+        "change": "+2.15%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Jeff Dean's New Startup Discovery Loop Raises $1.2 Billion Seed Round",
+    "body": "Former Google chief scientist Jeff Dean has pulled off one of the largest seed rounds in venture capital history for his new startup, Discovery Loop. The company built all of its own infrastructure from scratch using agents, though specific product details remain under wraps.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      }
+    ],
+    "why": "This is a masterclass in venture scale. It shows how massive institutional backing still chases foundational tech talent building complex agentic infrastructure from day one.",
+    "kicker": "Tech + Artificial Intelligence",
+    "figures": [
+      {
+        "value": "$1.2B",
+        "label": "seed funding"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Salesforce Shares Tumble 10% on Disappointing Forward Guidance",
+          "body": "Salesforce beat analysts' estimates for its third-quarter earnings and revenue, but its weak forecast for the current quarter sent shares dropping 10% in extended trading.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+            },
+            {
+              "name": "Markets Insider",
+              "url": "https://markets.businessinsider.com/news/stocks/salesforce-stock-crm-drops-10-on-weak-guidance-1036819362"
+            }
+          ],
+          "why": "A classic lesson in public markets: beating current earnings isn't enough if management signals slowing future demand, which directly impacts your finance and valuation coursework."
+        },
+        {
+          "headline": "J.M. Smucker to Expand Production to Meet Record Uncrustables Demand",
+          "body": "Uncrustables net sales have officially surpassed $1 billion, prompting J.M. Smucker to ramp up factory production to handle surging supermarket demand.",
+          "sources": [
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/GMA/Food/uncrustables-shortage-jm-smucker-expand-production-meet-demand/story?id=138595703"
+            }
+          ],
+          "why": "Great case study for your operations management classes on managing supply chain bottlenecks when a product hits hyper-growth."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Google Unveils Gemini 4 Live with Faster Voice and Proactive Video",
+          "body": "Google is rolling out its Gemini 4 audio models featuring Gemini 4 Live and Gemini 4 Live Translate, boasting responses three times faster than previous versions.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+            }
+          ],
+          "why": "Keeping tabs on how fast consumer AI voice interfaces are evolving will influence how you pitch software features in future startup projects."
+        },
+        {
+          "headline": "Chinese Tech Giants Pivot Budgets Away From Nvidia After Export Curbs",
+          "body": "Major Chinese firms like Tencent, Alibaba, and ByteDance are shifting billions of dollars toward domestic chip suppliers such as Huawei and Cambricon following new U.S. export restrictions.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/china-tech-firms-rethink-nvidia-ai-chip-spending-3810439"
+            },
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/02/business/chinas-tech-giants-look-to-ditch-nvidia-chips-in-wake-of-us-restrictions-report/"
+            }
+          ],
+          "why": "Shows how geopolitical friction and trade policy can instantly force massive enterprise customers to completely redesign their supply chains and vendor relationships."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Amazon Cloud Chief Warns Against Replacing Entry-Level Roles with AI",
+          "body": "Amazon's cloud computing head told reporters that companies making the mistake of replacing young entry-level workers with artificial intelligence will age out their workforce and lose fresh ideas.",
+          "sources": [
+            {
+              "name": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629"
+            }
+          ],
+          "why": "Reassuring perspective for your upcoming internship hunt, proving that top tech leaders still value the energy and unique perspective fresh graduates bring."
+        },
+        {
+          "headline": "IIT Campus Placements Shift Toward Internships Over Standard Coding Roles",
+          "body": "Recruiters at top Indian engineering campuses are moving away from conventional placement drives, choosing instead to hire through internships and extend pre-placement offers.",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/education/news/fewer-software-roles-new-recruiters-reshape-iit-campus-placements-126120201407_1.html"
+            }
+          ],
+          "why": "Highlights why securing early internships is becoming the standard recruiting funnel over traditional interview days."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Poll Shows Independents on the Rise in Orange County After Midterms",
+          "body": "A new poll from the UC Irvine School of Social Ecology reveals that voter identification as independents is growing across Orange County following the midterm elections.",
+          "sources": [
+            {
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/socal/daily-pilot/entertainment/story/2026-12-01/oc-independents-poll"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Seed Round",
+    "definition": "The very first official round of institutional equity financing a startup raises, typically used to fund early product development, initial team building, and market validation. Jeff Dean's startup Discovery Loop just raised a staggering $1.2 billion seed round, proving that elite founders can command massive capital even before launching a commercial product.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Bulwark Dynamics raised $6.8 million to build autonomous military supply vessels",
+    "body": "Founded in 2025, the startup is developing unmanned landing craft called Caravel vessels to deliver supplies to remote beaches without putting human crews at risk, backed by a partnership with Onomichi Dockyard.",
+    "questions": [
+      "How would you price a hardware-as-a-service model for autonomous defense logistics?",
+      "What are the main insurance and liability hurdles when deploying uncrewed vessels?",
+      "If you were pitching this to Merage venture judges, what would be your primary moat against legacy defense contractors?"
+    ],
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/world/business/americas-military-supply-vessels-still-rely-on-world-war-ii-era-designs-a-20-year-old-founder-wants-to-build-autonomous-alternatives-for-under-1-million-each-and-his-startup-has-raised-6-8-million/articleshow/136391212.cms"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Jeff Dean's Discovery Loop raised a record $1.2 billion seed round.",
+      "blurb": "The former Google chief scientist built the startup's infrastructure entirely using agents."
+    },
+    {
+      "headline": "Salesforce shares dropped 10% after issuing a weak quarterly outlook.",
+      "blurb": "Strong current earnings were overshadowed by conservative forward guidance."
+    },
+    {
+      "headline": "Google launched Gemini 4 Live with faster audio and proactive video.",
+      "blurb": "The new voice models respond three times faster than the previous generation."
+    },
+    {
+      "headline": "Chinese tech giants are shifting billions away from Nvidia chips.",
+      "blurb": "Firms like Tencent and Alibaba are turning to domestic alternatives due to export curbs."
+    },
+    {
+      "headline": "Amazon's cloud chief warned against replacing entry-level workers with AI.",
+      "blurb": "He noted that companies risk aging out their workforce by cutting out young talent."
+    }
+  ],
+  "emailQuestion": "How would you price a hardware-as-a-service model for autonomous defense logistics?"
+}

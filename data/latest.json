@@ -1,81 +1,65 @@
 {
-  "id": "2026-12-01-pm",
+  "id": "2026-12-02-pm",
   "slot": "evening",
-  "date": "2026-12-01",
-  "dateLabel": "Tue, Dec 1, 2026",
+  "date": "2026-12-02",
+  "dateLabel": "Wed, Dec 2, 2026",
   "editionLabel": "Evening edition",
   "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-02T08:45:41.550Z",
+  "generatedAt": "2026-12-03T11:14:48.974Z",
   "greeting": "Evening, Samrudh.",
-  "preheader": "Nvidia's wild ride continues, BlackRock shifts stance, and Meta launches its new $299 AI device.",
+  "preheader": "Jeff Dean raises a massive seed round, Salesforce drops on guidance, and regulatory heat hits Nvidia.",
   "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 1",
+    "asOf": "Close, Dec 2",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,404",
-        "change": "+0.81%",
-        "direction": "up"
+        "value": "7,401",
+        "change": "−0.04%",
+        "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "24,800",
-        "change": "+1.31%",
-        "direction": "up"
+        "value": "24,689",
+        "change": "−0.45%",
+        "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "50,935",
-        "change": "+0.22%",
+        "value": "51,257",
+        "change": "+0.63%",
         "direction": "up"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.05%",
-        "change": "+13 bp",
+        "value": "5.08%",
+        "change": "+2 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,649",
-        "change": "+0.60%",
+        "value": "$3,759",
+        "change": "+2.15%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Nvidia's tumultuous weeks roll on as executives talk up growth and space computing",
-    "body": "Nvidia CFO Colette Kress told a UBS conference that the chip giant's growth plans remain intact following CEO Jensen Huang's brief resignation and reinstatement. Meanwhile, Nvidia announced a new supercomputer plan for AI data centers in space as Huang testified on Capitol Hill.",
+    "headline": "Jeff Dean's New Startup Discovery Loop Raises $1.2 Billion Seed Round",
+    "body": "Former Google chief scientist Jeff Dean has pulled off one of the largest seed rounds in venture capital history for his new startup, Discovery Loop. The company built all of its own infrastructure from scratch using agents, though specific product details remain under wraps.",
     "sources": [
       {
-        "name": "Fox Business",
-        "url": "https://www.foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil"
-      },
-      {
-        "name": "Moneycontrol",
-        "url": "https://www.moneycontrol.com/news/business/markets/stocks-climb-as-ai-trade-revival-spurs-bond-losses-14093352.html"
-      },
-      {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/01/nvidia-cfo-colette-kress-speaks-up-about-recent-leadership-tumult-a-very-interesting-couple-of-weeks/"
-      },
-      {
-        "name": "Newsweek",
-        "url": "https://www.newsweek.com/nvidia-launches-major-space-computing-plan-as-huang-testifies-to-congress-12783993"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
       }
     ],
-    "why": "As a finance major tracking markets, pay attention to how quickly tech sentiment pivots on executive stability and regulatory chatter. These massive swings dictate valuation multiples for your future equity research or investing models.",
-    "kicker": "Markets + Tech",
+    "why": "This is a masterclass in venture scale. It shows how massive institutional backing still chases foundational tech talent building complex agentic infrastructure from day one.",
+    "kicker": "Tech + Artificial Intelligence",
     "figures": [
       {
-        "value": "3.5%",
-        "label": "Nvidia stock jump"
-      },
-      {
-        "value": "1.8%",
-        "label": "Nasdaq 100 rise"
+        "value": "$1.2B",
+        "label": "seed funding"
       }
     ]
   },
@@ -85,26 +69,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "BlackRock upgrades U.S. stocks to overweight after tech dip",
-          "body": "The BlackRock Investment Institute shifted its stance on U.S. equities to optimistic, arguing that November's tech selloff created a strong buying opportunity. The firm expects corporate profits to get a heavy boost from artificial intelligence adoption.",
+          "headline": "Salesforce Shares Tumble 10% on Disappointing Forward Guidance",
+          "body": "Salesforce beat analysts' estimates for its third-quarter earnings and revenue, but its weak forecast for the current quarter sent shares dropping 10% in extended trading.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/blackrock-upgrades-us-stocks-to-overweight-after-tech-sellof/articleshow/136346439.cms"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+            },
+            {
+              "name": "Markets Insider",
+              "url": "https://markets.businessinsider.com/news/stocks/salesforce-stock-crm-drops-10-on-weak-guidance-1036819362"
             }
           ],
-          "why": "This is a great institutional thesis to test in your own portfolio strategies. Look at how large asset managers reallocate capital when sectors take a temporary dip."
+          "why": "A classic lesson in public markets: beating current earnings isn't enough if management signals slowing future demand, which directly impacts your finance and valuation coursework."
         },
         {
-          "headline": "Cyber Monday online sales reach a record $15.6 billion",
-          "body": "Consumer digital spending hit a record high on Cyber Monday, climbing 9.5% compared to the previous year according to new data from Adobe.",
+          "headline": "J.M. Smucker to Expand Production to Meet Record Uncrustables Demand",
+          "body": "Uncrustables net sales have officially surpassed $1 billion, prompting J.M. Smucker to ramp up factory production to handle surging supermarket demand.",
           "sources": [
             {
-              "name": "Fox Business",
-              "url": "https://www.foxbusiness.com/economy/cyber-monday-online-shopping-hits-record-ai-tools-reshape-how-consumers-find-deals"
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/GMA/Food/uncrustables-shortage-jm-smucker-expand-production-meet-demand/story?id=138595703"
             }
           ],
-          "why": "Retail metrics like this show how digital commerce platforms handle peak transactional loads, offering a practical case study for consumer discretionary business models."
+          "why": "Great case study for your operations management classes on managing supply chain bottlenecks when a product hits hyper-growth."
         }
       ]
     },
@@ -113,30 +101,34 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Meta launches its standalone AI device, the Muse Charm, for $299",
-          "body": "Meta's stopwatch-shaped wearable device officially went on sale Tuesday. CEO Mark Zuckerberg announced the rollout of the Tamagotchi-style AI agent hardware as a new test of consumer demand outside of traditional phones and smart glasses.",
+          "headline": "Google Unveils Gemini 4 Live with Faster Voice and Proactive Video",
+          "body": "Google is rolling out its Gemini 4 audio models featuring Gemini 4 Live and Gemini 4 Live Translate, boasting responses three times faster than previous versions.",
           "sources": [
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+            }
+          ],
+          "why": "Keeping tabs on how fast consumer AI voice interfaces are evolving will influence how you pitch software features in future startup projects."
+        },
+        {
+          "headline": "Chinese Tech Giants Pivot Budgets Away From Nvidia After Export Curbs",
+          "body": "Major Chinese firms like Tencent, Alibaba, and ByteDance are shifting billions of dollars toward domestic chip suppliers such as Huawei and Cambricon following new U.S. export restrictions.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/china-tech-firms-rethink-nvidia-ai-chip-spending-3810439"
             },
             {
               "name": "New York Post",
-              "url": "https://nypost.com/2026/12/01/business/meta-launches-first-ai-powered-device-muse-charm-for-299/"
+              "url": "https://nypost.com/2026/12/02/business/chinas-tech-giants-look-to-ditch-nvidia-chips-in-wake-of-us-restrictions-report/"
             }
           ],
-          "why": "Hardware product launches with integrated AI agents will test whether consumers want dedicated gadgets or if software features on existing phones are enough."
-        },
-        {
-          "headline": "Amazon unveils budget-friendly AI model Ergo to rival OpenAI and Anthropic",
-          "body": "Amazon introduced a new AI model named Ergo on Tuesday, positioning the system as a lower-cost alternative designed to undercut competitors in enterprise software deployment.",
-          "sources": [
-            {
-              "name": "The Telegraph",
-              "url": "https://www.telegraph.co.uk/business/2026/12/01/amazon-launches-new-ai-model-undercut-anthropic-and-openai/"
-            }
-          ],
-          "why": "Price wars in infrastructure and foundation models compress margins for providers while cutting costs for startups building applications on top of them."
+          "why": "Shows how geopolitical friction and trade policy can instantly force massive enterprise customers to completely redesign their supply chains and vendor relationships."
         }
       ]
     },
@@ -145,15 +137,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Recent graduates lean heavily on networking as AI reshapes entry-level hiring",
-          "body": "As employers increasingly rely on artificial intelligence tools to screen resumes and conduct initial interviews, recent college graduates note that direct networking has become essential for landing entry-level roles.",
+          "headline": "Amazon Cloud Chief Warns Against Replacing Entry-Level Roles with AI",
+          "body": "Amazon's cloud computing head told reporters that companies making the mistake of replacing young entry-level workers with artificial intelligence will age out their workforce and lose fresh ideas.",
           "sources": [
             {
-              "name": "Los Angeles Times",
-              "url": "https://www.latimes.com/california/story/2026-12-01/ai-hiring-tools-recent-college-grads-job-search"
+              "name": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629"
             }
           ],
-          "why": "Since you are eyeing consulting and finance, this highlights why building real relationships with alumni and recruiters matters far more than just cold-applying online."
+          "why": "Reassuring perspective for your upcoming internship hunt, proving that top tech leaders still value the energy and unique perspective fresh graduates bring."
+        },
+        {
+          "headline": "IIT Campus Placements Shift Toward Internships Over Standard Coding Roles",
+          "body": "Recruiters at top Indian engineering campuses are moving away from conventional placement drives, choosing instead to hire through internships and extend pre-placement offers.",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/education/news/fewer-software-roles-new-recruiters-reshape-iit-campus-placements-126120201407_1.html"
+            }
+          ],
+          "why": "Highlights why securing early internships is becoming the standard recruiting funnel over traditional interview days."
         }
       ]
     },
@@ -162,8 +165,8 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine poll shows independents on the rise in Orange County",
-          "body": "A new survey from the UC Irvine School of Social Ecology reveals that a growing share of Orange County voters identify as independents following the midterm elections.",
+          "headline": "Poll Shows Independents on the Rise in Orange County After Midterms",
+          "body": "A new poll from the UC Irvine School of Social Ecology reveals that voter identification as independents is growing across Orange County following the midterm elections.",
           "sources": [
             {
               "name": "Los Angeles Times",
@@ -172,74 +175,54 @@
           ]
         }
       ]
-    },
-    {
-      "key": "tennis",
-      "title": "Tennis",
-      "stories": [
-        {
-          "headline": "Carlos Alcaraz eyes historic Grand Slam feat at upcoming Australian Open",
-          "body": "Coming off a long winning streak and a tight season finish, seven-time Grand Slam champion Carlos Alcaraz has a chance at the Australian Open to become the first male player to defend a major title on hard, grass, and clay courts.",
-          "sources": [
-            {
-              "name": "SPORTbible",
-              "url": "https://www.sportbible.com/tennis/carlos-alcaraz-historic-record-australian-open-federer-nadal-djokovic-940311-20261201"
-            }
-          ]
-        }
-      ]
     }
   ],
   "term": {
-    "name": "Series A",
-    "definition": "A Series A is a startup's first major institutional venture capital round, usually raising between $2 million and $15 million. At this stage, founders have typically moved past the initial idea phase and have built a working product with early traction. Investors look closely at customer retention and revenue potential before writing these checks.",
+    "name": "Seed Round",
+    "definition": "The very first official round of institutional equity financing a startup raises, typically used to fund early product development, initial team building, and market validation. Jeff Dean's startup Discovery Loop just raised a staggering $1.2 billion seed round, proving that elite founders can command massive capital even before launching a commercial product.",
     "sources": [
       {
-        "name": "TechStartups.com",
-        "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/"
-      },
-      {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
       }
     ]
   },
   "serve": {
-    "headline": "Petual raised $25 million in Series A funding to automate SOX compliance with AI agents",
-    "body": "The San Francisco-based AI startup builds tools to handle routine financial control testing and audit preparation for public companies. ICONIQ led the round with backing from Andreessen Horowitz.",
+    "headline": "Bulwark Dynamics raised $6.8 million to build autonomous military supply vessels",
+    "body": "Founded in 2025, the startup is developing unmanned landing craft called Caravel vessels to deliver supplies to remote beaches without putting human crews at risk, backed by a partnership with Onomichi Dockyard.",
     "questions": [
-      "How can an early-stage startup convince heavily regulated public companies to trust compliance tasks to AI agents?",
-      "What pricing model makes the most sense when selling risk management software to enterprise clients?",
-      "If you were auditing Petual's financial controls, what failure point would you check first?"
+      "How would you price a hardware-as-a-service model for autonomous defense logistics?",
+      "What are the main insurance and liability hurdles when deploying uncrewed vessels?",
+      "If you were pitching this to Merage venture judges, what would be your primary moat against legacy defense contractors?"
     ],
     "sources": [
       {
-        "name": "TechStartups.com",
-        "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/"
-      },
-      {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/world/business/americas-military-supply-vessels-still-rely-on-world-war-ii-era-designs-a-20-year-old-founder-wants-to-build-autonomous-alternatives-for-under-1-million-each-and-his-startup-has-raised-6-8-million/articleshow/136391212.cms"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nvidia's leadership and growth plans stay in focus.",
-      "blurb": "Executives reaffirmed targets while the company pitched space computing."
+      "headline": "Jeff Dean's Discovery Loop raised a record $1.2 billion seed round.",
+      "blurb": "The former Google chief scientist built the startup's infrastructure entirely using agents."
     },
     {
-      "headline": "BlackRock shifts U.S. stocks to overweight.",
-      "blurb": "The firm views November's tech sector pullback as a strong buying window."
+      "headline": "Salesforce shares dropped 10% after issuing a weak quarterly outlook.",
+      "blurb": "Strong current earnings were overshadowed by conservative forward guidance."
     },
     {
-      "headline": "Meta's Muse Charm goes on sale for $299.",
-      "blurb": "The stopwatch-sized wearable tests consumer demand for dedicated AI hardware."
+      "headline": "Google launched Gemini 4 Live with faster audio and proactive video.",
+      "blurb": "The new voice models respond three times faster than the previous generation."
     },
     {
-      "headline": "Amazon debuts lower-cost Ergo AI model.",
-      "blurb": "The retail giant aims to undercut competitors on enterprise software pricing."
+      "headline": "Chinese tech giants are shifting billions away from Nvidia chips.",
+      "blurb": "Firms like Tencent and Alibaba are turning to domestic alternatives due to export curbs."
+    },
+    {
+      "headline": "Amazon's cloud chief warned against replacing entry-level workers with AI.",
+      "blurb": "He noted that companies risk aging out their workforce by cutting out young talent."
     }
   ],
-  "emailQuestion": "How can an early-stage startup convince heavily regulated public companies to trust compliance tasks to AI agents?"
+  "emailQuestion": "How would you price a hardware-as-a-service model for autonomous defense logistics?"
 }
