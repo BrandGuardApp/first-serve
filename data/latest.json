@@ -1,65 +1,77 @@
 {
-  "id": "2026-12-02-pm",
+  "id": "2026-12-03-pm",
   "slot": "evening",
-  "date": "2026-12-02",
-  "dateLabel": "Wed, Dec 2, 2026",
+  "date": "2026-12-03",
+  "dateLabel": "Thu, Dec 3, 2026",
   "editionLabel": "Evening edition",
   "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-03T11:14:48.974Z",
+  "generatedAt": "2026-12-04T07:46:58.562Z",
   "greeting": "Evening, Samrudh.",
-  "preheader": "Jeff Dean raises a massive seed round, Salesforce drops on guidance, and regulatory heat hits Nvidia.",
+  "preheader": "Nvidia faces Senate heat, Tesla targets a SpaceX merger, and cybersecurity stocks rally.",
   "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 2",
+    "asOf": "Close, Dec 3",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,401",
-        "change": "−0.04%",
-        "direction": "down"
+        "value": "7,406",
+        "change": "+0.06%",
+        "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "24,689",
-        "change": "−0.45%",
-        "direction": "down"
+        "value": "24,773",
+        "change": "+0.34%",
+        "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "51,257",
-        "change": "+0.63%",
-        "direction": "up"
+        "value": "51,157",
+        "change": "−0.20%",
+        "direction": "down"
       },
       {
         "name": "10-yr Treasury",
         "value": "5.08%",
-        "change": "+2 bp",
-        "direction": "up"
+        "change": "0 bp",
+        "direction": "flat"
       },
       {
         "name": "Gold",
-        "value": "$3,759",
-        "change": "+2.15%",
-        "direction": "up"
+        "value": "$3,663",
+        "change": "−2.87%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Jeff Dean's New Startup Discovery Loop Raises $1.2 Billion Seed Round",
-    "body": "Former Google chief scientist Jeff Dean has pulled off one of the largest seed rounds in venture capital history for his new startup, Discovery Loop. The company built all of its own infrastructure from scratch using agents, though specific product details remain under wraps.",
+    "headline": "Nvidia CEO Grilled by Senate Over Smuggled Chips and Export Controls",
+    "body": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee regarding how advanced AI chips were smuggled into China despite export limits. Huang insisted the company complied with U.S. laws, but the panel voted to subpoena Commerce Secretary Howard Lutnick following the testimony.",
     "sources": [
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        "name": "Futurism",
+        "url": "https://futurism.com/future-society/jensen-huang-employee-relationship-on-leave"
+      },
+      {
+        "name": "SBS Australia",
+        "url": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
+      },
+      {
+        "name": "AL.com",
+        "url": "https://www.al.com/politics/2026/12/katie-britts-office-says-senate-panel-votes-to-subpoena-commerce-secretary-after-nvidia-ceo-hearing.html"
+      },
+      {
+        "name": "Cable News Network",
+        "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-hearing-takeaways"
       }
     ],
-    "why": "This is a masterclass in venture scale. It shows how massive institutional backing still chases foundational tech talent building complex agentic infrastructure from day one.",
-    "kicker": "Tech + Artificial Intelligence",
+    "why": "Tracking how trade restrictions impact hardware supply chains is key for your finance and strategy coursework.",
+    "kicker": "SEMICONDUCTORS & POLICY",
     "figures": [
       {
-        "value": "$1.2B",
-        "label": "seed funding"
+        "value": "3 hours",
+        "label": "Senate hearing duration"
       }
     ]
   },
@@ -69,30 +81,34 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Salesforce Shares Tumble 10% on Disappointing Forward Guidance",
-          "body": "Salesforce beat analysts' estimates for its third-quarter earnings and revenue, but its weak forecast for the current quarter sent shares dropping 10% in extended trading.",
+          "headline": "Tesla and SpaceX Reportedly Target Pre-Christmas Merger Deal",
+          "body": "Negotiations are underway to unite Elon Musk's electric vehicle, aerospace, robotics, and AI businesses under a single corporate entity. The proposed stock deal would merge his two most valuable companies into one conglomerate.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
-            },
-            {
-              "name": "Markets Insider",
-              "url": "https://markets.businessinsider.com/news/stocks/salesforce-stock-crm-drops-10-on-weak-guidance-1036819362"
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493"
             }
           ],
-          "why": "A classic lesson in public markets: beating current earnings isn't enough if management signals slowing future demand, which directly impacts your finance and valuation coursework."
+          "why": "Mega-mergers test corporate valuation models you study in business school, especially when combining hardware manufacturing with aerospace."
         },
         {
-          "headline": "J.M. Smucker to Expand Production to Meet Record Uncrustables Demand",
-          "body": "Uncrustables net sales have officially surpassed $1 billion, prompting J.M. Smucker to ramp up factory production to handle surging supermarket demand.",
+          "headline": "Government Encryption Warnings Trigger Rotation from Crypto to Cybersecurity",
+          "body": "U.S. government warnings about quantum computing threats to cryptography sparked a sudden market shift. Cybersecurity firms like CrowdStrike, Fortinet, and IonQ saw sharp gains, while crypto-related shares fell on security concerns.",
           "sources": [
             {
-              "name": "ABC News - Breaking News, Latest News and Videos",
-              "url": "https://abcnews.com/GMA/Food/uncrustables-shortage-jm-smucker-expand-production-meet-demand/story?id=138595703"
+              "name": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/03/ionq-is-up-46-in-a-week-can-ionq-stock-get-back-to-50/"
+            },
+            {
+              "name": "Crypto Breaking News",
+              "url": "https://www.cryptobreaking.com/crypto-shares-drop-as-investors/"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cybersecurity-stocks-rally-as-encryption-concerns-weigh-on-crypto-shares/articleshow/136433331.cms"
             }
           ],
-          "why": "Great case study for your operations management classes on managing supply chain bottlenecks when a product hits hyper-growth."
+          "why": "Sector rotations demonstrate how fast policy warnings reallocate capital across tech asset classes."
         }
       ]
     },
@@ -101,34 +117,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Google Unveils Gemini 4 Live with Faster Voice and Proactive Video",
-          "body": "Google is rolling out its Gemini 4 audio models featuring Gemini 4 Live and Gemini 4 Live Translate, boasting responses three times faster than previous versions.",
+          "headline": "Google Labs Unveils Pillowfort for AI-Assisted Game Building",
+          "body": "Google Labs launched an experimental app called Pillowfort that lets creators generate playable 2D and 3D games within minutes. The tool is available to users aged 18 and older.",
           "sources": [
             {
-              "name": "Ars Technica",
-              "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+              "name": "Game Developer",
+              "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
             },
             {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
             }
           ],
-          "why": "Keeping tabs on how fast consumer AI voice interfaces are evolving will influence how you pitch software features in future startup projects."
+          "why": "Rapid prototyping tools lower the barrier for non-technical founders to launch product MVPs quickly."
         },
         {
-          "headline": "Chinese Tech Giants Pivot Budgets Away From Nvidia After Export Curbs",
-          "body": "Major Chinese firms like Tencent, Alibaba, and ByteDance are shifting billions of dollars toward domestic chip suppliers such as Huawei and Cambricon following new U.S. export restrictions.",
+          "headline": "Chinese AI Experts Push Back Against U.S. Calls to Slow AI Safety Model Scoping",
+          "body": "While U.S. leaders at OpenAI and Anthropic advocate voluntarily slowing down advanced AI development over control risks, top Chinese researchers argue that rapid development remains paramount. They favor targeted safeguards instead of pausing progress.",
           "sources": [
             {
               "name": "International Business Times",
-              "url": "https://www.ibtimes.com/china-tech-firms-rethink-nvidia-ai-chip-spending-3810439"
-            },
-            {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/02/business/chinas-tech-giants-look-to-ditch-nvidia-chips-in-wake-of-us-restrictions-report/"
+              "url": "https://www.ibtimes.com/chinese-researchers-frontier-ai-safety-safeguards-3810489"
             }
           ],
-          "why": "Shows how geopolitical friction and trade policy can instantly force massive enterprise customers to completely redesign their supply chains and vendor relationships."
+          "why": "Understanding global regulatory dynamics helps you evaluate international venture capital risks."
         }
       ]
     },
@@ -137,26 +149,15 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Amazon Cloud Chief Warns Against Replacing Entry-Level Roles with AI",
-          "body": "Amazon's cloud computing head told reporters that companies making the mistake of replacing young entry-level workers with artificial intelligence will age out their workforce and lose fresh ideas.",
+          "headline": "Bain & Company Report Warns AI Could Widen Finance Gender Gap",
+          "body": "A report from Cambridge Judge Business School, Bain & Company, and Nationwide warns that AI deployment could concentrate women in back-office roles rather than revenue-generating positions. The authors urge CEOs to directly oversee AI deployment decisions to ensure equal access to high-impact roles.",
           "sources": [
             {
-              "name": "Malay Mail",
-              "url": "https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629"
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-ai-widen-gender-gap-bosses.html"
             }
           ],
-          "why": "Reassuring perspective for your upcoming internship hunt, proving that top tech leaders still value the energy and unique perspective fresh graduates bring."
-        },
-        {
-          "headline": "IIT Campus Placements Shift Toward Internships Over Standard Coding Roles",
-          "body": "Recruiters at top Indian engineering campuses are moving away from conventional placement drives, choosing instead to hire through internships and extend pre-placement offers.",
-          "sources": [
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/education/news/fewer-software-roles-new-recruiters-reshape-iit-campus-placements-126120201407_1.html"
-            }
-          ],
-          "why": "Highlights why securing early internships is becoming the standard recruiting funnel over traditional interview days."
+          "why": "Organizational decisions on AI allocation shape entry-level career progression and long-term executive tracks in consulting and banking."
         }
       ]
     },
@@ -165,12 +166,28 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "Poll Shows Independents on the Rise in Orange County After Midterms",
-          "body": "A new poll from the UC Irvine School of Social Ecology reveals that voter identification as independents is growing across Orange County following the midterm elections.",
+          "headline": "UC Irvine Men's Basketball Hosts UC Riverside Seeking 4th Straight Home Win",
+          "body": "The UC Irvine Anteaters (4-3) face the UC Riverside Highlanders at home on Thursday evening. UCI is looking to extend its three-game home winning streak.",
           "sources": [
             {
-              "name": "Los Angeles Times",
-              "url": "https://www.latimes.com/socal/daily-pilot/entertainment/story/2026-12-01/oc-independents-poll"
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/uc-irvine-takes-on-uc-riverside-looks-for-4th-straight-home-win/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Nick Kyrgios and Serena Williams Reportedly Target Australian Open Comebacks",
+          "body": "Australian Open director Andrew Abdo indicated that both Nick Kyrgios and Serena Williams are strongly interested in securing wildcards for the upcoming tournament in Melbourne.",
+          "sources": [
+            {
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/nick-kyrgios-tennis-return-ex-doubles-partner-australian-open-694262-20261202"
             }
           ]
         }
@@ -178,51 +195,51 @@
     }
   ],
   "term": {
-    "name": "Seed Round",
-    "definition": "The very first official round of institutional equity financing a startup raises, typically used to fund early product development, initial team building, and market validation. Jeff Dean's startup Discovery Loop just raised a staggering $1.2 billion seed round, proving that elite founders can command massive capital even before launching a commercial product.",
+    "name": "Equity Swap",
+    "definition": "An equity swap is a financial transaction where companies exchange equity shares or asset-backed cash flows instead of paying cash. In corporate acquisitions, firms issue new shares to acquire assets without taking on additional debt. Today's news noted APL Apollo using an equity swap to acquire Tata Steel assets while protecting its balance sheet.",
     "sources": [
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/apl-apollo-to-use-equity-swap-for-tata-steel-asset-merger-says-cso-anubhav-gupta/articleshow/136433367.cms"
       }
     ]
   },
   "serve": {
-    "headline": "Bulwark Dynamics raised $6.8 million to build autonomous military supply vessels",
-    "body": "Founded in 2025, the startup is developing unmanned landing craft called Caravel vessels to deliver supplies to remote beaches without putting human crews at risk, backed by a partnership with Onomichi Dockyard.",
+    "headline": "Cognition AI raised $3 billion at a $78 billion valuation",
+    "body": "Cognition AI secured over $3 billion in new funding to expand its AI coding tools. The massive round was led by venture firms including Founders Fund, General Catalyst, Khosla Ventures, and Lightspeed Venture Partners.",
     "questions": [
-      "How would you price a hardware-as-a-service model for autonomous defense logistics?",
-      "What are the main insurance and liability hurdles when deploying uncrewed vessels?",
-      "If you were pitching this to Merage venture judges, what would be your primary moat against legacy defense contractors?"
+      "How will automated coding platforms change the technical skills required for first-time founders?",
+      "What edge do pure-play AI software tools have when competing against incumbent tech giants?",
+      "Could you build a software prototype on campus using AI tools without hiring a technical co-founder?"
     ],
     "sources": [
       {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/world/business/americas-military-supply-vessels-still-rely-on-world-war-ii-era-designs-a-20-year-old-founder-wants-to-build-autonomous-alternatives-for-under-1-million-each-and-his-startup-has-raised-6-8-million/articleshow/136391212.cms"
+        "name": "Livemint",
+        "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Jeff Dean's Discovery Loop raised a record $1.2 billion seed round.",
-      "blurb": "The former Google chief scientist built the startup's infrastructure entirely using agents."
+      "headline": "Nvidia CEO Jensen Huang faced intense Senate questioning over chip export controls.",
+      "blurb": "Senators probed how advanced AI hardware reached China, leading to a vote subpoenaing the Commerce Secretary."
     },
     {
-      "headline": "Salesforce shares dropped 10% after issuing a weak quarterly outlook.",
-      "blurb": "Strong current earnings were overshadowed by conservative forward guidance."
+      "headline": "Tesla and SpaceX are negotiating a merger deal ahead of the holidays.",
+      "blurb": "The potential stock transaction would bring electric vehicles, aerospace, and robotics under one corporate roof."
     },
     {
-      "headline": "Google launched Gemini 4 Live with faster audio and proactive video.",
-      "blurb": "The new voice models respond three times faster than the previous generation."
+      "headline": "Government encryption advisories sparked a sharp rally in cybersecurity equities.",
+      "blurb": "Investors rotated out of crypto assets and into network defense firms amid quantum computing concerns."
     },
     {
-      "headline": "Chinese tech giants are shifting billions away from Nvidia chips.",
-      "blurb": "Firms like Tencent and Alibaba are turning to domestic alternatives due to export curbs."
+      "headline": "Google Labs launched Pillowfort to help creators generate games quickly.",
+      "blurb": "The experimental app allows users to build playable 2D and 3D titles in a few minutes."
     },
     {
-      "headline": "Amazon's cloud chief warned against replacing entry-level workers with AI.",
-      "blurb": "He noted that companies risk aging out their workforce by cutting out young talent."
+      "headline": "A Bain report warns that AI tools could widen the finance gender gap.",
+      "blurb": "Researchers urge executives to ensure female professionals remain positioned in revenue-generating roles."
     }
   ],
-  "emailQuestion": "How would you price a hardware-as-a-service model for autonomous defense logistics?"
+  "emailQuestion": "How will automated coding platforms change the technical skills required for first-time founders?"
 }

@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-03-pm",
+  "slot": "evening",
+  "date": "2026-12-03",
+  "dateLabel": "Thu, Dec 3, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-04T07:46:58.562Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia faces Senate heat, Tesla targets a SpaceX merger, and cybersecurity stocks rally.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 3",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,406",
+        "change": "+0.06%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,773",
+        "change": "+0.34%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "51,157",
+        "change": "−0.20%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.08%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,663",
+        "change": "−2.87%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia CEO Grilled by Senate Over Smuggled Chips and Export Controls",
+    "body": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee regarding how advanced AI chips were smuggled into China despite export limits. Huang insisted the company complied with U.S. laws, but the panel voted to subpoena Commerce Secretary Howard Lutnick following the testimony.",
+    "sources": [
+      {
+        "name": "Futurism",
+        "url": "https://futurism.com/future-society/jensen-huang-employee-relationship-on-leave"
+      },
+      {
+        "name": "SBS Australia",
+        "url": "https://www.sbs.com.au/news/article/nvidia-ceo-jensen-huang-senate-testimony-ai-chips-smuggled-china/0cabvddh0"
+      },
+      {
+        "name": "AL.com",
+        "url": "https://www.al.com/politics/2026/12/katie-britts-office-says-senate-panel-votes-to-subpoena-commerce-secretary-after-nvidia-ceo-hearing.html"
+      },
+      {
+        "name": "Cable News Network",
+        "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-hearing-takeaways"
+      }
+    ],
+    "why": "Tracking how trade restrictions impact hardware supply chains is key for your finance and strategy coursework.",
+    "kicker": "SEMICONDUCTORS & POLICY",
+    "figures": [
+      {
+        "value": "3 hours",
+        "label": "Senate hearing duration"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Tesla and SpaceX Reportedly Target Pre-Christmas Merger Deal",
+          "body": "Negotiations are underway to unite Elon Musk's electric vehicle, aerospace, robotics, and AI businesses under a single corporate entity. The proposed stock deal would merge his two most valuable companies into one conglomerate.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493"
+            }
+          ],
+          "why": "Mega-mergers test corporate valuation models you study in business school, especially when combining hardware manufacturing with aerospace."
+        },
+        {
+          "headline": "Government Encryption Warnings Trigger Rotation from Crypto to Cybersecurity",
+          "body": "U.S. government warnings about quantum computing threats to cryptography sparked a sudden market shift. Cybersecurity firms like CrowdStrike, Fortinet, and IonQ saw sharp gains, while crypto-related shares fell on security concerns.",
+          "sources": [
+            {
+              "name": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/03/ionq-is-up-46-in-a-week-can-ionq-stock-get-back-to-50/"
+            },
+            {
+              "name": "Crypto Breaking News",
+              "url": "https://www.cryptobreaking.com/crypto-shares-drop-as-investors/"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cybersecurity-stocks-rally-as-encryption-concerns-weigh-on-crypto-shares/articleshow/136433331.cms"
+            }
+          ],
+          "why": "Sector rotations demonstrate how fast policy warnings reallocate capital across tech asset classes."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Google Labs Unveils Pillowfort for AI-Assisted Game Building",
+          "body": "Google Labs launched an experimental app called Pillowfort that lets creators generate playable 2D and 3D games within minutes. The tool is available to users aged 18 and older.",
+          "sources": [
+            {
+              "name": "Game Developer",
+              "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
+            }
+          ],
+          "why": "Rapid prototyping tools lower the barrier for non-technical founders to launch product MVPs quickly."
+        },
+        {
+          "headline": "Chinese AI Experts Push Back Against U.S. Calls to Slow AI Safety Model Scoping",
+          "body": "While U.S. leaders at OpenAI and Anthropic advocate voluntarily slowing down advanced AI development over control risks, top Chinese researchers argue that rapid development remains paramount. They favor targeted safeguards instead of pausing progress.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/chinese-researchers-frontier-ai-safety-safeguards-3810489"
+            }
+          ],
+          "why": "Understanding global regulatory dynamics helps you evaluate international venture capital risks."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Bain & Company Report Warns AI Could Widen Finance Gender Gap",
+          "body": "A report from Cambridge Judge Business School, Bain & Company, and Nationwide warns that AI deployment could concentrate women in back-office roles rather than revenue-generating positions. The authors urge CEOs to directly oversee AI deployment decisions to ensure equal access to high-impact roles.",
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-ai-widen-gender-gap-bosses.html"
+            }
+          ],
+          "why": "Organizational decisions on AI allocation shape entry-level career progression and long-term executive tracks in consulting and banking."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Men's Basketball Hosts UC Riverside Seeking 4th Straight Home Win",
+          "body": "The UC Irvine Anteaters (4-3) face the UC Riverside Highlanders at home on Thursday evening. UCI is looking to extend its three-game home winning streak.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/uc-irvine-takes-on-uc-riverside-looks-for-4th-straight-home-win/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Nick Kyrgios and Serena Williams Reportedly Target Australian Open Comebacks",
+          "body": "Australian Open director Andrew Abdo indicated that both Nick Kyrgios and Serena Williams are strongly interested in securing wildcards for the upcoming tournament in Melbourne.",
+          "sources": [
+            {
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/nick-kyrgios-tennis-return-ex-doubles-partner-australian-open-694262-20261202"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Equity Swap",
+    "definition": "An equity swap is a financial transaction where companies exchange equity shares or asset-backed cash flows instead of paying cash. In corporate acquisitions, firms issue new shares to acquire assets without taking on additional debt. Today's news noted APL Apollo using an equity swap to acquire Tata Steel assets while protecting its balance sheet.",
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/apl-apollo-to-use-equity-swap-for-tata-steel-asset-merger-says-cso-anubhav-gupta/articleshow/136433367.cms"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Cognition AI raised $3 billion at a $78 billion valuation",
+    "body": "Cognition AI secured over $3 billion in new funding to expand its AI coding tools. The massive round was led by venture firms including Founders Fund, General Catalyst, Khosla Ventures, and Lightspeed Venture Partners.",
+    "questions": [
+      "How will automated coding platforms change the technical skills required for first-time founders?",
+      "What edge do pure-play AI software tools have when competing against incumbent tech giants?",
+      "Could you build a software prototype on campus using AI tools without hiring a technical co-founder?"
+    ],
+    "sources": [
+      {
+        "name": "Livemint",
+        "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia CEO Jensen Huang faced intense Senate questioning over chip export controls.",
+      "blurb": "Senators probed how advanced AI hardware reached China, leading to a vote subpoenaing the Commerce Secretary."
+    },
+    {
+      "headline": "Tesla and SpaceX are negotiating a merger deal ahead of the holidays.",
+      "blurb": "The potential stock transaction would bring electric vehicles, aerospace, and robotics under one corporate roof."
+    },
+    {
+      "headline": "Government encryption advisories sparked a sharp rally in cybersecurity equities.",
+      "blurb": "Investors rotated out of crypto assets and into network defense firms amid quantum computing concerns."
+    },
+    {
+      "headline": "Google Labs launched Pillowfort to help creators generate games quickly.",
+      "blurb": "The experimental app allows users to build playable 2D and 3D titles in a few minutes."
+    },
+    {
+      "headline": "A Bain report warns that AI tools could widen the finance gender gap.",
+      "blurb": "Researchers urge executives to ensure female professionals remain positioned in revenue-generating roles."
+    }
+  ],
+  "emailQuestion": "How will automated coding platforms change the technical skills required for first-time founders?"
+}
