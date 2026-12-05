@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-04-pm",
+  "slot": "evening",
+  "date": "2026-12-04",
+  "dateLabel": "Fri, Dec 4, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-05T07:21:45.580Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia delays SEC filing, Icahn Enterprises hits a record low, and UCI men's basketball wins.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 4",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "−1.47%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,187",
+        "change": "−2.37%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,761",
+        "change": "−0.77%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.02%",
+        "change": "−5 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,783",
+        "change": "+0.33%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia misses SEC filing deadline amid internal investigation",
+    "body": "Nvidia failed to submit its quarterly report by the Dec. 4 deadline after uncovering weaknesses in its internal controls over financial reporting. The disclosure comes during an investigation into CEO Jensen Huang's personal relationships, sending Nvidia shares down 8.5% and pulling down broader tech indices.",
+    "sources": [
+      {
+        "name": "Semafor",
+        "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+      },
+      {
+        "name": "Times Now",
+        "url": "https://www.timesnownews.com/world/us/us-news/nvidia-expected-to-delay-quarterly-filing-after-rough-week-for-ceo-jensen-huang-article-156614525"
+      },
+      {
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+      }
+    ],
+    "why": "Delayed filings and internal control red flags are immediate alarm bells for equity analysts. If you examine tech valuations or corporate governance in your Merage courses, watch how fast accounting uncertainty erodes an industry leader's multiple.",
+    "kicker": "Markets + Governance",
+    "figures": [
+      {
+        "value": "8.5%",
+        "label": "share price drop"
+      },
+      {
+        "value": "Dec. 4",
+        "label": "SEC filing deadline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Warren Buffett buried in private family service",
+          "body": "Legendary investor and longtime Berkshire Hathaway chairman Warren Buffett was laid to rest in a small family ceremony on Thursday in Omaha, Nebraska.",
+          "sources": [
+            {
+              "name": "WOWT",
+              "url": "https://www.wowt.com/2026/12/04/warren-buffett-buried-small-family-ceremony-ap-reports/"
+            }
+          ],
+          "why": "Buffett's core discipline of value investing, buying companies with durable competitive moats, and keeping dry powder for market corrections is central to every fundamental finance class you will take."
+        },
+        {
+          "headline": "Icahn Enterprises sinks to record low as bondholders organize",
+          "body": "Shares of Carl Icahn's firm Icahn Enterprises fell to an all-time low after reports indicated bondholders hired law firm Davis Polk & Wardwell to assess their legal options while company debt trades at depressed levels.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
+            }
+          ],
+          "why": "When bondholders hire restructuring counsel, turnaround consultants and distressed debt investors step in to analyze liquidity, covenants, and capital structure fixes."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "PUBG creator's studio files for bankruptcy after gen-AI game flops",
+          "body": "PlayerUnknown Productions, launched by PUBG creator Brendan Greene, filed for bankruptcy following poor reception of its generative AI title, Prologue: Go Wayback.",
+          "sources": [
+            {
+              "name": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops"
+            }
+          ],
+          "why": "For aspiring founders, betting an entire product roadmap on generative AI novelties without verifying customer appetite burns through capital rapidly."
+        },
+        {
+          "headline": "Major US tech firms agree to AI oversight standards by 2027",
+          "body": "Leading US artificial intelligence developers agreed to set baseline oversight standards by Jan. 31, 2027, and retain independent external auditors to verify model safety under a White House agreement.",
+          "sources": [
+            {
+              "name": "Sputnik News",
+              "url": "https://sputnikglobe.com/20261204/us-tech-companies-to-introduce-ai-oversight-standards-by-2027-white-house-1125190015.html"
+            }
+          ],
+          "why": "Independent safety audits will create an entirely new compliance and assurance service line at top advisory firms where you might recruit for consulting internships."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte faces scrutiny over dual role in EU carbon market",
+          "body": "Deloitte drew conflict-of-interest concerns in Europe after purchasing EU-certified carbon removal credits while concurrently advising the European Commission on how corporations should use them.",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/04/deloittes-dual-role-raises-conflict-of-interest-concerns-in-eu-carbon-market"
+            }
+          ],
+          "why": "Balancing advisory contracts with commercial activities is one of the most critical ethical and reputational issues you will debate in consulting case prep."
+        },
+        {
+          "headline": "McKinsey report shows AI freeing operational cash for automation",
+          "body": "A new McKinsey study found companies can fund automation projects by deploying AI to identify and release working capital tied up in inventory, equipment purchases, and unpaid customer invoices.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms"
+            }
+          ],
+          "why": "Unlocking trapped working capital is staple management consulting work, making this a useful efficiency lever to cite in business plan competitions."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Anteaters hold off UC Riverside 87-78 in Big West opener",
+          "body": "The UC Irvine men's basketball team surrendered most of a 23-point lead before securing an 87-78 victory over UC Riverside. Tama Isaac led the Anteaters with a career-high 25 points, six rebounds, and five assists.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/03/uc-irvine-men-blow-big-lead-but-beat-uc-riverside-in-big-west-opener/"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/isaac-puts-up-25-in-uc-irvines-87-78-win-over-uc-riverside/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Taylor Fritz wins World Team Tennis matches, addresses tour grind",
+          "body": "Representing the New York Empire, Taylor Fritz defeated Jordan Lee 6-4 and Gabriel Diallo 6-3 in World Team Tennis play while countering critics who question the physical and mental stress of the pro tennis calendar.",
+          "sources": [
+            {
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-so-much-stress-taylor-fritz-hits-back-at-haters-questioning-the-atp-tours-grueling-demands/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Internal controls",
+    "definition": "The formal accounting policies, review procedures, and system safeguards a company uses to guarantee financial accuracy and prevent fraud. Public companies must regularly audit these mechanisms under securities law. When a business discovers control deficiencies, it can trigger delayed earnings reports and immediate drops in stock valuation.",
+    "sources": [
+      {
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Panthalassa raises $250M for ocean wave-powered data centers",
+    "body": "Portland-based startup Panthalassa raised $250 million at a $1.95 billion valuation in a round backed by Peter Thiel. The company builds floating AI data centers powered by ocean wave energy to bypass terrestrial power and land constraints.",
+    "questions": [
+      "If data center power demand doubles, how can offshore infrastructure compete on network latency and maintenance costs against land-based facilities?",
+      "What maritime and environmental regulations would an ocean compute startup face when deploying in coastal waters?",
+      "How could Southern California coastal supply chains serve specialized marine tech companies like this?"
+    ],
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/04/peter-thiel-backed-panthalassa-raises-250m-at-1-95b-valuation-to-build-wave-powered-ai-data-centers-at-sea/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia missed its SEC quarterly deadline due to internal control deficiencies.",
+      "blurb": "Shares fell 8.5% while the company investigates matters surrounding CEO Jensen Huang."
+    },
+    {
+      "headline": "Icahn Enterprises dropped to an all-time low as bondholders organized.",
+      "blurb": "Creditors retained law firm Davis Polk as the investment firm's debt faced steep selloffs."
+    },
+    {
+      "headline": "PUBG's creator saw his startup file for bankruptcy after an AI title flopped.",
+      "blurb": "PlayerUnknown Productions collapsed following weak commercial interest in its gen-AI project."
+    },
+    {
+      "headline": "Deloitte drew conflict-of-interest scrutiny over its EU carbon market roles.",
+      "blurb": "The firm purchased carbon credits while serving as an adviser to EU regulators on market rules."
+    },
+    {
+      "headline": "Peter Thiel backed wave-powered data center startup Panthalassa at a $1.95B valuation.",
+      "blurb": "The startup secured $250 million to deploy floating AI compute facilities in the Pacific Ocean."
+    }
+  ],
+  "emailQuestion": "If data center power demand doubles, how can offshore infrastructure compete on network latency and maintenance costs against land-based facilities?"
+}

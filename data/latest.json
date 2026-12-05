@@ -1,69 +1,77 @@
 {
-  "id": "2026-12-04-am",
-  "slot": "morning",
+  "id": "2026-12-04-pm",
+  "slot": "evening",
   "date": "2026-12-04",
   "dateLabel": "Fri, Dec 4, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-04T16:53:21.867Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Anthropic heads to the Nasdaq-100, OpenAI misses Q4 targets, and AWS warns against replacing junior talent.",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-05T07:21:45.580Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia delays SEC filing, Icahn Enterprises hits a record low, and UCI men's basketball wins.",
   "storyCount": 11,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "11:49 AM ET, Dec 4",
+    "asOf": "Close, Dec 4",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,328",
-        "change": "−1.06%",
+        "value": "7,297",
+        "change": "−1.47%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "24,283",
-        "change": "−1.98%",
+        "value": "24,187",
+        "change": "−2.37%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "51,077",
-        "change": "−0.16%",
+        "value": "50,761",
+        "change": "−0.77%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.00%",
-        "change": "−8 bp",
+        "value": "5.02%",
+        "change": "−5 bp",
         "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,775",
-        "change": "+0.10%",
+        "value": "$3,783",
+        "change": "+0.33%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Anthropic Fast-Tracked to Nasdaq-100 Following IPO",
-    "body": "Anthropic will join the Nasdaq-100 Index this December under fast-entry rules, just two weeks after its record initial public offering. Shares of the AI company jumped 8% on Thursday to close at $121.04 following the announcement.",
+    "headline": "Nvidia misses SEC filing deadline amid internal investigation",
+    "body": "Nvidia failed to submit its quarterly report by the Dec. 4 deadline after uncovering weaknesses in its internal controls over financial reporting. The disclosure comes during an investigation into CEO Jensen Huang's personal relationships, sending Nvidia shares down 8.5% and pulling down broader tech indices.",
     "sources": [
       {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
-      }
-    ],
-    "why": "Understanding how fast-growing tech startups quickly transition into mega-cap index components will help you evaluate public tech valuations and market index mechanics in your finance courses.",
-    "kicker": "AI & MARKETS",
-    "figures": [
-      {
-        "value": "8%",
-        "label": "Thursday stock jump"
+        "name": "Semafor",
+        "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
       },
       {
-        "value": "$121.04",
-        "label": "Closing share price"
+        "name": "Times Now",
+        "url": "https://www.timesnownews.com/world/us/us-news/nvidia-expected-to-delay-quarterly-filing-after-rough-week-for-ceo-jensen-huang-article-156614525"
+      },
+      {
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+      }
+    ],
+    "why": "Delayed filings and internal control red flags are immediate alarm bells for equity analysts. If you examine tech valuations or corporate governance in your Merage courses, watch how fast accounting uncertainty erodes an industry leader's multiple.",
+    "kicker": "Markets + Governance",
+    "figures": [
+      {
+        "value": "8.5%",
+        "label": "share price drop"
+      },
+      {
+        "value": "Dec. 4",
+        "label": "SEC filing deadline"
       }
     ]
   },
@@ -73,30 +81,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "OpenAI misses internal Q4 revenue goals after GPT 6.2 launch",
-          "body": "OpenAI is falling short of its internal fourth-quarter revenue targets following a lackluster debut for its GPT 6.2 model. The revenue shortfall triggered an overnight sell-off across major semiconductor stocks, including Nvidia and AMD.",
+          "headline": "Warren Buffett buried in private family service",
+          "body": "Legendary investor and longtime Berkshire Hathaway chairman Warren Buffett was laid to rest in a small family ceremony on Thursday in Omaha, Nebraska.",
           "sources": [
             {
-              "name": "Markets Insider",
-              "url": "https://markets.businessinsider.com/news/stocks/openai-s-q4-revenue-thus-far-is-falling-short-of-internal-goals-wsj-says-1036824371"
-            },
-            {
-              "name": "Markets Insider",
-              "url": "https://markets.businessinsider.com/news/stocks/why-nvidia-amd-micron-and-sandisk-stocks-suddenly-tumbled-overnight-and-what-wall-street-sees-next-1036824427"
+              "name": "WOWT",
+              "url": "https://www.wowt.com/2026/12/04/warren-buffett-buried-small-family-ceremony-ap-reports/"
             }
           ],
-          "why": "This demonstrates how closely public markets tie hardware valuations to software adoption rates and revenue benchmarks."
+          "why": "Buffett's core discipline of value investing, buying companies with durable competitive moats, and keeping dry powder for market corrections is central to every fundamental finance class you will take."
         },
         {
-          "headline": "Amazon warns NYC delivery bill could force operational exit",
-          "body": "Amazon cautioned New York City leaders that proposed logistics legislation could jeopardize 5,000 delivery jobs and force its operations outside the five boroughs. The retail giant stated the rules would raise consumer costs and threaten dozens of local delivery businesses.",
+          "headline": "Icahn Enterprises sinks to record low as bondholders organize",
+          "body": "Shares of Carl Icahn's firm Icahn Enterprises fell to an all-time low after reports indicated bondholders hired law firm Davis Polk & Wardwell to assess their legal options while company debt trades at depressed levels.",
           "sources": [
             {
-              "name": "Fox News",
-              "url": "https://www.foxnews.com/politics/amazon-warns-mamdani-backed-delivery-bill-threatens-5000-nyc-jobs-180000-new-yorkers-voice-opposition"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
             }
           ],
-          "why": "This offers a real-world case study in how local municipal regulations directly shape enterprise logistics and operational strategy."
+          "why": "When bondholders hire restructuring counsel, turnaround consultants and distressed debt investors step in to analyze liquidity, covenants, and capital structure fixes."
         }
       ]
     },
@@ -105,26 +109,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Amazon releases 1.1-trillion parameter open-weight AI model",
-          "body": "Amazon released Ergo, its first internally developed open-weight AI model featuring 1.1 trillion parameters. The model is free to download and modify, specifically built to handle complex coding and autonomous AI agent tasks.",
+          "headline": "PUBG creator's studio files for bankruptcy after gen-AI game flops",
+          "body": "PlayerUnknown Productions, launched by PUBG creator Brendan Greene, filed for bankruptcy following poor reception of its generative AI title, Prologue: Go Wayback.",
           "sources": [
             {
-              "name": "Natural News",
-              "url": "https://www.naturalnews.com/2026-12-04-amazon-releases-ai-model-ergo-coding-agent.html"
+              "name": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops"
             }
           ],
-          "why": "Powerful open-weight models lower the capital needed for student founders to build and test software products without paying heavy API usage fees."
+          "why": "For aspiring founders, betting an entire product roadmap on generative AI novelties without verifying customer appetite burns through capital rapidly."
         },
         {
-          "headline": "AI data center demand triggers memory shortages for Switch games",
-          "body": "Surging enterprise spending on AI data centers has driven up global prices for RAM and SSD memory components. The supply squeeze is now hitting physical Nintendo Switch game cartridges as memory manufacturers prioritize high-margin data center orders.",
+          "headline": "Major US tech firms agree to AI oversight standards by 2027",
+          "body": "Leading US artificial intelligence developers agreed to set baseline oversight standards by Jan. 31, 2027, and retain independent external auditors to verify model safety under a White House agreement.",
           "sources": [
             {
-              "name": "IGN",
-              "url": "https://www.ign.com/articles/ramageddon-seems-to-be-coming-for-physical-switch-games-now-too"
+              "name": "Sputnik News",
+              "url": "https://sputnikglobe.com/20261204/us-tech-companies-to-introduce-ai-oversight-standards-by-2027-white-house-1125190015.html"
             }
           ],
-          "why": "It illustrates real supply chain spillover effects, showing how massive capital flows into AI infrastructure squeeze unrelated consumer hardware sectors."
+          "why": "Independent safety audits will create an entirely new compliance and assurance service line at top advisory firms where you might recruit for consulting internships."
         }
       ]
     },
@@ -133,26 +137,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "AWS CEO warns against replacing entry-level staff with AI",
-          "body": "Amazon Web Services CEO Matt Garman stated that companies using AI to replace junior employees are making a strategic mistake. Garman noted that entry-level employees are essential AI natives who drive long-term organizational innovation.",
+          "headline": "Deloitte faces scrutiny over dual role in EU carbon market",
+          "body": "Deloitte drew conflict-of-interest concerns in Europe after purchasing EU-certified carbon removal credits while concurrently advising the European Commission on how corporations should use them.",
           "sources": [
             {
-              "name": "The Daily Star",
-              "url": "https://www.thedailystar.net/news/technology/news/replacing-entry-level-jobs-ai-mistake-says-amazon-cloud-chief-4338426"
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/04/deloittes-dual-role-raises-conflict-of-interest-concerns-in-eu-carbon-market"
             }
           ],
-          "why": "You can leverage this perspective in job interviews to frame your tech fluency as a long-term asset rather than a task AI can automate."
+          "why": "Balancing advisory contracts with commercial activities is one of the most critical ethical and reputational issues you will debate in consulting case prep."
         },
         {
-          "headline": "AI resume filters drive job seekers back to personal networking",
-          "body": "As employers increasingly use automated AI tools to screen applications, recent college graduates report that online applications yield fewer responses. Career advisors note that direct networking has become essential to navigate past automated candidate filters.",
+          "headline": "McKinsey report shows AI freeing operational cash for automation",
+          "body": "A new McKinsey study found companies can fund automation projects by deploying AI to identify and release working capital tied up in inventory, equipment purchases, and unpaid customer invoices.",
           "sources": [
             {
-              "name": "Los Angeles Times",
-              "url": "https://www.latimes.com/california/story/2026-12-01/ai-hiring-tools-recent-college-grads-job-search"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms"
             }
           ],
-          "why": "It highlights why relying on job portals isn't enough, making active networking through Merage alumni channels critical for landing internships."
+          "why": "Unlocking trapped working capital is staple management consulting work, making this a useful efficiency lever to cite in business plan competitions."
         }
       ]
     },
@@ -161,12 +165,16 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UCI poll shows rise in independent voters across Orange County",
-          "body": "A new poll conducted by UC Irvine's School of Social Ecology reveals that a growing number of Orange County voters identify as political independents following the recent midterm elections.",
+          "headline": "Anteaters hold off UC Riverside 87-78 in Big West opener",
+          "body": "The UC Irvine men's basketball team surrendered most of a 23-point lead before securing an 87-78 victory over UC Riverside. Tama Isaac led the Anteaters with a career-high 25 points, six rebounds, and five assists.",
           "sources": [
             {
-              "name": "Los Angeles Times",
-              "url": "https://www.latimes.com/socal/daily-pilot/entertainment/story/2026-12-01/oc-independents-poll"
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/03/uc-irvine-men-blow-big-lead-but-beat-uc-riverside-in-big-west-opener/"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/isaac-puts-up-25-in-uc-irvines-87-78-win-over-uc-riverside/"
             }
           ]
         }
@@ -177,12 +185,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Taylor Fritz finishes 2026 season as top American male player",
-          "body": "Taylor Fritz capped off his 2026 ATP tour season with a title run at the Stockholm Open, securing his place as the top-ranked American men's tennis player.",
+          "headline": "Taylor Fritz wins World Team Tennis matches, addresses tour grind",
+          "body": "Representing the New York Empire, Taylor Fritz defeated Jordan Lee 6-4 and Gabriel Diallo 6-3 in World Team Tennis play while countering critics who question the physical and mental stress of the pro tennis calendar.",
           "sources": [
             {
-              "name": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/sports/international-sports/taylor-fritz-net-worth-and-career-achievements-in-2026-atp-titles-career-high-ranking-us-open-success-olympic-medal-endorsements-and-rise-as-americas-leading-mens-tennis-star/articleshow/136371116.cms"
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-so-much-stress-taylor-fritz-hits-back-at-haters-questioning-the-atp-tours-grueling-demands/"
             }
           ]
         }
@@ -190,55 +198,51 @@
     }
   ],
   "term": {
-    "name": "Accelerated Inclusion",
-    "definition": "A fast-track process used by stock index managers to add newly public companies to major benchmarks outside the standard review calendar. It allows high-valuation IPOs to quickly join indices like the Nasdaq-100 without waiting for annual reconstitutions. Anthropic qualified for this rule just two weeks after going public.",
+    "name": "Internal controls",
+    "definition": "The formal accounting policies, review procedures, and system safeguards a company uses to guarantee financial accuracy and prevent fraud. Public companies must regularly audit these mechanisms under securities law. When a business discovers control deficiencies, it can trigger delayed earnings reports and immediate drops in stock valuation.",
     "sources": [
       {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
       }
     ]
   },
   "serve": {
-    "headline": "Traysar raises $25M for underground defense robots without a sales team",
-    "body": "Austin-based startup Traysar raised $25 million in seed funding to build autonomous robots designed for underground military operations. Co-founder and CEO Yadin Soffer confirmed the company launched and secured investment despite having no sales or marketing personnel.",
+    "headline": "Panthalassa raises $250M for ocean wave-powered data centers",
+    "body": "Portland-based startup Panthalassa raised $250 million at a $1.95 billion valuation in a round backed by Peter Thiel. The company builds floating AI data centers powered by ocean wave energy to bypass terrestrial power and land constraints.",
     "questions": [
-      "Can deep technical superiority substitute for sales execution in early-stage B2B funding?",
-      "How should technical founders balance R&D spending against building go-to-market teams?",
-      "What challenges do defense hardware startups face when selling to single-buyer government clients?"
+      "If data center power demand doubles, how can offshore infrastructure compete on network latency and maintenance costs against land-based facilities?",
+      "What maritime and environmental regulations would an ocean compute startup face when deploying in coastal waters?",
+      "How could Southern California coastal supply chains serve specialized marine tech companies like this?"
     ],
     "sources": [
       {
-        "name": "NewsBytes",
-        "url": "https://www.newsbytesapp.com/news/business/austin-startup-traysar-raises-25-million-for-underground-military-robots/tldr"
-      },
-      {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/world/business/this-startup-raised-25-million-to-build-robots-for-underground-warfare-the-catch-it-admits-it-has-absolutely-no-sales-team-yet/articleshow/136433748.cms"
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/04/peter-thiel-backed-panthalassa-raises-250m-at-1-95b-valuation-to-build-wave-powered-ai-data-centers-at-sea/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Anthropic joins the Nasdaq-100 under fast-entry rules.",
-      "blurb": "The AI firm's shares jumped 8% to $121.04 following news of its index inclusion."
+      "headline": "Nvidia missed its SEC quarterly deadline due to internal control deficiencies.",
+      "blurb": "Shares fell 8.5% while the company investigates matters surrounding CEO Jensen Huang."
     },
     {
-      "headline": "OpenAI misses internal Q4 revenue targets.",
-      "blurb": "Slow adoption of GPT 6.2 led to overnight declines across major AI chip stocks."
+      "headline": "Icahn Enterprises dropped to an all-time low as bondholders organized.",
+      "blurb": "Creditors retained law firm Davis Polk as the investment firm's debt faced steep selloffs."
     },
     {
-      "headline": "AWS CEO warns companies against replacing junior workers with AI.",
-      "blurb": "Matt Garman called entry-level staff vital 'AI natives' needed for long-term growth."
+      "headline": "PUBG's creator saw his startup file for bankruptcy after an AI title flopped.",
+      "blurb": "PlayerUnknown Productions collapsed following weak commercial interest in its gen-AI project."
     },
     {
-      "headline": "Amazon launches 1.1-trillion parameter open-weight model Ergo.",
-      "blurb": "The free model is tailored for complex coding and autonomous agent development."
+      "headline": "Deloitte drew conflict-of-interest scrutiny over its EU carbon market roles.",
+      "blurb": "The firm purchased carbon credits while serving as an adviser to EU regulators on market rules."
     },
     {
-      "headline": "AI server demand causes memory shortages for Switch games.",
-      "blurb": "Enterprise RAM buying is pushing up costs and constraining consumer cartridge production."
+      "headline": "Peter Thiel backed wave-powered data center startup Panthalassa at a $1.95B valuation.",
+      "blurb": "The startup secured $250 million to deploy floating AI compute facilities in the Pacific Ocean."
     }
   ],
-  "emailQuestion": "Can deep technical superiority substitute for sales execution in early-stage B2B funding?"
+  "emailQuestion": "If data center power demand doubles, how can offshore infrastructure compete on network latency and maintenance costs against land-based facilities?"
 }
