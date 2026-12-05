@@ -1,15 +1,15 @@
 {
-  "id": "2026-12-04-pm",
-  "slot": "evening",
-  "date": "2026-12-04",
-  "dateLabel": "Fri, Dec 4, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-05T07:21:45.580Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Nvidia delays SEC filing, Icahn Enterprises hits a record low, and UCI men's basketball wins.",
-  "storyCount": 11,
-  "readMinutes": 3,
+  "id": "2026-12-05-am",
+  "slot": "morning",
+  "date": "2026-12-05",
+  "dateLabel": "Sat, Dec 5, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-05T17:00:42.197Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "OpenAI faces IPO revenue pressure, Wall Street goes 23/5, and Bitcoin flash crashes.",
+  "storyCount": 10,
+  "readMinutes": 4,
   "scoreboard": {
     "asOf": "Close, Dec 4",
     "rows": [
@@ -46,32 +46,24 @@
     ]
   },
   "lead": {
-    "headline": "Nvidia misses SEC filing deadline amid internal investigation",
-    "body": "Nvidia failed to submit its quarterly report by the Dec. 4 deadline after uncovering weaknesses in its internal controls over financial reporting. The disclosure comes during an investigation into CEO Jensen Huang's personal relationships, sending Nvidia shares down 8.5% and pulling down broader tech indices.",
+    "headline": "OpenAI shifts focus to near-term revenue as growth stalls before its IPO",
+    "body": "OpenAI instructed employees to prioritize projects that generate immediate revenue rather than focusing purely on growing its user base. Its annualized revenue stalled at roughly $50 billion through late November despite the launch of GPT-6.2 models. The directive comes as the company faces mounting financial pressure ahead of a planned initial public offering next year.",
     "sources": [
       {
-        "name": "Semafor",
-        "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece"
       },
       {
-        "name": "Times Now",
-        "url": "https://www.timesnownews.com/world/us/us-news/nvidia-expected-to-delay-quarterly-filing-after-rough-week-for-ceo-jensen-huang-article-156614525"
-      },
-      {
-        "name": "PBS News",
-        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/openais-annualised-revenue-stalls-at-50-billion-despite-gpt-6-2-launch-report-101796443073573.html"
       }
     ],
-    "why": "Delayed filings and internal control red flags are immediate alarm bells for equity analysts. If you examine tech valuations or corporate governance in your Merage courses, watch how fast accounting uncertainty erodes an industry leader's multiple.",
-    "kicker": "Markets + Governance",
+    "why": "Valuations for tech startups depend heavily on proven monetization before going public. In your Merage classes, watch how companies pivot from burning capital for market share to generating steady cash flow.",
+    "kicker": "AI + IPOs",
     "figures": [
       {
-        "value": "8.5%",
-        "label": "share price drop"
-      },
-      {
-        "value": "Dec. 4",
-        "label": "SEC filing deadline"
+        "value": "$50B",
+        "label": "annualized revenue in late November"
       }
     ]
   },
@@ -81,26 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Warren Buffett buried in private family service",
-          "body": "Legendary investor and longtime Berkshire Hathaway chairman Warren Buffett was laid to rest in a small family ceremony on Thursday in Omaha, Nebraska.",
+          "headline": "Nasdaq and NYSE Arca prepare to launch 23-hour weekday trading",
+          "body": "Starting December 6, US stock markets will allow trading 23 hours a day, five days a week. The shift is designed to give overseas investors easier access to US equities, though analysts note it could create risks around thin liquidity and higher trading costs during overnight hours.",
           "sources": [
             {
-              "name": "WOWT",
-              "url": "https://www.wowt.com/2026/12/04/warren-buffett-buried-small-family-ceremony-ap-reports/"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/wall-street-goes-23/5/slideshow/136471294.cms"
             }
           ],
-          "why": "Buffett's core discipline of value investing, buying companies with durable competitive moats, and keeping dry powder for market corrections is central to every fundamental finance class you will take."
+          "why": "If you are targeting a career in investment banking or asset management, around-the-clock trading fundamentally shifts how firms structure trading desks and manage overnight risk."
         },
         {
-          "headline": "Icahn Enterprises sinks to record low as bondholders organize",
-          "body": "Shares of Carl Icahn's firm Icahn Enterprises fell to an all-time low after reports indicated bondholders hired law firm Davis Polk & Wardwell to assess their legal options while company debt trades at depressed levels.",
+          "headline": "Bitcoin drops toward $42,000 in a rapid flash crash",
+          "body": "Bitcoin plunged about 13% in roughly 35 minutes on Friday evening, dropping from near $48,100 to near $42,000. The sharp decline was accelerated by a cascade of forced selling as leveraged long positions were liquidated.",
           "sources": [
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
+              "name": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
             }
           ],
-          "why": "When bondholders hire restructuring counsel, turnaround consultants and distressed debt investors step in to analyze liquidity, covenants, and capital structure fixes."
+          "why": "This is a real-time lesson in market structure. When prices slide quickly, automated margin calls force brokers to dump assets, accelerating price drops across the board."
         }
       ]
     },
@@ -109,26 +101,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "PUBG creator's studio files for bankruptcy after gen-AI game flops",
-          "body": "PlayerUnknown Productions, launched by PUBG creator Brendan Greene, filed for bankruptcy following poor reception of its generative AI title, Prologue: Go Wayback.",
+          "headline": "Amazon launches Ergo, a free coding tool competing with its own partner",
+          "body": "Amazon released Ergo, its first internally developed open-weight artificial intelligence model built for coding and AI agents. The free tool puts Amazon into direct competition with Anthropic, an AI firm Amazon has backed with substantial funding.",
           "sources": [
             {
-              "name": "TechPowerUp",
-              "url": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops"
+              "name": "Natural News",
+              "url": "https://www.naturalnews.com/2026-12-05-amazon-releases-free-coding-ai-tool-ergo.html"
             }
           ],
-          "why": "For aspiring founders, betting an entire product roadmap on generative AI novelties without verifying customer appetite burns through capital rapidly."
+          "why": "Strategic partnerships in big tech are rarely exclusive. Major cloud players will back an outside AI lab while simultaneously creating in-house alternatives so they are never dependent on a single supplier."
         },
         {
-          "headline": "Major US tech firms agree to AI oversight standards by 2027",
-          "body": "Leading US artificial intelligence developers agreed to set baseline oversight standards by Jan. 31, 2027, and retain independent external auditors to verify model safety under a White House agreement.",
+          "headline": "Chamberlain updates terms to claim perpetual rights to user data for AI",
+          "body": "Chamberlain Group, which owns garage door brands LiftMaster and MyQ, updated its terms of service to give itself a permanent license to customer content. The company indicated it may use this customer data to train AI models.",
           "sources": [
             {
-              "name": "Sputnik News",
-              "url": "https://sputnikglobe.com/20261204/us-tech-companies-to-introduce-ai-oversight-standards-by-2027-white-house-1125190015.html"
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
             }
           ],
-          "why": "Independent safety audits will create an entirely new compliance and assurance service line at top advisory firms where you might recruit for consulting internships."
+          "why": "As smart home devices spread, companies are aggressively rewriting user agreements to feed their AI pipelines. Expect consumer pushback and data privacy compliance to become major hurdles for consumer startups."
         }
       ]
     },
@@ -137,26 +129,15 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Deloitte faces scrutiny over dual role in EU carbon market",
-          "body": "Deloitte drew conflict-of-interest concerns in Europe after purchasing EU-certified carbon removal credits while concurrently advising the European Commission on how corporations should use them.",
+          "headline": "AWS chief says replacing entry-level workers with AI is a mistake",
+          "body": "Amazon Web Services CEO Matt Garman stated that companies attempting to replace entry-level workers with AI tools are making a serious error. Garman said he remains very bullish on junior staff, calling early-career professionals AI native.",
           "sources": [
             {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/04/deloittes-dual-role-raises-conflict-of-interest-concerns-in-eu-carbon-market"
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/technology/news/replacing-entry-level-jobs-ai-mistake-says-amazon-cloud-chief-4338426"
             }
           ],
-          "why": "Balancing advisory contracts with commercial activities is one of the most critical ethical and reputational issues you will debate in consulting case prep."
-        },
-        {
-          "headline": "McKinsey report shows AI freeing operational cash for automation",
-          "body": "A new McKinsey study found companies can fund automation projects by deploying AI to identify and release working capital tied up in inventory, equipment purchases, and unpaid customer invoices.",
-          "sources": [
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms"
-            }
-          ],
-          "why": "Unlocking trapped working capital is staple management consulting work, making this a useful efficiency lever to cite in business plan competitions."
+          "why": "When recruiting for corporate internships, your edge is not trying to outperform automated software on repetitive tasks, but proving you can use AI tools to deliver business results faster than legacy teams."
         }
       ]
     },
@@ -165,16 +146,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "Anteaters hold off UC Riverside 87-78 in Big West opener",
-          "body": "The UC Irvine men's basketball team surrendered most of a 23-point lead before securing an 87-78 victory over UC Riverside. Tama Isaac led the Anteaters with a career-high 25 points, six rebounds, and five assists.",
+          "headline": "UCI study finds hundreds of businesses selling unproven exosome therapies",
+          "body": "A new paper by UC Irvine researchers revealed that hundreds of US businesses are actively selling unapproved exosome products for cosmetic procedures, hair regrowth, and anti-aging without scientific proof of safety or efficacy.",
           "sources": [
             {
-              "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/12/03/uc-irvine-men-blow-big-lead-but-beat-uc-riverside-in-big-west-opener/"
-            },
-            {
-              "name": "WTOP",
-              "url": "https://wtop.com/college-sports/2026/12/isaac-puts-up-25-in-uc-irvines-87-78-win-over-uc-riverside/"
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-hundreds-businesses-unproven-exosome-treatments.html"
             }
           ]
         }
@@ -185,12 +162,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Taylor Fritz wins World Team Tennis matches, addresses tour grind",
-          "body": "Representing the New York Empire, Taylor Fritz defeated Jordan Lee 6-4 and Gabriel Diallo 6-3 in World Team Tennis play while countering critics who question the physical and mental stress of the pro tennis calendar.",
+          "headline": "Katie Boulter expands brand partnerships beyond tournament prize money",
+          "body": "British tennis player Katie Boulter is actively expanding her commercial portfolio, using endorsements, corporate sponsorships, and community initiatives to build long-term business value outside of tour earnings.",
           "sources": [
             {
-              "name": "Essentially Sports",
-              "url": "https://www.essentiallysports.com/tennis-news-so-much-stress-taylor-fritz-hits-back-at-haters-questioning-the-atp-tours-grueling-demands/"
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/katie-boulters-tennis-career-and-commercial-opportunities-how-the-british-star-builds-her-brand-through-endorsements-sponsorships-and-opportunities-beyond-prize-money-in-2026/articleshow/136449464.cms"
             }
           ]
         }
@@ -198,22 +175,22 @@
     }
   ],
   "term": {
-    "name": "Internal controls",
-    "definition": "The formal accounting policies, review procedures, and system safeguards a company uses to guarantee financial accuracy and prevent fraud. Public companies must regularly audit these mechanisms under securities law. When a business discovers control deficiencies, it can trigger delayed earnings reports and immediate drops in stock valuation.",
+    "name": "Leveraged Long",
+    "definition": "An investment position where a trader borrows funds from a broker or exchange to buy an asset, betting its price will increase. While leverage magnifies returns when the market climbs, it also multiplies losses. If prices drop below a maintenance threshold, the exchange forcibly sells the position to recover the loan, which triggered Friday's rapid flash crash in Bitcoin.",
     "sources": [
       {
-        "name": "PBS News",
-        "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
       }
     ]
   },
   "serve": {
-    "headline": "Panthalassa raises $250M for ocean wave-powered data centers",
-    "body": "Portland-based startup Panthalassa raised $250 million at a $1.95 billion valuation in a round backed by Peter Thiel. The company builds floating AI data centers powered by ocean wave energy to bypass terrestrial power and land constraints.",
+    "headline": "Panthalassa raised $250M to power floating AI data centers with ocean waves",
+    "body": "Portland-based Panthalassa secured $250 million at a $1.95 billion valuation to build offshore floating data centers powered entirely by ocean wave energy. The round was backed by Peter Thiel as the startup prepares to launch its facility into the Pacific Ocean.",
     "questions": [
-      "If data center power demand doubles, how can offshore infrastructure compete on network latency and maintenance costs against land-based facilities?",
-      "What maritime and environmental regulations would an ocean compute startup face when deploying in coastal waters?",
-      "How could Southern California coastal supply chains serve specialized marine tech companies like this?"
+      "Could offshore data centers solve local power grid strain in Southern California, or are maintenance costs too high?",
+      "How should deep-tech founders pitch unconventional hardware solutions to skeptical venture capitalists?",
+      "What laboratory research at UC Irvine could translate into an energy or infrastructure startup?"
     ],
     "sources": [
       {
@@ -224,25 +201,25 @@
   },
   "emailItems": [
     {
-      "headline": "Nvidia missed its SEC quarterly deadline due to internal control deficiencies.",
-      "blurb": "Shares fell 8.5% while the company investigates matters surrounding CEO Jensen Huang."
+      "headline": "OpenAI pivots to near-term revenue ahead of its IPO.",
+      "blurb": "Annualized revenue stalled at $50 billion despite launching GPT-6.2, prompting leadership to push staff toward immediate cash generation."
     },
     {
-      "headline": "Icahn Enterprises dropped to an all-time low as bondholders organized.",
-      "blurb": "Creditors retained law firm Davis Polk as the investment firm's debt faced steep selloffs."
+      "headline": "Wall Street is moving to 23-hour trading starting December 6.",
+      "blurb": "Nasdaq and NYSE Arca will open markets nearly around the clock on weekdays to cater to international demand."
     },
     {
-      "headline": "PUBG's creator saw his startup file for bankruptcy after an AI title flopped.",
-      "blurb": "PlayerUnknown Productions collapsed following weak commercial interest in its gen-AI project."
+      "headline": "Bitcoin plunged toward $42,000 in a 35-minute flash crash.",
+      "blurb": "A sudden 13% drop wiped out leveraged long positions and triggered cascading liquidations on Friday evening."
     },
     {
-      "headline": "Deloitte drew conflict-of-interest scrutiny over its EU carbon market roles.",
-      "blurb": "The firm purchased carbon credits while serving as an adviser to EU regulators on market rules."
+      "headline": "Amazon released Ergo, its first in-house open-weight coding AI.",
+      "blurb": "The free developer tool puts Amazon into direct competition with Anthropic, an AI company it has funded."
     },
     {
-      "headline": "Peter Thiel backed wave-powered data center startup Panthalassa at a $1.95B valuation.",
-      "blurb": "The startup secured $250 million to deploy floating AI compute facilities in the Pacific Ocean."
+      "headline": "AWS CEO Matt Garman says replacing entry-level staff with AI is a mistake.",
+      "blurb": "He argued junior employees are AI native and bring long-term value that automation cannot replicate."
     }
   ],
-  "emailQuestion": "If data center power demand doubles, how can offshore infrastructure compete on network latency and maintenance costs against land-based facilities?"
+  "emailQuestion": "Could offshore data centers solve local power grid strain in Southern California, or are maintenance costs too high?"
 }
