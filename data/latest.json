@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-05-am",
-  "slot": "morning",
+  "id": "2026-12-05-pm",
+  "slot": "evening",
   "date": "2026-12-05",
   "dateLabel": "Sat, Dec 5, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-05T17:00:42.197Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "OpenAI faces IPO revenue pressure, Wall Street goes 23/5, and Bitcoin flash crashes.",
-  "storyCount": 10,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-06T03:48:24.654Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Jensen Huang's Capitol Hill grilling, Buffett laid to rest, and Panthalassa's wave-powered data centers.",
+  "storyCount": 11,
   "readMinutes": 4,
   "scoreboard": {
     "asOf": "Close, Dec 4",
@@ -46,24 +46,36 @@
     ]
   },
   "lead": {
-    "headline": "OpenAI shifts focus to near-term revenue as growth stalls before its IPO",
-    "body": "OpenAI instructed employees to prioritize projects that generate immediate revenue rather than focusing purely on growing its user base. Its annualized revenue stalled at roughly $50 billion through late November despite the launch of GPT-6.2 models. The directive comes as the company faces mounting financial pressure ahead of a planned initial public offering next year.",
+    "headline": "Jensen Huang's Capitol Hill grilling rattles Nvidia shares",
+    "body": "Newly released transcripts reveal Nvidia CEO Jensen Huang told House committees 'I do not recall' 138 times and 'I don't know' 122 times during a probe into AI chip sales and national security export rules. Nvidia shares dropped 7.81% on Friday to finish at $138.81, marking the stock's third consecutive day of losses.",
     "sources": [
       {
-        "name": "The Hindu",
-        "url": "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece"
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/05/its-hard-to-be-nvidia-shareholders-jim-cramers-club-may-trim-nvidia-stock/"
       },
       {
-        "name": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/openais-annualised-revenue-stalls-at-50-billion-despite-gpt-6-2-launch-report-101796443073573.html"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+      },
+      {
+        "name": "NewsBreak",
+        "url": "https://www.newsbreak.com/pbs-newshour-513240/5050126428316-nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
       }
     ],
-    "why": "Valuations for tech startups depend heavily on proven monetization before going public. In your Merage classes, watch how companies pivot from burning capital for market share to generating steady cash flow.",
-    "kicker": "AI + IPOs",
+    "why": "When you study tech valuations in finance, remember that geopolitical and regulatory scrutiny can hit a market darling just as quickly as a product slowdown.",
+    "kicker": "Tech & Regulation",
     "figures": [
       {
-        "value": "$50B",
-        "label": "annualized revenue in late November"
+        "value": "138 times",
+        "label": "Huang said 'I do not recall'"
+      },
+      {
+        "value": "-7.81%",
+        "label": "Friday stock decline"
+      },
+      {
+        "value": "$138.81",
+        "label": "Friday closing price"
       }
     ]
   },
@@ -73,26 +85,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Nasdaq and NYSE Arca prepare to launch 23-hour weekday trading",
-          "body": "Starting December 6, US stock markets will allow trading 23 hours a day, five days a week. The shift is designed to give overseas investors easier access to US equities, though analysts note it could create risks around thin liquidity and higher trading costs during overnight hours.",
+          "headline": "Warren Buffett laid to rest in small family ceremony",
+          "body": "Warren Buffett was buried on Thursday in a private service, his son Howard confirmed. Tributes have poured in from across the business world following the Berkshire Hathaway chairman's death at 96.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/wall-street-goes-23/5/slideshow/136471294.cms"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+            },
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/article/warren-buffett-christmas-cash-stocks-philanthropy/"
             }
           ],
-          "why": "If you are targeting a career in investment banking or asset management, around-the-clock trading fundamentally shifts how firms structure trading desks and manage overnight risk."
+          "why": "Buffett's core playbook of disciplined value investing and patient compounding is the bedrock of what you will cover in your Merage finance classes."
         },
         {
-          "headline": "Bitcoin drops toward $42,000 in a rapid flash crash",
-          "body": "Bitcoin plunged about 13% in roughly 35 minutes on Friday evening, dropping from near $48,100 to near $42,000. The sharp decline was accelerated by a cascade of forced selling as leveraged long positions were liquidated.",
+          "headline": "Study shows only 6% of Indian tech startups are profitable",
+          "body": "A new report found that only 6% of Indian tech startups founded over the past decade have reached profitability, despite raising more than $88 billion. Only 16% generate any revenue at all, leaving most dependent on continuous venture backing.",
           "sources": [
             {
-              "name": "Bitcoin Magazine",
-              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/report-finds-only-6-of-2015-2025-indian-tech-startups-profitable/tldr"
             }
           ],
-          "why": "This is a real-time lesson in market structure. When prices slide quickly, automated margin calls force brokers to dump assets, accelerating price drops across the board."
+          "why": "If you evaluate startups or launch one yourself, prioritize real unit economics and cash flow over vanity funding metrics."
         }
       ]
     },
@@ -101,26 +117,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Amazon launches Ergo, a free coding tool competing with its own partner",
-          "body": "Amazon released Ergo, its first internally developed open-weight artificial intelligence model built for coding and AI agents. The free tool puts Amazon into direct competition with Anthropic, an AI firm Amazon has backed with substantial funding.",
+          "headline": "AI meeting notetakers face mounting workplace legal risks",
+          "body": "Transcription tools like Otter, Zoom, and Granola have spread rapidly through corporate offices. Legal experts caution that companies face rising liability around wiretapping laws, employee consent, and data privacy when recording internal conversations without clear guardrails.",
           "sources": [
             {
-              "name": "Natural News",
-              "url": "https://www.naturalnews.com/2026-12-05-amazon-releases-free-coding-ai-tool-ergo.html"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
             }
           ],
-          "why": "Strategic partnerships in big tech are rarely exclusive. Major cloud players will back an outside AI lab while simultaneously creating in-house alternatives so they are never dependent on a single supplier."
+          "why": "Before you invite an automated bot to record a client call during a summer internship, always verify the firm's legal compliance policy."
         },
         {
-          "headline": "Chamberlain updates terms to claim perpetual rights to user data for AI",
-          "body": "Chamberlain Group, which owns garage door brands LiftMaster and MyQ, updated its terms of service to give itself a permanent license to customer content. The company indicated it may use this customer data to train AI models.",
+          "headline": "Former GitHub CEO hires a 14-year-old software engineer",
+          "body": "Former GitHub head Thomas Dohmke hired a high school student at his new startup Entire, which creates software management tools for the AI era. The hire points to how AI-assisted programming lets younger developers tackle production-grade code.",
           "sources": [
             {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12"
             }
           ],
-          "why": "As smart home devices spread, companies are aggressively rewriting user agreements to feed their AI pipelines. Expect consumer pushback and data privacy compliance to become major hurdles for consumer startups."
+          "why": "Technical recruiting is shifting rapidly toward what you can ship with modern tools rather than traditional credentials."
         }
       ]
     },
@@ -129,15 +145,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "AWS chief says replacing entry-level workers with AI is a mistake",
-          "body": "Amazon Web Services CEO Matt Garman stated that companies attempting to replace entry-level workers with AI tools are making a serious error. Garman said he remains very bullish on junior staff, calling early-career professionals AI native.",
+          "headline": "Deloitte faces European scrutiny over carbon credit advisory",
+          "body": "Deloitte has drawn criticism in Europe for buying EU-certified carbon removal credits while simultaneously advising the European Commission on how companies can use them. Critics argue the dual role creates an ethics issue in an emerging market.",
           "sources": [
             {
-              "name": "The Daily Star",
-              "url": "https://www.thedailystar.net/news/technology/news/replacing-entry-level-jobs-ai-mistake-says-amazon-cloud-chief-4338426"
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/04/deloittes-dual-role-raises-conflict-of-interest-concerns-in-eu-carbon-market"
             }
           ],
-          "why": "When recruiting for corporate internships, your edge is not trying to outperform automated software on repetitive tasks, but proving you can use AI tools to deliver business results faster than legacy teams."
+          "why": "Management consultancies rely heavily on their reputation for independent analysis, making conflict-of-interest management a frequent case interview topic."
+        },
+        {
+          "headline": "McKinsey highlights AI tools to free up operational cash",
+          "body": "A McKinsey report found that companies can use artificial intelligence to uncover cash trapped in equipment spending, excess inventory, and unpaid client invoices. Unlocking that working capital gives businesses internal cash to fund automation without borrowing.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms"
+            }
+          ],
+          "why": "Working capital optimization is a standard problem in consulting casework, and knowing how to apply AI to balance sheets will make you stand out."
         }
       ]
     },
@@ -146,12 +173,16 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UCI study finds hundreds of businesses selling unproven exosome therapies",
-          "body": "A new paper by UC Irvine researchers revealed that hundreds of US businesses are actively selling unapproved exosome products for cosmetic procedures, hair regrowth, and anti-aging without scientific proof of safety or efficacy.",
+          "headline": "UC Irvine men's basketball opens Big West play with a win",
+          "body": "UC Irvine defeated UC Riverside 87-78 on Thursday behind a career-high 25 points, six rebounds, and five assists from Tama Isaac. The Anteaters saw a 23-point lead shrink to five in the final minutes before securing the home victory to start conference play 1-0.",
           "sources": [
             {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-hundreds-businesses-unproven-exosome-treatments.html"
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/03/uc-irvine-men-blow-big-lead-but-beat-uc-riverside-in-big-west-opener/"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/isaac-puts-up-25-in-uc-irvines-87-78-win-over-uc-riverside/"
             }
           ]
         }
@@ -162,12 +193,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Katie Boulter expands brand partnerships beyond tournament prize money",
-          "body": "British tennis player Katie Boulter is actively expanding her commercial portfolio, using endorsements, corporate sponsorships, and community initiatives to build long-term business value outside of tour earnings.",
+          "headline": "Taylor Fritz answers ATP Tour critics with World Team Tennis wins",
+          "body": "Taylor Fritz defended his playing schedule against critics questioning the physical demands of the tour. Competing for the New York Empire in World Team Tennis, Fritz picked up singles victories over Jordan Lee and Gabriel Diallo.",
           "sources": [
             {
-              "name": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/sports/international-sports/katie-boulters-tennis-career-and-commercial-opportunities-how-the-british-star-builds-her-brand-through-endorsements-sponsorships-and-opportunities-beyond-prize-money-in-2026/articleshow/136449464.cms"
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-so-much-stress-taylor-fritz-hits-back-at-haters-questioning-the-atp-tours-grueling-demands/"
             }
           ]
         }
@@ -175,22 +206,22 @@
     }
   ],
   "term": {
-    "name": "Leveraged Long",
-    "definition": "An investment position where a trader borrows funds from a broker or exchange to buy an asset, betting its price will increase. While leverage magnifies returns when the market climbs, it also multiplies losses. If prices drop below a maintenance threshold, the exchange forcibly sells the position to recover the loan, which triggered Friday's rapid flash crash in Bitcoin.",
+    "name": "SAFE (Simple Agreement for Future Equity)",
+    "definition": "A standard contract used by early-stage startups to raise capital without setting an immediate company valuation. An investor provides upfront cash in exchange for the right to receive equity shares during a future priced financing round, typically at a discount or valuation cap. It allows founders to raise money quickly while avoiding complex legal negotiations.",
     "sources": [
       {
-        "name": "Bitcoin Magazine",
-        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/business/500-000-for-7-what-madhuri-dixits-sons-startup-could-get-from-y-combinator-12421457"
       }
     ]
   },
   "serve": {
-    "headline": "Panthalassa raised $250M to power floating AI data centers with ocean waves",
-    "body": "Portland-based Panthalassa secured $250 million at a $1.95 billion valuation to build offshore floating data centers powered entirely by ocean wave energy. The round was backed by Peter Thiel as the startup prepares to launch its facility into the Pacific Ocean.",
+    "headline": "Panthalassa raised $250M for wave-powered data centers",
+    "body": "Portland-based startup Panthalassa raised $250 million at a $1.95 billion valuation to build floating AI data centers powered by ocean waves. Backed by Peter Thiel, the company is preparing to launch its next floating platform into the Pacific Ocean.",
     "questions": [
-      "Could offshore data centers solve local power grid strain in Southern California, or are maintenance costs too high?",
-      "How should deep-tech founders pitch unconventional hardware solutions to skeptical venture capitalists?",
-      "What laboratory research at UC Irvine could translate into an energy or infrastructure startup?"
+      "What infrastructure constraint around Irvine could you solve by tapping an unconventional natural power source?",
+      "How would you convince risk-averse corporate clients to trust their AI compute workloads to offshore floating platforms?",
+      "If compute hardware operates in international waters, what regulatory and tax frameworks would govern your company?"
     ],
     "sources": [
       {
@@ -201,25 +232,25 @@
   },
   "emailItems": [
     {
-      "headline": "OpenAI pivots to near-term revenue ahead of its IPO.",
-      "blurb": "Annualized revenue stalled at $50 billion despite launching GPT-6.2, prompting leadership to push staff toward immediate cash generation."
+      "headline": "Nvidia slides as Jensen Huang faces Capitol Hill grilling",
+      "blurb": "Transcripts show the CEO answered 'I do not recall' or 'I don't know' over 260 times during an export investigation."
     },
     {
-      "headline": "Wall Street is moving to 23-hour trading starting December 6.",
-      "blurb": "Nasdaq and NYSE Arca will open markets nearly around the clock on weekdays to cater to international demand."
+      "headline": "Warren Buffett laid to rest in private Omaha ceremony",
+      "blurb": "The legendary Berkshire Hathaway investor was buried on Thursday following his death at age 96."
     },
     {
-      "headline": "Bitcoin plunged toward $42,000 in a 35-minute flash crash.",
-      "blurb": "A sudden 13% drop wiped out leveraged long positions and triggered cascading liquidations on Friday evening."
+      "headline": "Workplace AI notetakers trigger fresh legal worries",
+      "blurb": "Recording apps like Otter and Granola are raising compliance and wiretapping concerns inside corporate offices."
     },
     {
-      "headline": "Amazon released Ergo, its first in-house open-weight coding AI.",
-      "blurb": "The free developer tool puts Amazon into direct competition with Anthropic, an AI company it has funded."
+      "headline": "Deloitte faces European scrutiny over carbon credit advisory",
+      "blurb": "The firm is buying carbon offsets while actively advising EU regulators on how companies should handle them."
     },
     {
-      "headline": "AWS CEO Matt Garman says replacing entry-level staff with AI is a mistake.",
-      "blurb": "He argued junior employees are AI native and bring long-term value that automation cannot replicate."
+      "headline": "Anteaters hold off late rally to win Big West opener",
+      "blurb": "Tama Isaac scored 25 points to guide UC Irvine past UC Riverside in an 87-78 home victory."
     }
   ],
-  "emailQuestion": "Could offshore data centers solve local power grid strain in Southern California, or are maintenance costs too high?"
+  "emailQuestion": "What infrastructure constraint around Irvine could you solve by tapping an unconventional natural power source?"
 }
