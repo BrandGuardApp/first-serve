@@ -1,0 +1,241 @@
+{
+  "id": "2026-12-06-am",
+  "slot": "morning",
+  "date": "2026-12-06",
+  "dateLabel": "Sun, Dec 6, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-06T21:47:45.163Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "OpenAI & Anthropic spot encryption risks, OYO parent eyes IPO, and UCI basketball wins.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 4",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "−1.47%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,187",
+        "change": "−2.37%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,761",
+        "change": "−0.77%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.02%",
+        "change": "−5 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,783",
+        "change": "0.00%",
+        "direction": "flat"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "OpenAI and Anthropic discover encryption vulnerabilities in security protocols",
+    "body": "Unreleased AI models from OpenAI and Anthropic independently found weaknesses in complex math problems used for online encryption. Both companies issued a joint statement on Saturday saying they are speeding up security overhauls.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+      },
+      {
+        "name": "WIS10",
+        "url": "https://www.wistv.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/"
+      },
+      {
+        "name": "The Japan Times ",
+        "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/"
+      }
+    ],
+    "why": "As you analyze tech startups and software business models, remember that cybersecurity and encryption infrastructure will remain critical line items for modern enterprises.",
+    "kicker": "AI & Cybersecurity",
+    "figures": [
+      {
+        "value": "2",
+        "label": "competing AI labs issuing joint statement"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "OYO parent PRISM targets Rs 27,000 crore valuation for upcoming IPO",
+          "body": "PRISM, the parent company of hospitality platform OYO, is preparing to announce its IPO price band on December 7. Sources state the company is targeting an enterprise value of about Rs 27,000 crore, which is roughly nine times its annual revenue of Rs 3,000 crore.",
+          "sources": [
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/companies/oyo-parent-prism-likely-to-announce-ipo-price-band-on-december-7-targets-rs-27-000-crore-valuation-report-14097087.html"
+            },
+            {
+              "name": "News18",
+              "url": "https://www.news18.com/agency-feeds/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources-10455082.html"
+            }
+          ],
+          "why": "Evaluating enterprise valuation multiples relative to revenue is standard practice for corporate finance courses at Merage."
+        },
+        {
+          "headline": "Roscoe's House of Chicken and Waffles suspends operations in Southern California",
+          "body": "The 51-year-old soul food chain Roscoe's House of Chicken 'n Waffles announced it has suspended all business operations. The company said it failed to find immediate ways to stay open but is working toward reopening.",
+          "sources": [
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872"
+            },
+            {
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces"
+            }
+          ],
+          "why": "This offers a real-time case study on operational stress and liquidity challenges facing legacy restaurant chains right here in Southern California."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "SpaceX trade workers outearn starting engineers, according to company president",
+          "body": "SpaceX leadership disclosed at the Reagan National Defense Forum that skilled trade workers at its factories earn more than entry-level engineers. JPMorgan CEO Jamie Dimon added that defense contractors face a shortage of skilled labor rather than capital.",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/"
+            }
+          ],
+          "why": "If you evaluate industrial or hardware startups, keep in mind that labor talent acquisition can be a bigger bottleneck than raising investment capital."
+        },
+        {
+          "headline": "GTA 6 players slow to finish story while visuals set new industry standard",
+          "body": "Data shows nearly 90% of tracked Grand Theft Auto VI players have not completed Chapter 4 two weeks after launch. Industry analysts note the game's atmospheric lighting and rendering will set a standard that upcoming console hardware will struggle to match.",
+          "sources": [
+            {
+              "name": "GameGPU",
+              "url": "https://en.gamegpu.com/news/igry/sleduyushchij-proekt-s-urovnem-grafiki-grand-theft-auto-vi-vyjdet-na-novykh-konsolyakh-tolko-cherez-10-let"
+            },
+            {
+              "name": "Yahoo Tech",
+              "url": "https://tech.yahoo.com/gaming/articles/gta-6-2-weeks-almost-025737634.html"
+            }
+          ],
+          "why": "User retention and completion metrics demonstrate how consumer gaming platforms balance open-world exploration against primary campaign progression."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey partners with Indian state of Odisha to guide $500B economic goal",
+          "body": "The government of Odisha operationalized its Vision Monitoring Unit to track initiatives aimed at reaching a $500 billion economy by 2036. The state is partnering with McKinsey and the Gates Foundation to help manage the roadmap.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/new-unit-to-monitor-viksit-odisha-goals-gates-foundation-mckinsey-to-help/articleshow/136485124.cms"
+            }
+          ],
+          "why": "Public sector strategy consulting represents a major growth area and hiring market for major consulting firms."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball defeats UC San Diego 77-57",
+          "body": "The Anteaters used a 19-0 first-half run to hold UC San Diego scoreless for over seven minutes, securing a 77-57 home victory. Tama Isaac led UCI with 16 points.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/05/uc-irvine-men-take-control-early-to-blow-out-uc-san-diego/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Alex Eala leads WTA tour in 2026 court time",
+          "body": "Filipino player Alex Eala logged 117 hours and 10 minutes of singles play in 2026, the highest total of any player on the WTA tour according to OptaAce data.",
+          "sources": [
+            {
+              "name": "The Manila Times",
+              "url": "https://www.manilatimes.net/2026/12/06/sports/%20/117-hours-eala-leads-wta-2026-in-court-time/2484383"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "SAFE (Simple Agreement for Future Equity)",
+    "definition": "A SAFE is a simplified financing contract used by early-stage startups to raise money without setting a formal valuation immediately. Investors provide capital now in exchange for equity during a future priced funding round. It allows founders to close seed rounds quickly while minimizing upfront legal expenses.",
+    "sources": [
+      {
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/business/500-000-for-7-what-madhuri-dixits-sons-startup-could-get-from-y-combinator-12421457"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Interlatent joins Y Combinator with $500,000 funding deal",
+    "body": "AI startup Interlatent secured a spot in Y Combinator's Winter 2027 cohort, making it eligible for $500,000 in financing. The standard deal grants $125,000 for 7% equity alongside a $375,000 SAFE instrument.",
+    "questions": [
+      "Is selling 7% of your equity for $125,000 worth the Y Combinator brand boost?",
+      "How would you structure a SAFE cap to minimize dilution in future funding rounds?",
+      "What campus problem at UCI could be turned into an AI startup idea for YC application?"
+    ],
+    "sources": [
+      {
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/business/500-000-for-7-what-madhuri-dixits-sons-startup-could-get-from-y-combinator-12421457"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "OpenAI and Anthropic discover encryption vulnerabilities in security protocols.",
+      "blurb": "Both AI labs are accelerating encryption overhauls after unreleased models solved key cryptography problems."
+    },
+    {
+      "headline": "OYO parent PRISM targets Rs 27,000 crore valuation for upcoming IPO.",
+      "blurb": "The hospitality firm plans to reveal its price band on December 7 at an enterprise value of 9x revenue."
+    },
+    {
+      "headline": "Roscoe's House of Chicken and Waffles suspends operations in Southern California.",
+      "blurb": "The 51-year-old soul food institution suspended operations while working on a plan to reopen."
+    },
+    {
+      "headline": "SpaceX trade workers outearn starting engineers, according to company president.",
+      "blurb": "Defense executives highlight a national shortage of skilled trade labor across advanced manufacturing facilities."
+    },
+    {
+      "headline": "UC Irvine men's basketball defeats UC San Diego 77-57.",
+      "blurb": "A 19-0 first-half run powered the Anteaters to a blowout home victory behind Tama Isaac's 16 points."
+    }
+  ],
+  "emailQuestion": "Is selling 7% of your equity for $125,000 worth the Y Combinator brand boost?"
+}
