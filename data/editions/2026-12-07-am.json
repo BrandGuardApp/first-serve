@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-07-am",
+  "slot": "morning",
+  "date": "2026-12-07",
+  "dateLabel": "Mon, Dec 7, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-07T14:59:36.241Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Nvidia faces DOJ scrutiny, OpenAI's new agent launches, and tennis legends hit the court again.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "9:58 AM ET, Dec 7",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,251",
+        "change": "−0.64%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,898",
+        "change": "−1.19%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,806",
+        "change": "+0.09%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.02%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,793",
+        "change": "+0.25%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia stock falls as exchanges launch 23-hour trading ahead of Jensen Huang's hearing",
+    "body": "Nvidia shares dropped 1% to $137.30 after the company delayed its quarterly SEC filing. Major U.S. exchanges are also rolling out a new schedule, keeping markets open 23 hours a day from Sunday night through Friday evening.",
+    "sources": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/06/stock-market-today-23-5-trading-nvidia-jensen-huang-intelligence-hearing-fed-rate-hike-fomc-meeting/"
+      },
+      {
+        "name": "Barron's",
+        "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0"
+      }
+    ],
+    "why": "Understanding how regulatory pressure and extended trading hours impact mega-cap tech stocks is essential for your finance classes and any future investing strategies.",
+    "kicker": "Tech and Markets",
+    "figures": [
+      {
+        "value": "$137.30",
+        "label": "share price"
+      },
+      {
+        "value": "23-hour",
+        "label": "daily trading schedule"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Bill Ackman says Warren Buffett's tech aversion cost him millions",
+          "body": "Reflecting on Warren Buffett's passing, Pershing Square chief Bill Ackman noted that avoiding technology stocks early on cost him a couple hundred basis points of return.",
+          "sources": [
+            {
+              "name": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
+            }
+          ],
+          "why": "This is a classic lesson in portfolio allocation and the real trade-off between value investing and high-growth tech sectors, which ties directly into your Merage coursework."
+        },
+        {
+          "headline": "SL Green buys 350 Madison Ave to build supertall skyscraper",
+          "body": "Real estate developer SL Green and partner Mori Building Co. bought 350 Madison Ave next door to 346 Madison to clear space for a massive new Manhattan skyscraper.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/06/business/sl-green-buys-out-aby-rosens-350-madison-ave/"
+            }
+          ],
+          "why": "Commercial real estate development deals of this scale offer a great look at how big developers engineer complex urban projects."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Sam Altman pitches OpenAI's Dot assistant to help users find savings",
+          "body": "OpenAI CEO Sam Altman urged ChatGPT Plus users to use the new Dot AI agent to cancel unwanted subscriptions, seek refunds, and negotiate lower rates.",
+          "sources": [
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/technology/news/story/sam-altman-says-openais-dot-ai-agent-could-save-you-more-money-than-your-chatgpt-plan-3055563-2026-12-07"
+            }
+          ],
+          "why": "AI applications are rapidly shifting from consumer chat features to active financial agents, opening up new product monetization models for startups."
+        },
+        {
+          "headline": "Google, OpenAI, and Anthropic pause encryption research at NSA request",
+          "body": "Major AI labs have temporarily halted sensitive cryptography research after the U.S. National Security Agency raised concerns over AI systems discovering cryptographic weaknesses.",
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/us-nsa-weighs-ai-cryptography-curbs-google-openai-anthropic-pause-research-571517-2026-12-07"
+            },
+            {
+              "name": "TechStartups.com",
+              "url": "https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/"
+            }
+          ],
+          "why": "Government regulation and national security constraints can halt emerging tech research overnight, a major risk factor when valuing deep-tech startups."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "BCG says supply chains are moving past China-plus-one",
+          "body": "Boston Consulting Group executives note that Japanese and Korean companies are expanding beyond a simple China-plus-one strategy into plus-two and plus-three supply chain diversification.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/industry/manufacturing/india-china-plus-one-strategy-africa-japan-korea-11796547027339.html"
+            }
+          ],
+          "why": "Global supply chain restructuring creates massive advisory opportunities for consulting firms like BCG and Bain."
+        },
+        {
+          "headline": "Big Four firms expand investment banking in India's mid-market",
+          "body": "Accounting giants like EY, PwC, Deloitte, and KPMG are aggressively expanding their investment banking arms to capture large M&A mandates in India.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-tighten-grip-on-mid-market-ma-as-deal-sizes-swell/articleshow/136506143.cms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball blows out UC San Diego 77-57",
+          "body": "The Anteaters held UCSD scoreless for over seven minutes in the first half, turning a deficit into a 17-point lead with a 19-0 run, fueled by 16 points from Tama Isaac.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/05/uc-irvine-men-take-control-early-to-blow-out-uc-san-diego/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Rafael Nadal and Roger Federer reunite for hitting session in Mallorca",
+          "body": "Rafael Nadal and Roger Federer hit the court together at the Rafa Nadal Academy in Manacor, marking a reunion more than seven years after their last competitive match against each other.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/just-like-old-times-rafael-nadal-shares-video-with-roger-federer-and-leaves-door-open-for-reunion/articleshow/136508649.cms"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Basis Points (bps)",
+    "definition": "A basis point is one-hundredth of a percentage point, commonly used in finance to describe changes in interest rates or investment returns. For instance, a 1% shift is equal to 100 basis points. Investors use the term to precisely track small performance variations across portfolios.",
+    "sources": [
+      {
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Relsym secured seed funding to predict chip ageing using AI",
+    "body": "Founded by an IIT Bombay professor, the startup uses physics-based software and artificial intelligence to predict semiconductor chip failures before they occur.",
+    "questions": [
+      "How can Relsym protect its proprietary physics models from being replicated by larger chipmakers?",
+      "What customer acquisition channels work best when selling deep-tech risk management tools to hardware manufacturers?",
+      "How would you price this software to capture the high cost of a hardware failure?"
+    ],
+    "sources": [
+      {
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/mumbai/iit-b-profs-startup-looks-to-predict-chip-failures-before-they-occur/articleshow/136508261.cms"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia stock slips on 23-hour trading",
+      "blurb": "Markets open round-the-clock as Nvidia faces delayed financial filings."
+    },
+    {
+      "headline": "Bill Ackman on Warren Buffett",
+      "blurb": "The Pershing Square head reflects on the cost of avoiding tech stocks."
+    },
+    {
+      "headline": "OpenAI launches Dot agent",
+      "blurb": "Sam Altman says the new assistant can help users cut digital subscription costs."
+    },
+    {
+      "headline": "Big Four M&A expansion",
+      "blurb": "Accounting giants scale up investment banking arms to tackle mid-market deals."
+    },
+    {
+      "headline": "Nadal and Federer reunite",
+      "blurb": "Tennis greats hit the court together at the Rafa Nadal Academy."
+    }
+  ],
+  "emailQuestion": "How can Relsym protect its proprietary physics models from being replicated by larger chipmakers?"
+}
