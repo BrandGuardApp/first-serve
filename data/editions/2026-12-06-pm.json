@@ -1,0 +1,235 @@
+{
+  "id": "2026-12-06-pm",
+  "slot": "evening",
+  "date": "2026-12-06",
+  "dateLabel": "Sun, Dec 6, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-07T03:18:54.778Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia clears DOJ hurdle, Wall Street goes 23 hours, and McKinsey tracks AI prompt habits.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 4",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,297",
+        "change": "−1.47%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,187",
+        "change": "−2.37%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,761",
+        "change": "−0.77%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.02%",
+        "change": "−5 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,804",
+        "change": "+0.54%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "DOJ clears Nvidia CEO Jensen Huang of criminal wrongdoing following Senate grilling",
+    "body": "Nvidia CEO Jensen Huang faced intense questioning before Congressional committees over alleged AI chip smuggling to China. Attorney General Todd Blanche stated that while the Department of Justice maintains open investigations into the company, it has found no evidence of criminal acts by Huang or Nvidia.",
+    "sources": [
+      {
+        "name": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080"
+      },
+      {
+        "name": "The Star",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/06/blanche-says-us-is-investigating-nvidia-039because-of-who-they-are039"
+      }
+    ],
+    "why": "Understanding tech regulation and chip supply chains is essential if you want to evaluate big tech valuations or advise hardware companies.",
+    "kicker": "Tech + Regulation",
+    "figures": []
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Wall Street transitions to 23-hour daily stock trading",
+          "body": "US stock markets are adopting round-the-clock trading, operating 23 hours a day starting Sunday nights. The change responds to the rise of global retail trading apps and 24-hour crypto markets.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+            }
+          ],
+          "why": "Continuous trading alters market liquidity and changes how hedge funds and investment banks manage risk overnight."
+        },
+        {
+          "headline": "Trump Media hits $25 million margin call after Bitcoin drop",
+          "body": "Trump Media posted an extra $25 million in collateral for a $200 million loan from Blockchain.com. A sudden dip in Bitcoin triggered the requirement shortly after the company took out the loan.",
+          "sources": [
+            {
+              "name": "Mashable",
+              "url": "https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop"
+            }
+          ],
+          "why": "This shows how holding volatile crypto assets on a balance sheet exposes companies to sudden corporate liquidity risks."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Federal judge orders OpenAI to release school shooter's ChatGPT logs",
+          "body": "A federal judge in California rejected OpenAI's request to keep a school shooter's chat logs private. The ruling requires the user history to be disclosed in ongoing court proceedings.",
+          "sources": [
+            {
+              "name": "Mother Jones",
+              "url": "https://www.motherjones.com/media/2026/12/openai-chatgpt-tumbler-ridge-shooting-chat-logs-unsealed/"
+            }
+          ],
+          "why": "AI startups face tightening legal liabilities and privacy rules around how user prompts are stored and disclosed."
+        },
+        {
+          "headline": "Steam cancels Next Fest, leaving early-stage indie game studios at risk",
+          "body": "Valve canceled its upcoming Steam Next Fest event, cutting off a key promotional channel for independent developers. Small studios relying on the festival for pre-launch exposure now face potential insolvency.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+            }
+          ],
+          "why": "Relying entirely on a single distribution platform creates huge operational vulnerabilities for tech and media startups."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey sends consultants a Spotify Wrapped summary of AI usage",
+          "body": "McKinsey gave its consultants a breakdown summarizing their 2026 AI tool usage. The report showed staff members their most frequently used AI software and total token consumption.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/mckinsey-spotify-wrapped-recap-of-employees-ai-use-2026-12"
+            }
+          ],
+          "why": "Top consulting firms expect incoming analysts to be fluent in AI tools and actively measure internal adoption."
+        },
+        {
+          "headline": "McKinsey report shows AI can free up operational cash for tech spending",
+          "body": "A McKinsey report highlights that companies can use AI to unlock capital tied up in inventory, equipment, and unpaid bills. Businesses can then reallocate that cash toward future automation projects.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms"
+            }
+          ],
+          "why": "Working capital optimization is a major focus area for strategy consultants advising corporate finance leaders."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine study exposes unproven exosome medical treatments sold across US",
+          "body": "A study by UC Irvine researchers found hundreds of US businesses selling unapproved exosome products for anti-aging, pain relief, and cosmetic procedures despite a lack of scientific proof.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-hundreds-businesses-unproven-exosome-treatments.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Taylor Townsend manages WTA Tour comeback while navigating financial hurdles",
+          "body": "Taylor Townsend reached the WTA Finals in doubles while managing heavy travel costs, childcare demands, and sponsorship challenges after returning to professional tennis as a mother.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/taylor-townsends-tennis-comeback-as-a-mother-financial-struggles-career-earnings-sponsorship-challenges-grand-slam-success-and-the-realities-of-returning-to-elite-competition/articleshow/136481426.cms"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Margin call",
+    "definition": "A margin call occurs when a borrower uses assets or cash as collateral for a loan, and the value of that collateral drops below a required limit. The lender demands extra capital to restore the balance. If the borrower cannot pay, the lender sells the assets to cover the debt, as happened with Trump Media's Bitcoin loan.",
+    "sources": [
+      {
+        "name": "Mashable",
+        "url": "https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Interlatent raises funding for San Francisco AI platform",
+    "body": "Interlatent is a San Francisco AI startup co-founded by Ryan Nene in May 2026. The young tech company secured new startup funding to expand its core artificial intelligence products.",
+    "questions": [
+      "How can student founders balance building an AI startup while finishing their college degree?",
+      "What competitive advantage do young founders have when identifying early-stage tech problems?",
+      "How should early-stage AI startups price their software to win initial enterprise customers?"
+    ],
+    "sources": [
+      {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dr-nene-answers-if-he-madhuri-dixit-insulated-sons-from-bollywood-were-from-humble-means-10993980/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "DOJ finds no crime by Nvidia CEO Jensen Huang despite congressional heat.",
+      "blurb": "Attorney General Todd Blanche confirmed investigations continue, but no evidence points to illegal activity."
+    },
+    {
+      "headline": "Wall Street shifts to 23-hour stock trading starting Sunday nights.",
+      "blurb": "The change targets growing demand from retail trading apps and around-the-clock global markets."
+    },
+    {
+      "headline": "Judge rules OpenAI must reveal school shooter's ChatGPT chat records.",
+      "blurb": "The court rejected OpenAI's motion to keep the user log private."
+    },
+    {
+      "headline": "McKinsey sends consultants a Spotify Wrapped breakdown of their AI usage.",
+      "blurb": "The firm tracked token usage and top AI tools across its staff throughout 2026."
+    },
+    {
+      "headline": "Trump Media hits $25 million margin call following Bitcoin drop.",
+      "blurb": "The company had to add collateral to back a recent $200 million loan."
+    }
+  ],
+  "emailQuestion": "How can student founders balance building an AI startup while finishing their college degree?"
+}
