@@ -1,73 +1,69 @@
 {
-  "id": "2026-12-07-am",
+  "id": "2026-12-08-am",
   "slot": "morning",
-  "date": "2026-12-07",
-  "dateLabel": "Mon, Dec 7, 2026",
+  "date": "2026-12-08",
+  "dateLabel": "Tue, Dec 8, 2026",
   "editionLabel": "Morning edition",
   "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-07T14:59:36.241Z",
+  "generatedAt": "2026-12-08T16:33:11.089Z",
   "greeting": "Morning, Samrudh.",
-  "preheader": "Nvidia faces DOJ scrutiny, OpenAI's new agent launches, and tennis legends hit the court again.",
+  "preheader": "Nvidia faces a sliding stock and delay, Australia pauses rates, and Svitolina holds top 10.",
   "storyCount": 11,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "9:58 AM ET, Dec 7",
+    "asOf": "11:29 AM ET, Dec 8",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,251",
-        "change": "−0.64%",
+        "value": "7,216",
+        "change": "−0.09%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "23,898",
-        "change": "−1.19%",
-        "direction": "down"
-      },
-      {
-        "name": "Dow",
-        "value": "50,806",
-        "change": "+0.09%",
+        "value": "23,841",
+        "change": "+0.06%",
         "direction": "up"
       },
       {
+        "name": "Dow",
+        "value": "50,385",
+        "change": "−0.07%",
+        "direction": "down"
+      },
+      {
         "name": "10-yr Treasury",
-        "value": "5.02%",
-        "change": "0 bp",
-        "direction": "flat"
+        "value": "4.97%",
+        "change": "−3 bp",
+        "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,793",
-        "change": "+0.25%",
+        "value": "$3,801",
+        "change": "+0.41%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Nvidia stock falls as exchanges launch 23-hour trading ahead of Jensen Huang's hearing",
-    "body": "Nvidia shares dropped 1% to $137.30 after the company delayed its quarterly SEC filing. Major U.S. exchanges are also rolling out a new schedule, keeping markets open 23 hours a day from Sunday night through Friday evening.",
+    "headline": "Nvidia seeks SEC filing extension as shares slide and legal scrutiny mounts",
+    "body": "Nvidia's stock dropped 9% after the chipmaker asked for a five-day extension to submit its quarterly report, citing material weaknesses in financial reporting controls. The delay comes as executives face congressional questions regarding past deals and governance issues.",
     "sources": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/06/stock-market-today-23-5-trading-nvidia-jensen-huang-intelligence-hearing-fed-rate-hike-fomc-meeting/"
-      },
-      {
-        "name": "Barron's",
-        "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/nvidia-sinks-9-after-sec-filing-delay-what-s-going-on/story"
       }
     ],
-    "why": "Understanding how regulatory pressure and extended trading hours impact mega-cap tech stocks is essential for your finance classes and any future investing strategies.",
+    "why": "Crucial case study for your finance and accounting classes on how internal controls and SEC disclosures directly trigger market sell-offs.",
     "kicker": "Tech and Markets",
     "figures": [
       {
-        "value": "$137.30",
-        "label": "share price"
+        "value": "9%",
+        "label": "share price drop"
       },
       {
-        "value": "23-hour",
-        "label": "daily trading schedule"
+        "value": "5 days",
+        "label": "filing extension requested"
       }
     ]
   },
@@ -77,26 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Bill Ackman says Warren Buffett's tech aversion cost him millions",
-          "body": "Reflecting on Warren Buffett's passing, Pershing Square chief Bill Ackman noted that avoiding technology stocks early on cost him a couple hundred basis points of return.",
+          "headline": "Australia pauses interest rate hikes at 18-year high",
+          "body": "The Reserve Bank of Australia kept its benchmark cash rate unchanged at 4.85% to balance stubborn inflation against a slowing economy.",
           "sources": [
             {
-              "name": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
             }
           ],
-          "why": "This is a classic lesson in portfolio allocation and the real trade-off between value investing and high-growth tech sectors, which ties directly into your Merage coursework."
+          "why": "Good macro data to keep in mind for global investing perspectives and how central banks juggle inflation targets."
         },
         {
-          "headline": "SL Green buys 350 Madison Ave to build supertall skyscraper",
-          "body": "Real estate developer SL Green and partner Mori Building Co. bought 350 Madison Ave next door to 346 Madison to clear space for a massive new Manhattan skyscraper.",
+          "headline": "Vietnam plans 86-storey Trump Tower in Hanoi to court US trade",
+          "body": "Vietnam unveiled a $900 million skyscraper project in Hanoi as the country attempts to secure a new trade deal and avoid upcoming US tariffs.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/06/business/sl-green-buys-out-aby-rosens-350-madison-ave/"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
             }
           ],
-          "why": "Commercial real estate development deals of this scale offer a great look at how big developers engineer complex urban projects."
+          "why": "Shows how large real estate development and corporate branding get tied directly to international trade policy."
         }
       ]
     },
@@ -105,30 +101,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Sam Altman pitches OpenAI's Dot assistant to help users find savings",
-          "body": "OpenAI CEO Sam Altman urged ChatGPT Plus users to use the new Dot AI agent to cancel unwanted subscriptions, seek refunds, and negotiate lower rates.",
+          "headline": "Nvidia, Microsoft, and OpenAI form agent interoperability consortium",
+          "body": "Major tech players are backing a new initiative to make information and resources transferable across different AI agents, giving users more flexibility.",
           "sources": [
             {
-              "name": "India Today",
-              "url": "https://www.indiatoday.in/technology/news/story/sam-altman-says-openais-dot-ai-agent-could-save-you-more-money-than-your-chatgpt-plan-3055563-2026-12-07"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/ai/artificial-intelligence/nvidia-microsoft-openai-to-form-a-consortium-to-make-ai-agents-interoperable-what-we-know-so-far-11796702912649.html"
             }
           ],
-          "why": "AI applications are rapidly shifting from consumer chat features to active financial agents, opening up new product monetization models for startups."
+          "why": "Relevant to tech investing and product strategy, showing how platforms move toward open standards rather than walled gardens."
         },
         {
-          "headline": "Google, OpenAI, and Anthropic pause encryption research at NSA request",
-          "body": "Major AI labs have temporarily halted sensitive cryptography research after the U.S. National Security Agency raised concerns over AI systems discovering cryptographic weaknesses.",
+          "headline": "OpenAI asks US courts to dismiss Tumbler Ridge shooting lawsuits",
+          "body": "OpenAI is pushing back against lawsuits tied to a school shooting in Canada, arguing it had no legal duty to report user conversations to law enforcement.",
           "sources": [
             {
-              "name": "Business Today",
-              "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/us-nsa-weighs-ai-cryptography-curbs-google-openai-anthropic-pause-research-571517-2026-12-07"
-            },
-            {
-              "name": "TechStartups.com",
-              "url": "https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/"
+              "name": "Firstpost",
+              "url": "https://www.firstpost.com/tech/openai-asks-us-courts-to-dismiss-tumbler-ridge-shooting-lawsuits-denies-duty-to-alert-police-14065150.html"
             }
           ],
-          "why": "Government regulation and national security constraints can halt emerging tech research overnight, a major risk factor when valuing deep-tech startups."
+          "why": "Highlights the massive legal and ethical liabilities facing AI startups regarding user safety and duty of care."
         }
       ]
     },
@@ -137,25 +129,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "BCG says supply chains are moving past China-plus-one",
-          "body": "Boston Consulting Group executives note that Japanese and Korean companies are expanding beyond a simple China-plus-one strategy into plus-two and plus-three supply chain diversification.",
+          "headline": "BCG pushes staff to relocate from Dubai to Saudi Arabia with pay rises",
+          "body": "Boston Consulting Group is incentivizing consultants to move to Saudi Arabia as it bets heavily on the kingdom's long-term growth and infrastructure projects.",
           "sources": [
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/industry/manufacturing/india-china-plus-one-strategy-africa-japan-korea-11796547027339.html"
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/bcg-promotes-saudi-arabia-alternative-uae-pay-rises-and-new-hiring-report"
             }
           ],
-          "why": "Global supply chain restructuring creates massive advisory opportunities for consulting firms like BCG and Bain."
+          "why": "Gives you a look at how top consulting firms staff regional offices and where major advisory budgets are flowing in the Middle East."
         },
         {
-          "headline": "Big Four firms expand investment banking in India's mid-market",
-          "body": "Accounting giants like EY, PwC, Deloitte, and KPMG are aggressively expanding their investment banking arms to capture large M&A mandates in India.",
+          "headline": "Quant giants bypass AI hiring slump with massive packages at IITs",
+          "body": "High-frequency trading firms are handing out entry-level packages exceeding $200,000 to top engineering graduates following summer internships.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-tighten-grip-on-mid-market-ma-as-deal-sizes-swell/articleshow/136506143.cms"
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07"
             }
-          ]
+          ],
+          "why": "Demonstrates the extreme compensation trends in quantitative finance versus traditional tech hiring right now."
         }
       ]
     },
@@ -164,8 +157,8 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine men's basketball blows out UC San Diego 77-57",
-          "body": "The Anteaters held UCSD scoreless for over seven minutes in the first half, turning a deficit into a 17-point lead with a 19-0 run, fueled by 16 points from Tama Isaac.",
+          "headline": "UC Irvine men's basketball dominates UC San Diego 77-57",
+          "body": "The Anteaters held UCSD scoreless for over seven minutes in the first half, turning a deficit into a 17-point lead behind 16 points from Tama Isaac.",
           "sources": [
             {
               "name": "Santa Ana Orange County Register",
@@ -180,12 +173,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Rafael Nadal and Roger Federer reunite for hitting session in Mallorca",
-          "body": "Rafael Nadal and Roger Federer hit the court together at the Rafa Nadal Academy in Manacor, marking a reunion more than seven years after their last competitive match against each other.",
+          "headline": "Elina Svitolina and Marta Kostyuk hold firm in WTA top 10",
+          "body": "Elina Svitolina maintained her sixth spot in the WTA rankings for the fourth straight week, while Marta Kostyuk held on to 10th place.",
           "sources": [
             {
-              "name": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/sports/international-sports/just-like-old-times-rafael-nadal-shares-video-with-roger-federer-and-leaves-door-open-for-reunion/articleshow/136508649.cms"
+              "name": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-sports/4192459-svitolina-kostyuk-retain-their-places-in-wta-top-10.html"
             }
           ]
         }
@@ -193,51 +186,51 @@
     }
   ],
   "term": {
-    "name": "Basis Points (bps)",
-    "definition": "A basis point is one-hundredth of a percentage point, commonly used in finance to describe changes in interest rates or investment returns. For instance, a 1% shift is equal to 100 basis points. Investors use the term to precisely track small performance variations across portfolios.",
+    "name": "Material Weakness",
+    "definition": "A deficiency in a company's internal financial controls where there is a reasonable possibility that a material misstatement of the annual or interim financial statements will not be prevented or detected on a timely basis. When a giant like Nvidia cites this while delaying an SEC filing, investors panic because it signals that management cannot fully vouch for its own accounting books.",
     "sources": [
       {
-        "name": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/nvidia-sinks-9-after-sec-filing-delay-what-s-going-on/story"
       }
     ]
   },
   "serve": {
-    "headline": "Relsym secured seed funding to predict chip ageing using AI",
-    "body": "Founded by an IIT Bombay professor, the startup uses physics-based software and artificial intelligence to predict semiconductor chip failures before they occur.",
+    "headline": "Hesper AI raised $1.5 million in pre-seed funding to automate insurance claims",
+    "body": "Founded by BITS Pilani graduates, Hesper AI uses advanced artificial intelligence to help global insurance companies process claims faster and reduce turnaround times. The pre-seed round will help scale its product development.",
     "questions": [
-      "How can Relsym protect its proprietary physics models from being replicated by larger chipmakers?",
-      "What customer acquisition channels work best when selling deep-tech risk management tools to hardware manufacturers?",
-      "How would you price this software to capture the high cost of a hardware failure?"
+      "How does a pre-seed startup prove product-market fit in a legacy industry like insurance?",
+      "What operational metrics would you track to show insurers that AI processing is more reliable than human adjusters?",
+      "If you were advising these founders, how would you price the software to capture value from faster claim settlements?"
     ],
     "sources": [
       {
-        "name": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/city/mumbai/iit-b-profs-startup-looks-to-predict-chip-failures-before-they-occur/articleshow/136508261.cms"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/bits-pilani-alumni-founded-tech-startup-hesper-to-enable-global-insurance-companies-for-faster-claim-settlement/articleshow/136523531.cms"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nvidia stock slips on 23-hour trading",
-      "blurb": "Markets open round-the-clock as Nvidia faces delayed financial filings."
+      "headline": "Nvidia shares slide 9% on SEC filing delay.",
+      "blurb": "The chipmaker cited material weaknesses in financial reporting controls while facing congressional scrutiny."
     },
     {
-      "headline": "Bill Ackman on Warren Buffett",
-      "blurb": "The Pershing Square head reflects on the cost of avoiding tech stocks."
+      "headline": "Australia pauses its interest rate hikes.",
+      "blurb": "The central bank kept rates at 4.85% to weigh cooling economic growth against sticky inflation."
     },
     {
-      "headline": "OpenAI launches Dot agent",
-      "blurb": "Sam Altman says the new assistant can help users cut digital subscription costs."
+      "headline": "Vietnam plans massive Hanoi skyscraper.",
+      "blurb": "The $900 million Trump Tower project aims to court US trade deals and sidestep tariffs."
     },
     {
-      "headline": "Big Four M&A expansion",
-      "blurb": "Accounting giants scale up investment banking arms to tackle mid-market deals."
+      "headline": "Tech giants form AI agent consortium.",
+      "blurb": "Nvidia, Microsoft, and OpenAI are partnering to make information transferable across tools."
     },
     {
-      "headline": "Nadal and Federer reunite",
-      "blurb": "Tennis greats hit the court together at the Rafa Nadal Academy."
+      "headline": "BCG shifts consulting talent to Saudi Arabia.",
+      "blurb": "The firm is offering pay rises and promotions to entice staff to relocate from Dubai."
     }
   ],
-  "emailQuestion": "How can Relsym protect its proprietary physics models from being replicated by larger chipmakers?"
+  "emailQuestion": "How does a pre-seed startup prove product-market fit in a legacy industry like insurance?"
 }

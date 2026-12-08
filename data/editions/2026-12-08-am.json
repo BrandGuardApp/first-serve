@@ -1,0 +1,236 @@
+{
+  "id": "2026-12-08-am",
+  "slot": "morning",
+  "date": "2026-12-08",
+  "dateLabel": "Tue, Dec 8, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-08T16:33:11.089Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Nvidia faces a sliding stock and delay, Australia pauses rates, and Svitolina holds top 10.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "11:29 AM ET, Dec 8",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,216",
+        "change": "−0.09%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,841",
+        "change": "+0.06%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,385",
+        "change": "−0.07%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.97%",
+        "change": "−3 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,801",
+        "change": "+0.41%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia seeks SEC filing extension as shares slide and legal scrutiny mounts",
+    "body": "Nvidia's stock dropped 9% after the chipmaker asked for a five-day extension to submit its quarterly report, citing material weaknesses in financial reporting controls. The delay comes as executives face congressional questions regarding past deals and governance issues.",
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/nvidia-sinks-9-after-sec-filing-delay-what-s-going-on/story"
+      }
+    ],
+    "why": "Crucial case study for your finance and accounting classes on how internal controls and SEC disclosures directly trigger market sell-offs.",
+    "kicker": "Tech and Markets",
+    "figures": [
+      {
+        "value": "9%",
+        "label": "share price drop"
+      },
+      {
+        "value": "5 days",
+        "label": "filing extension requested"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Australia pauses interest rate hikes at 18-year high",
+          "body": "The Reserve Bank of Australia kept its benchmark cash rate unchanged at 4.85% to balance stubborn inflation against a slowing economy.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+            }
+          ],
+          "why": "Good macro data to keep in mind for global investing perspectives and how central banks juggle inflation targets."
+        },
+        {
+          "headline": "Vietnam plans 86-storey Trump Tower in Hanoi to court US trade",
+          "body": "Vietnam unveiled a $900 million skyscraper project in Hanoi as the country attempts to secure a new trade deal and avoid upcoming US tariffs.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
+            }
+          ],
+          "why": "Shows how large real estate development and corporate branding get tied directly to international trade policy."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Nvidia, Microsoft, and OpenAI form agent interoperability consortium",
+          "body": "Major tech players are backing a new initiative to make information and resources transferable across different AI agents, giving users more flexibility.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/ai/artificial-intelligence/nvidia-microsoft-openai-to-form-a-consortium-to-make-ai-agents-interoperable-what-we-know-so-far-11796702912649.html"
+            }
+          ],
+          "why": "Relevant to tech investing and product strategy, showing how platforms move toward open standards rather than walled gardens."
+        },
+        {
+          "headline": "OpenAI asks US courts to dismiss Tumbler Ridge shooting lawsuits",
+          "body": "OpenAI is pushing back against lawsuits tied to a school shooting in Canada, arguing it had no legal duty to report user conversations to law enforcement.",
+          "sources": [
+            {
+              "name": "Firstpost",
+              "url": "https://www.firstpost.com/tech/openai-asks-us-courts-to-dismiss-tumbler-ridge-shooting-lawsuits-denies-duty-to-alert-police-14065150.html"
+            }
+          ],
+          "why": "Highlights the massive legal and ethical liabilities facing AI startups regarding user safety and duty of care."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "BCG pushes staff to relocate from Dubai to Saudi Arabia with pay rises",
+          "body": "Boston Consulting Group is incentivizing consultants to move to Saudi Arabia as it bets heavily on the kingdom's long-term growth and infrastructure projects.",
+          "sources": [
+            {
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/bcg-promotes-saudi-arabia-alternative-uae-pay-rises-and-new-hiring-report"
+            }
+          ],
+          "why": "Gives you a look at how top consulting firms staff regional offices and where major advisory budgets are flowing in the Middle East."
+        },
+        {
+          "headline": "Quant giants bypass AI hiring slump with massive packages at IITs",
+          "body": "High-frequency trading firms are handing out entry-level packages exceeding $200,000 to top engineering graduates following summer internships.",
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07"
+            }
+          ],
+          "why": "Demonstrates the extreme compensation trends in quantitative finance versus traditional tech hiring right now."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball dominates UC San Diego 77-57",
+          "body": "The Anteaters held UCSD scoreless for over seven minutes in the first half, turning a deficit into a 17-point lead behind 16 points from Tama Isaac.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/05/uc-irvine-men-take-control-early-to-blow-out-uc-san-diego/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Elina Svitolina and Marta Kostyuk hold firm in WTA top 10",
+          "body": "Elina Svitolina maintained her sixth spot in the WTA rankings for the fourth straight week, while Marta Kostyuk held on to 10th place.",
+          "sources": [
+            {
+              "name": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-sports/4192459-svitolina-kostyuk-retain-their-places-in-wta-top-10.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Material Weakness",
+    "definition": "A deficiency in a company's internal financial controls where there is a reasonable possibility that a material misstatement of the annual or interim financial statements will not be prevented or detected on a timely basis. When a giant like Nvidia cites this while delaying an SEC filing, investors panic because it signals that management cannot fully vouch for its own accounting books.",
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/nvidia-sinks-9-after-sec-filing-delay-what-s-going-on/story"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Hesper AI raised $1.5 million in pre-seed funding to automate insurance claims",
+    "body": "Founded by BITS Pilani graduates, Hesper AI uses advanced artificial intelligence to help global insurance companies process claims faster and reduce turnaround times. The pre-seed round will help scale its product development.",
+    "questions": [
+      "How does a pre-seed startup prove product-market fit in a legacy industry like insurance?",
+      "What operational metrics would you track to show insurers that AI processing is more reliable than human adjusters?",
+      "If you were advising these founders, how would you price the software to capture value from faster claim settlements?"
+    ],
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/bits-pilani-alumni-founded-tech-startup-hesper-to-enable-global-insurance-companies-for-faster-claim-settlement/articleshow/136523531.cms"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia shares slide 9% on SEC filing delay.",
+      "blurb": "The chipmaker cited material weaknesses in financial reporting controls while facing congressional scrutiny."
+    },
+    {
+      "headline": "Australia pauses its interest rate hikes.",
+      "blurb": "The central bank kept rates at 4.85% to weigh cooling economic growth against sticky inflation."
+    },
+    {
+      "headline": "Vietnam plans massive Hanoi skyscraper.",
+      "blurb": "The $900 million Trump Tower project aims to court US trade deals and sidestep tariffs."
+    },
+    {
+      "headline": "Tech giants form AI agent consortium.",
+      "blurb": "Nvidia, Microsoft, and OpenAI are partnering to make information transferable across tools."
+    },
+    {
+      "headline": "BCG shifts consulting talent to Saudi Arabia.",
+      "blurb": "The firm is offering pay rises and promotions to entice staff to relocate from Dubai."
+    }
+  ],
+  "emailQuestion": "How does a pre-seed startup prove product-market fit in a legacy industry like insurance?"
+}
