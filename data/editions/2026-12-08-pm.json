@@ -1,0 +1,239 @@
+{
+  "id": "2026-12-08-pm",
+  "slot": "evening",
+  "date": "2026-12-08",
+  "dateLabel": "Tue, Dec 8, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-09T02:28:01.134Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Labor Dept opens 401(k)s to PE and VC, Tesla-SpaceX call off merger, and McKinsey grades AI skills.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 8",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,257",
+        "change": "+0.48%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,026",
+        "change": "+0.84%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,739",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.00%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,772",
+        "change": "−0.66%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Labor Department Clears Path for Private Equity and VC in 401(k) Plans",
+    "body": "The U.S. Department of Labor released a final rule designed to expand the use of alternative assets inside workplace 401(k) plans. The change makes it easier for plan administrators to add private equity and venture capital options to everyday retirement menus. Historically, access to these private funds has been largely restricted to institutional players and accredited investors.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html"
+      }
+    ],
+    "why": "If you want to work in private equity or VC, opening up workplace retirement accounts unlocks massive pools of fresh capital for private asset managers.",
+    "kicker": "Investing + Retirement",
+    "figures": []
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Tesla and SpaceX Call Off Merger as Capital Costs Rise",
+          "body": "Tesla and SpaceX abandoned their proposed merger on Monday, exposing cracks in the high-expenditure AI sector. Analysts cited the rising cost of money as the fundamental pressure forcing the companies to drop the deal.",
+          "sources": [
+            {
+              "name": "The Globe and Mail",
+              "url": "https://www.theglobeandmail.com/investing/article-ai-meets-its-match-the-rising-cost-of-money/"
+            }
+          ],
+          "why": "For your finance courses, this is a clear look at how higher borrowing costs can stop major corporate consolidations in their tracks."
+        },
+        {
+          "headline": "Amazon Inks Multiyear Megadeal With Creator Kai Cenat",
+          "body": "Amazon signed top streamer Kai Cenat to a multiyear partnership covering Twitch, Prime Video, original programming, livestreams, and ad sales. The deal reflects how legacy streaming platforms are paying top dollar to secure internet-first creators.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html"
+            }
+          ],
+          "why": "Media and tech giants are treating individual creators like production studios, changing where marketing and advertising budgets flow."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Microsoft Urges Congress to Regulate Risky AI by 2027",
+          "body": "Microsoft's president is pushing lawmakers to pass AI safety legislation in the first half of 2027. The tech giant cautioned that cyberattacks are surging and warned that new AI capabilities could threaten digital encryption.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/microsoft-calls-for-legal-limits-on-dangerous-ai-capabilities-warns-of-risks-to-encryption/"
+            }
+          ],
+          "why": "Understanding incoming regulatory hurdles will help you evaluate which AI software products can actually launch legally."
+        },
+        {
+          "headline": "Anthropic CEO Rejects Unilateral US AI Pause Without China",
+          "body": "Anthropic chief executive Dario Amodei said the American AI industry should not pause development on its own. He argued that any pause must be part of a global pact that binds competitors like China.",
+          "sources": [
+            {
+              "name": "Natural News",
+              "url": "https://www.naturalnews.com/2026-12-08-anthropic-ceo-us-pause-ai-development-china.html"
+            }
+          ],
+          "why": "Geopolitical tech policy directly influences semiconductor access and enterprise valuations across frontier model startups."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Hands 35,000 Consultants Spotify Wrapped-Style AI Report Cards",
+          "body": "McKinsey rolled out personalized year-end scorecards to 35,000 employees, tracking their AI tool usage and skills. Chief Financial Officer Yuval Atsmon said leadership wants staff to build permanent, daily habits with generative tools.",
+          "sources": [
+            {
+              "name": "News18",
+              "url": "https://www.news18.com/viral/mckinsey-introduces-spotify-wrapped-style-ai-report-cards-for-35000-employees-tracks-their-usage-and-skills-ws-l-10457316.html"
+            },
+            {
+              "name": "NDTV.com",
+              "url": "https://www.ndtv.com/offbeat/mckinsey-tracks-employee-ai-use-gives-35-000-staff-spotify-wrapped-style-summaries-12432705"
+            }
+          ],
+          "why": "When recruiting for consulting roles, firms will expect you to use AI tools natively in your everyday problem solving."
+        },
+        {
+          "headline": "BCG Projects India's Capability Centres to Pass $250 Billion by 2031",
+          "body": "A report from Boston Consulting Group estimates that annual export value from India's Global Capability Centres will grow from $98 billion in FY26 to between $250 billion and $260 billion by FY31. The expansion is being driven by mid-market companies, private equity-backed firms, and a workforce projected to reach 3.1 million.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/indias-gcc-sector-to-more-than-double-to-250bn-by-2031-mid-market-firms-to-drive-next-wave-bcg/articleshow/136561423.cms"
+            },
+            {
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/info-tech/indias-gccs-to-grow-annual-export-value-to-about-255b-by-fy31-bcg-report/article71791328.ece"
+            }
+          ],
+          "why": "Advising multinational corporations on offshore operations and capability hubs represents a major, steady revenue stream for strategy consulting firms."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UCI Study Reveals Hundreds of Clinics Selling Unproven Exosome Treatments",
+          "body": "A new study by UC Irvine researchers found that hundreds of U.S. businesses are marketing unapproved exosome therapies for anti-aging, hair restoration, and pain relief despite a lack of convincing scientific evidence regarding their safety and effectiveness.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-hundreds-businesses-unproven-exosome-treatments.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "ATP Tour Pros Sound Alarm Over Scrapped Tournaments",
+          "body": "Touring pros Luciano Darderi and Francisco Cerundolo publicly criticized the ATP calendar overhaul, pushing back against decisions that remove sanctioned events like tournaments in Mexico starting in 2028.",
+          "sources": [
+            {
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-really-a-shame-atp-pros-sound-alarm-over-disappearing-tennis-tournaments-amid-calendar-overhaul/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Alternative Assets",
+    "definition": "Alternative assets, or alts, are investments outside traditional categories like publicly traded stocks, bonds, and cash. They include private equity, venture capital, hedge funds, and real estate. Because they carry lower liquidity and historically required accredited investor status, the Labor Department's new rule opens up a major new channel for everyday 401(k) retirement money to enter private markets.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Bites raised $6M to take on DoorDash with conversational AI ordering",
+    "body": "Founded by Grubhub's co-founder, Bites connects hungry diners directly to restaurants via its app and AI assistants like ChatGPT, bypassing third-party marketplace fees. Google Ventures led the $6 million seed round to support its nationwide rollout.",
+    "questions": [
+      "Could an AI ordering assistant negotiate better lunch specials for Merage students than third-party food apps?",
+      "How can a direct restaurant platform convince local Irvine eateries to abandon DoorDash's established audience?",
+      "Would students prefer ordering food inside a chat app over browsing a traditional delivery menu?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "The Labor Department issued a final rule allowing 401(k) plans to invest in private equity and venture capital.",
+      "blurb": "The policy shift opens up trillions in retirement assets to private fund managers."
+    },
+    {
+      "headline": "Tesla and SpaceX dropped their proposed merger amid climbing financing costs.",
+      "blurb": "Rising interest rates continue to strain large corporate deals across the tech sector."
+    },
+    {
+      "headline": "McKinsey issued Spotify Wrapped-style AI scorecards to 35,000 employees.",
+      "blurb": "Consulting leadership is explicitly tracking daily AI adoption as a core workforce skill."
+    },
+    {
+      "headline": "Microsoft called on Congress to enact federal AI safety regulations by early 2027.",
+      "blurb": "The firm warned that advancing models pose growing threats to cyber defense and data encryption."
+    },
+    {
+      "headline": "Amazon signed streaming star Kai Cenat to a wide-ranging multiyear deal.",
+      "blurb": "The agreement spans Twitch, Prime Video, original series, and digital ad sales."
+    }
+  ],
+  "emailQuestion": "Could an AI ordering assistant negotiate better lunch specials for Merage students than third-party food apps?"
+}
