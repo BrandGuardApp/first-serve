@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-09-am",
+  "slot": "morning",
+  "date": "2026-12-09",
+  "dateLabel": "Wed, Dec 9, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-09T16:21:21.168Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Fed rate decision looms, USC ranking trial begins, and quant trading firms offer $200k+ packages.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "11:19 AM ET, Dec 9",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,261",
+        "change": "+0.06%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,095",
+        "change": "+0.29%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,733",
+        "change": "−0.01%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.97%",
+        "change": "−3 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,812",
+        "change": "+0.39%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Fed Expected to Hike Interest Rates to 4.25% Despite Pressure from Trump",
+    "body": "The Federal Reserve is expected to raise interest rates by 25 basis points on Wednesday to keep sticky inflation in check. Wall Street sees a rate hike as almost certain, even as President Donald Trump publicly demanded the lowest interest rates of any nation.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+      },
+      {
+        "name": "The Nation",
+        "url": "https://www.nation.com.pk/09-Dec-2026/support-tighter-monetary-policy-broadens-among-regional-fed-banks"
+      }
+    ],
+    "why": "Higher benchmark interest rates raise borrowing costs across the economy, making startup capital tighter and raising the discount rates you use in corporate finance valuation models.",
+    "kicker": "Macro & Markets",
+    "figures": [
+      {
+        "value": "25 bps",
+        "label": "expected rate increase"
+      },
+      {
+        "value": "4.00%–4.25%",
+        "label": "target rate range"
+      },
+      {
+        "value": "95%",
+        "label": "Wall Street probability of hike"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "USC goes on trial over alleged graduate ranking manipulation",
+          "body": "A class-action lawsuit going to trial accuses the University of Southern California of artificially inflating national rankings to lure students into costly online graduate programs. Former students allege the university left them with over $100,000 in debt under misleading marketing.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/08/us-news/usc-on-trial-for-allegedly-faking-online-grad-school-rankings/"
+            }
+          ],
+          "why": "Higher education rankings directly impact institutional brand equity and employer recruiting, making transparent data metrics essential for business school graduates."
+        },
+        {
+          "headline": "In-N-Out appeals $21.1 million verdict over applicant dispute",
+          "body": "In-N-Out Burger is taking its legal battle to court to challenge a $21.1 million jury award granted to a disabled teenager. The applicant alleged the California burger chain refused to hire him because he used a crutch.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/08/us-news/in-n-out-to-appeal-21-1m-jury-award-over-fired-teen-worker/"
+            }
+          ],
+          "why": "This case highlights how employment compliance and hiring practices directly affect brand reputation and liability exposure for large consumer chains."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Autonomous AI agents generate 79% of OpenRouter tokens",
+          "body": "AI agents accounted for 79% of all computing tokens processed on the OpenRouter platform in November 2026, surpassing human users for the first time. The shift reflects a rapid move toward software that executes multi-step tasks without step-by-step human prompts.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/"
+            }
+          ],
+          "why": "Learning how to build and delegate tasks to AI agents now will help you automate workflows and stand out during business internships."
+        },
+        {
+          "headline": "ByteDance puts CEO in charge of AI development push",
+          "body": "ByteDance launched a major internal reorganization, putting co-founder and CEO Liang Rubo in direct command of all AI development. The TikTok owner wants to speed up model building to catch up with Western rivals Anthropic and OpenAI.",
+          "sources": [
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development"
+            }
+          ],
+          "why": "Big Tech companies are restructuring their executive suites to prioritize foundational AI infrastructure over traditional business units."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Quant trading firms roll out $200k+ packages for top grads",
+          "body": "High-frequency trading firms including Da Vinci Trading, QuadEye, and IMC Global Holdings issued pre-placement offers exceeding $200,000 to top technical graduates. The aggressive hiring push aims to lock in elite quantitative talent ahead of standard campus recruiting schedules.",
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07"
+            }
+          ],
+          "why": "Quantitative finance continues to offer higher entry-level compensation than traditional investment banking or management consulting for analytical skill sets."
+        },
+        {
+          "headline": "Young tech workers navigate entry-level automation dilemma",
+          "body": "Early-career tech professionals using tools like Claude Code are building autonomous AI agents while acknowledging those same tools threaten entry-level roles. Young workers face a delicate balance between leveraging productivity tools and protecting job stability.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/haneen-azhar-claude-code-ai-agents-entry-level-jobs-2026-12"
+            }
+          ],
+          "why": "Staying ahead means mastering tools that augment business operations rather than relying on routine analytical tasks that software can automate."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UCI researchers build Jell-O-like scaffold for mini-brains",
+          "body": "UC Irvine scientists created an engineered soft matrix environment to help 3D lab-grown mini-brains develop in a structured way. Grown from human stem cells, these organoids allow researchers to study early brain development and disease origins.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Australian Open releases 2027 player entry list",
+          "body": "Tennis Australia announced that 99 of the top 100 men and 97 of the top 100 women are entered for the Australian Open at Melbourne Park in January. World No. 1 Alexander Zverev headlines the men's singles field.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Federal Funds Rate Target",
+    "definition": "The interest rate target range set by the Federal Reserve to govern overnight lending between commercial banks. Adjusting this rate influences interest rates across the entire economy, from corporate credit lines to consumer loans. Wall Street expects the Fed to bump the target up by 25 basis points to a 4.00%–4.25% range.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Mecka raises $126M at $1.4B valuation to supply robotics AI data",
+    "body": "Mecka closed a $126 million Series C round led by Lightspeed Ventures, valuing the startup at $1.4 billion just two months after its Series B. The company generates specialized physical data to help AI labs train models that control real-world robots.",
+    "questions": [
+      "How could controlling proprietary training data create a durable moat against larger foundation model providers?",
+      "What physical or operational data on UCI's campus could be digitized to train specialized AI models?",
+      "How will AI-driven robotics alter labor economics and supply chain consulting for logistics companies?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Fed expected to hike rates to 4.25% despite Trump pushback",
+      "blurb": "Wall Street sees a 25 basis point rate increase as almost certain as inflation concerns persist."
+    },
+    {
+      "headline": "USC goes on trial over alleged online ranking manipulation",
+      "blurb": "A class-action suit accuses the university of faking data to draw students into costly master's programs."
+    },
+    {
+      "headline": "AI agents account for 79% of OpenRouter platform usage",
+      "blurb": "Autonomous software tools processed more tokens than human prompt engineering during November."
+    },
+    {
+      "headline": "Quant trading firms offer $200k+ packages to top graduates",
+      "blurb": "High-frequency traders are issuing pre-placement offers to lock down quantitative talent early."
+    },
+    {
+      "headline": "Robotics data startup Mecka hits $1.4B valuation in Series C",
+      "blurb": "The firm raised $126 million led by Lightspeed to supply AI labs with data for physical robots."
+    }
+  ],
+  "emailQuestion": "How could controlling proprietary training data create a durable moat against larger foundation model providers?"
+}
