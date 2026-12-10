@@ -1,73 +1,73 @@
 {
-  "id": "2026-12-09-pm",
-  "slot": "evening",
-  "date": "2026-12-09",
-  "dateLabel": "Wed, Dec 9, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-10T06:43:42.815Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Nvidia's late filing warns of export fines, home sales slump to 2010 lows, and Rivian adds Claude to EVs.",
-  "storyCount": 10,
+  "id": "2026-12-10-am",
+  "slot": "morning",
+  "date": "2026-12-10",
+  "dateLabel": "Thu, Dec 10, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-10T23:57:55.756Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Nscale pauses $45B AI project, Fed raises rates, Exa hits $7B valuation, and BCG studies Gen Z investors.",
+  "storyCount": 11,
   "readMinutes": 4,
   "scoreboard": {
-    "asOf": "Close, Dec 9",
+    "asOf": "Close, Dec 10",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,258",
-        "change": "+0.01%",
-        "direction": "up"
+        "value": "7,047",
+        "change": "−2.91%",
+        "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "24,063",
-        "change": "+0.16%",
-        "direction": "up"
+        "value": "23,334",
+        "change": "−3.03%",
+        "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "50,735",
-        "change": "−0.01%",
+        "value": "49,149",
+        "change": "−3.13%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.94%",
-        "change": "−7 bp",
+        "value": "4.93%",
+        "change": "−1 bp",
         "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,797",
-        "change": "−0.13%",
+        "value": "$3,692",
+        "change": "−1.43%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Nvidia warns of export fines in delayed regulatory filing",
-    "body": "Nvidia warned in a delayed quarterly filing that it faces potential fines and penalties from investigations into chip smuggling into China and its own review of Taiwan shipments. Chief executive Jensen Huang is also scheduled for a classified House Intelligence Committee briefing on Thursday, his third appearance before lawmakers in just over a week. Meanwhile, congressional negotiators added new AI chip export controls to drafts of the annual defense authorization bill.",
+    "headline": "Nscale pauses $45 billion Anthropic data center project as debt costs bite",
+    "body": "Nscale has paused construction on its West Virginia AI data center campus backing a $45 billion contract with Anthropic. Elon Musk warned that AI infrastructure firms are struggling to borrow money as interest rates stay high. The delay shows how financial pressure is hitting specialized neocloud providers rushing to build capital-intensive hardware.",
     "sources": [
       {
-        "name": "Pittsburgh Tribune-Review",
-        "url": "https://triblive.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-today-dow-sp-500-and-nasdaq-futures-slide-as-nscale-pauses-site-behind-45-billion-ai-deal-nvidia-faces-probes-and-key-cpi-inflation-report-looms/articleshow/136621745.cms"
       },
       {
-        "name": "TNW",
-        "url": "https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas"
-      },
-      {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+        "name": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/ai-data-centre-funding-elon-musk-nscale-west-virginia-campus-pause-3058491-2026-12-10"
       }
     ],
-    "why": "When you study tech valuations and portfolio risk in Merage, pay attention to headline risk. Geopolitical export restrictions can threaten a market leader's core sales channels almost overnight.",
-    "kicker": "Semiconductors + Regulation",
+    "why": "If you want to build or fund tech startups, watch hardware economics closely. High interest rates make borrowing for GPU clusters expensive, which can slow down product rollouts across the AI industry.",
+    "kicker": "AI Infrastructure + Debt",
     "figures": [
       {
-        "value": "3",
-        "label": "Huang appearances before lawmakers in just over a week"
+        "value": "$45B",
+        "label": "Anthropic contract size"
+      },
+      {
+        "value": "75.8%",
+        "label": "Trader odds of further rate hikes"
       }
     ]
   },
@@ -77,30 +77,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "U.S. home sales sink to 16-year low as high rates squeeze buyers",
-          "body": "Existing home sales fell in November to their lowest point since 2010 because elevated mortgage rates continue to depress buyer demand. Luxury builder Toll Brothers also reported a 15 percent drop in fourth-quarter signed contracts, showing that borrowing costs are now freezing affluent buyers too.",
-          "sources": [
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/business/economy/existing-home-sales-tumble-nearly-16-year-low-rcna613705"
-            },
-            {
-              "name": "Fox Business",
-              "url": "https://www.foxbusiness.com/economy/homebuilder-delivers-sobering-warning-about-us-housing-market"
-            }
-          ],
-          "why": "Tracking real estate slowdowns gives you an unvarnished look at how interest rate policies impact broad consumer borrowing and transaction activity."
-        },
-        {
-          "headline": "PepsiCo reshuffles leadership and scraps supply chain merger",
-          "body": "PepsiCo announced new leadership for its U.S. foods and beverage divisions while halting plans to integrate their North American supply chains. The move reverses an earlier corporate initiative that sought to combine distribution and operations across both units.",
+          "headline": "Federal Reserve raises interest rates to a range of 4% to 4.25%",
+          "body": "The Federal Reserve hiked its benchmark interest rate by a quarter point. Chair Kevin Warsh signaled that at least two more rate increases could follow in 2027.",
           "sources": [
             {
               "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
+              "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+            },
+            {
+              "name": "Portfolio Adviser",
+              "url": "https://portfolio-adviser.com/fed-raises-rates-but-chair-warsh-delivers-carefully-nuanced-message/"
             }
           ],
-          "why": "In operations and consulting case studies, reversing a merger of business units highlights how difficult it is to capture theoretical cost synergies in practice."
+          "why": "Higher rates increase the cost of debt for corporations and startups alike. Understanding rate cycles will help you evaluate startup valuations and corporate balance sheets in your finance classes."
+        },
+        {
+          "headline": "Amazon threatens $5 surcharge or NYC departure over delivery bill",
+          "body": "New York City lawmakers vote next week on a bill restricting Amazon from subcontracting its deliveries. Amazon warned it may add a $5 fee per order or pull operations out of the city.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+            }
+          ],
+          "why": "This is a real-time example of regulatory risk impacting logistics. Tracking how tech giants navigate municipal labor laws gives you actionable insights for supply chain case studies."
         }
       ]
     },
@@ -109,26 +109,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Rivian adds Claude and OpenAI voice models to its electric vehicles",
-          "body": "Rivian is integrating OpenAI's GPT-Live voice model and Anthropic's Claude into its electric vehicles. Alongside the software rollouts, the company is preparing volume production of its custom RAP1 autonomy chip for 2027.",
+          "headline": "Study shows AI warning labels fail to stop comment influence",
+          "body": "An experiment with 1,000 adults found that labeling comments as AI-written did little to prevent them from swaying readers. About 33% of participants shifted their views after reading AI comments, compared to 25% for human comments.",
           "sources": [
             {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-blunt-ai-comments.html"
             }
           ],
-          "why": "Automakers are increasingly partnering with leading model providers rather than training their own, showing how startups can package foundation models into consumer hardware."
+          "why": "As tech companies design platform safety tools, knowing that user disclaimers do not change behavior is crucial when consulting on AI governance and consumer trust."
         },
         {
-          "headline": "Anthropic allows enterprises to block sensitive Microsoft files from Claude",
-          "body": "Anthropic introduced a feature for Claude Enterprise that blocks files and emails tagged with Microsoft Purview sensitivity labels. The company cautioned that the safeguard still misses content such as pasted text and meeting transcripts.",
+          "headline": "Reserve Bank of India releases AI framework for financial institutions",
+          "body": "India's central bank issued guidelines for responsible AI adoption across banking and finance. The framework signals that formal regulations are likely as AI tools become widespread in financial services.",
           "sources": [
             {
-              "name": "TNW",
-              "url": "https://thenextweb.com/news/claude-enterprise-microsoft-purview-sensitivity-labels-blocking"
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/rbi-issues-ai-framework-for-financial-sector-signals-possible-regulations-as-adoption-grows/"
             }
           ],
-          "why": "Consultants spend considerable time on risk governance, and enterprise software clients will look closely at data leakage controls before rolling out AI assistants."
+          "why": "Fintech startups and financial consultants will need to adapt to compliance rules quickly, creating early opportunities for students with regulatory expertise."
         }
       ]
     },
@@ -137,30 +137,42 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "BCG study finds AI suggests new brands in 71% of assisted shopping journeys",
-          "body": "A report by the Confederation of Indian Industry and Boston Consulting Group found that AI tools introduce shoppers to new brands in 71 percent of AI-assisted purchases. In addition, one in three urban online consumers in India already rely on AI for most of their shopping decisions.",
+          "headline": "BCG study finds 91% of Gen Z investors feel confident despite low financial literacy",
+          "body": "A report by the World Economic Forum and Boston Consulting Group found that 47% of young investors in India have low financial literacy, yet 91% feel confident in their knowledge. Around 41% trade their portfolios daily or weekly.",
           "sources": [
             {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/business-economy/industry/ai-is-changing-how-indians-shop-71-discover-new-brands-through-ai-assisted-purchases-article-156641435"
-            },
-            {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/business/ai-brings-new-brands-into-71-of-assisted-shopping-journeys-in-india-ciibcg-report"
+              "name": "ThePrint",
+              "url": "https://theprint.in/economy/gen-z-investors-starting-early-47-in-india-have-low-financial-literacy-yet-91-confident-of-their-knowledge/3122853/"
             }
           ],
-          "why": "Consumer marketing is shifting toward algorithmic discovery, a trend that will be central to brand strategy cases in retail and tech consulting."
+          "why": "This research highlights a big gap in retail investing behavior, signaling market opportunities for fintech founders building simple wealth management tools for young users."
         },
         {
-          "headline": "Employers rank communication as top hiring skill for entry-level roles",
-          "body": "A Gallup-Lumina report found that 83 percent of employers view strong communication skills as critical when hiring entry-level talent. Critical thinking, adaptability, and collaboration also ranked at the top of employer wish lists.",
+          "headline": "McKinsey report shows Indian businesses plan to boost AI marketing budgets",
+          "body": "A McKinsey report indicates that Indian firms plan to increase AI marketing spend over the coming years despite scaling challenges. Companies are prioritizing AI tools to automate campaign workflows and customer targeting.",
           "sources": [
             {
-              "name": "News18",
-              "url": "https://www.news18.com/explainers/learning-ai-is-not-enough-this-could-be-an-important-skill-employers-are-looking-for-in-2027-shil-ws-el-10459147.html"
+              "name": "Devdiscourse",
+              "url": "https://www.devdiscourse.com/article/business/4019254-indian-businesses-to-raise-ai-marketing-investments-despite-adoption-challenges-mckinsey"
             }
           ],
-          "why": "While you build your technical and financial toolkit in class, recruiter feedback shows that presenting your ideas clearly remains the primary differentiator in early interviews."
+          "why": "Enterprise demand for marketing AI transformation is surging. Knowing where corporate strategy dollars are going helps you target the right consulting practice areas during recruitment."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UCI researchers use Jell-O-like scaffolds to grow 3D mini-brains",
+          "body": "UC Irvine scientists developed soft matrix environments that help lab-grown 3D cerebral organoids mimic early human brain development. The engineered scaffolds allow lab organoids to grow in a structured way to help study neurological diseases.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+            }
+          ]
         }
       ]
     },
@@ -169,16 +181,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Madison Keys to miss 2027 Australian Open for mental health break",
-          "body": "Madison Keys announced she will miss next month's Australian Open to take an extended break from professional tennis for her mental health. The 31-year-old American and current world number 19 previously won the tournament in 2025.",
+          "headline": "Former top 40 player Maxime Cressy completes UCLA math and econ degree",
+          "body": "Former world No. 31 Maxime Cressy completed his degree in Mathematics and Economics at UCLA, opening up about the personal challenges of balancing college academics with competing on the ATP tour.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/09/sports/madison-keys-reveals-so-scary-so-hard-decision-before-stunning-australian-open-announcement/"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/sport/tennis/2026/12/10/tennis-former-champion-keys-to-miss-australian-open"
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-former-top-fourty-star-reveals-personal-struggles-behind-academic-triumph-away-from-tennis/"
             }
           ]
         }
@@ -186,59 +194,55 @@
     }
   ],
   "term": {
-    "name": "Form 10-Q",
-    "definition": "A mandatory quarterly financial report filed by public companies with the SEC. It provides an un-audited update on a company's financial condition, operating results, and significant legal or business risks. Nvidia stirred market volatility this week by filing its 10-Q late while disclosing potential penalties from export compliance reviews.",
+    "name": "Neocloud",
+    "definition": "A specialized cloud service provider that buys high-performance hardware to rent out computing power specifically for AI workloads. Unlike traditional cloud giants, neoclouds often rely on heavy debt financing to purchase chips, leaving them exposed when borrowing costs rise.",
     "sources": [
       {
-        "name": "Investor's Business Daily",
-        "url": "https://www.investors.com/news/technology/nvidia-stock-investors-brace-for-10-q-report/"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-today-dow-sp-500-and-nasdaq-futures-slide-as-nscale-pauses-site-behind-45-billion-ai-deal-nvidia-faces-probes-and-key-cpi-inflation-report-looms/articleshow/136621745.cms"
       },
       {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html"
-      },
-      {
-        "name": "Pittsburgh Tribune-Review",
-        "url": "https://triblive.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+        "name": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/ai-data-centre-funding-elon-musk-nscale-west-virginia-campus-pause-3058491-2026-12-10"
       }
     ]
   },
   "serve": {
-    "headline": "AgentPhone raised $4.5M to give AI agents their own phone numbers",
-    "body": "The Y Combinator backed startup provides autonomous AI agents with dedicated phone numbers so they can place calls and message across multiple platforms without human oversight. The round will fund development of telecom infrastructure built specifically for automated software agents rather than human users.",
+    "headline": "Exa raised $500M at a $7B valuation to build AI search engines",
+    "body": "Exa raised $500 million in Series D funding led by Menlo Ventures to expand its search platform designed for autonomous software. The startup builds search infrastructure that allows AI agents to retrieve and organize web information efficiently.",
     "questions": [
-      "What campus offices at UCI, from academic counseling to parking services, could be fully handled by dedicated AI phone agents?",
-      "If every student club had an AI agent with an active phone number, how would that change campus recruiting and event planning?",
-      "How could you build a business verifying whether incoming business calls are placed by real humans or autonomous AI agents?"
+      "How will search engines built for software agents differ from traditional consumer search engines like Google?",
+      "What business models work best when your primary end users are AI agents rather than human visitors?",
+      "If you were pitching an AI startup at UCI, how could integrating agent-specific search give your product an edge?"
     ],
     "sources": [
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nvidia warned regulators it could face large export compliance fines.",
-      "blurb": "The chipmaker revealed the risk in a delayed quarterly filing as CEO Jensen Huang heads into a classified House briefing."
+      "headline": "Nscale pauses $45 billion Anthropic data center project over borrowing costs.",
+      "blurb": "Rising interest rates and tight debt markets are stressing smaller neocloud providers building AI hardware."
     },
     {
-      "headline": "U.S. home sales dropped to their lowest point since 2010.",
-      "blurb": "Elevated mortgage rates pushed existing sales down while luxury builder Toll Brothers posted a 15 percent drop in quarterly contracts."
+      "headline": "The Federal Reserve hiked interest rates to a range of 4% to 4.25%.",
+      "blurb": "Chair Kevin Warsh signaled that two additional rate increases could follow in 2027."
     },
     {
-      "headline": "Rivian is adding Claude and OpenAI voice models to its electric vehicles.",
-      "blurb": "The automaker is integrating the models alongside volume production of its custom RAP1 autonomy chip for 2027."
+      "headline": "Exa raised $500 million at a $7 billion valuation to power AI search.",
+      "blurb": "The startup is building search infrastructure designed specifically for autonomous software agents."
     },
     {
-      "headline": "A BCG report shows AI is introducing consumers to brands in 71 percent of assisted purchases.",
-      "blurb": "The findings in India highlight how algorithmic shopping assistance is upending established brand loyalty."
+      "headline": "Study finds AI comment warning labels fail to stop opinion shifts.",
+      "blurb": "About 33% of readers changed their views after seeing AI-generated comments despite clear disclaimers."
     },
     {
-      "headline": "Former champion Madison Keys announced she will skip the 2027 Australian Open.",
-      "blurb": "The world number 19 is taking an extended break from the tour to prioritize her mental health."
+      "headline": "BCG report reveals 91% of Gen Z investors feel confident despite low financial literacy.",
+      "blurb": "The study showed frequent trading habits among young investors despite knowledge gaps."
     }
   ],
-  "emailQuestion": "What campus offices at UCI, from academic counseling to parking services, could be fully handled by dedicated AI phone agents?"
+  "emailQuestion": "How will search engines built for software agents differ from traditional consumer search engines like Google?"
 }

@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-10-am",
+  "slot": "morning",
+  "date": "2026-12-10",
+  "dateLabel": "Thu, Dec 10, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-10T23:57:55.756Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Nscale pauses $45B AI project, Fed raises rates, Exa hits $7B valuation, and BCG studies Gen Z investors.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 10",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,047",
+        "change": "−2.91%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,334",
+        "change": "−3.03%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,149",
+        "change": "−3.13%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.93%",
+        "change": "−1 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,692",
+        "change": "−1.43%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nscale pauses $45 billion Anthropic data center project as debt costs bite",
+    "body": "Nscale has paused construction on its West Virginia AI data center campus backing a $45 billion contract with Anthropic. Elon Musk warned that AI infrastructure firms are struggling to borrow money as interest rates stay high. The delay shows how financial pressure is hitting specialized neocloud providers rushing to build capital-intensive hardware.",
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-today-dow-sp-500-and-nasdaq-futures-slide-as-nscale-pauses-site-behind-45-billion-ai-deal-nvidia-faces-probes-and-key-cpi-inflation-report-looms/articleshow/136621745.cms"
+      },
+      {
+        "name": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/ai-data-centre-funding-elon-musk-nscale-west-virginia-campus-pause-3058491-2026-12-10"
+      }
+    ],
+    "why": "If you want to build or fund tech startups, watch hardware economics closely. High interest rates make borrowing for GPU clusters expensive, which can slow down product rollouts across the AI industry.",
+    "kicker": "AI Infrastructure + Debt",
+    "figures": [
+      {
+        "value": "$45B",
+        "label": "Anthropic contract size"
+      },
+      {
+        "value": "75.8%",
+        "label": "Trader odds of further rate hikes"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Federal Reserve raises interest rates to a range of 4% to 4.25%",
+          "body": "The Federal Reserve hiked its benchmark interest rate by a quarter point. Chair Kevin Warsh signaled that at least two more rate increases could follow in 2027.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+            },
+            {
+              "name": "Portfolio Adviser",
+              "url": "https://portfolio-adviser.com/fed-raises-rates-but-chair-warsh-delivers-carefully-nuanced-message/"
+            }
+          ],
+          "why": "Higher rates increase the cost of debt for corporations and startups alike. Understanding rate cycles will help you evaluate startup valuations and corporate balance sheets in your finance classes."
+        },
+        {
+          "headline": "Amazon threatens $5 surcharge or NYC departure over delivery bill",
+          "body": "New York City lawmakers vote next week on a bill restricting Amazon from subcontracting its deliveries. Amazon warned it may add a $5 fee per order or pull operations out of the city.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+            }
+          ],
+          "why": "This is a real-time example of regulatory risk impacting logistics. Tracking how tech giants navigate municipal labor laws gives you actionable insights for supply chain case studies."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Study shows AI warning labels fail to stop comment influence",
+          "body": "An experiment with 1,000 adults found that labeling comments as AI-written did little to prevent them from swaying readers. About 33% of participants shifted their views after reading AI comments, compared to 25% for human comments.",
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-blunt-ai-comments.html"
+            }
+          ],
+          "why": "As tech companies design platform safety tools, knowing that user disclaimers do not change behavior is crucial when consulting on AI governance and consumer trust."
+        },
+        {
+          "headline": "Reserve Bank of India releases AI framework for financial institutions",
+          "body": "India's central bank issued guidelines for responsible AI adoption across banking and finance. The framework signals that formal regulations are likely as AI tools become widespread in financial services.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/rbi-issues-ai-framework-for-financial-sector-signals-possible-regulations-as-adoption-grows/"
+            }
+          ],
+          "why": "Fintech startups and financial consultants will need to adapt to compliance rules quickly, creating early opportunities for students with regulatory expertise."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "BCG study finds 91% of Gen Z investors feel confident despite low financial literacy",
+          "body": "A report by the World Economic Forum and Boston Consulting Group found that 47% of young investors in India have low financial literacy, yet 91% feel confident in their knowledge. Around 41% trade their portfolios daily or weekly.",
+          "sources": [
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/economy/gen-z-investors-starting-early-47-in-india-have-low-financial-literacy-yet-91-confident-of-their-knowledge/3122853/"
+            }
+          ],
+          "why": "This research highlights a big gap in retail investing behavior, signaling market opportunities for fintech founders building simple wealth management tools for young users."
+        },
+        {
+          "headline": "McKinsey report shows Indian businesses plan to boost AI marketing budgets",
+          "body": "A McKinsey report indicates that Indian firms plan to increase AI marketing spend over the coming years despite scaling challenges. Companies are prioritizing AI tools to automate campaign workflows and customer targeting.",
+          "sources": [
+            {
+              "name": "Devdiscourse",
+              "url": "https://www.devdiscourse.com/article/business/4019254-indian-businesses-to-raise-ai-marketing-investments-despite-adoption-challenges-mckinsey"
+            }
+          ],
+          "why": "Enterprise demand for marketing AI transformation is surging. Knowing where corporate strategy dollars are going helps you target the right consulting practice areas during recruitment."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UCI researchers use Jell-O-like scaffolds to grow 3D mini-brains",
+          "body": "UC Irvine scientists developed soft matrix environments that help lab-grown 3D cerebral organoids mimic early human brain development. The engineered scaffolds allow lab organoids to grow in a structured way to help study neurological diseases.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Former top 40 player Maxime Cressy completes UCLA math and econ degree",
+          "body": "Former world No. 31 Maxime Cressy completed his degree in Mathematics and Economics at UCLA, opening up about the personal challenges of balancing college academics with competing on the ATP tour.",
+          "sources": [
+            {
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-former-top-fourty-star-reveals-personal-struggles-behind-academic-triumph-away-from-tennis/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Neocloud",
+    "definition": "A specialized cloud service provider that buys high-performance hardware to rent out computing power specifically for AI workloads. Unlike traditional cloud giants, neoclouds often rely on heavy debt financing to purchase chips, leaving them exposed when borrowing costs rise.",
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-today-dow-sp-500-and-nasdaq-futures-slide-as-nscale-pauses-site-behind-45-billion-ai-deal-nvidia-faces-probes-and-key-cpi-inflation-report-looms/articleshow/136621745.cms"
+      },
+      {
+        "name": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/ai-data-centre-funding-elon-musk-nscale-west-virginia-campus-pause-3058491-2026-12-10"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Exa raised $500M at a $7B valuation to build AI search engines",
+    "body": "Exa raised $500 million in Series D funding led by Menlo Ventures to expand its search platform designed for autonomous software. The startup builds search infrastructure that allows AI agents to retrieve and organize web information efficiently.",
+    "questions": [
+      "How will search engines built for software agents differ from traditional consumer search engines like Google?",
+      "What business models work best when your primary end users are AI agents rather than human visitors?",
+      "If you were pitching an AI startup at UCI, how could integrating agent-specific search give your product an edge?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nscale pauses $45 billion Anthropic data center project over borrowing costs.",
+      "blurb": "Rising interest rates and tight debt markets are stressing smaller neocloud providers building AI hardware."
+    },
+    {
+      "headline": "The Federal Reserve hiked interest rates to a range of 4% to 4.25%.",
+      "blurb": "Chair Kevin Warsh signaled that two additional rate increases could follow in 2027."
+    },
+    {
+      "headline": "Exa raised $500 million at a $7 billion valuation to power AI search.",
+      "blurb": "The startup is building search infrastructure designed specifically for autonomous software agents."
+    },
+    {
+      "headline": "Study finds AI comment warning labels fail to stop opinion shifts.",
+      "blurb": "About 33% of readers changed their views after seeing AI-generated comments despite clear disclaimers."
+    },
+    {
+      "headline": "BCG report reveals 91% of Gen Z investors feel confident despite low financial literacy.",
+      "blurb": "The study showed frequent trading habits among young investors despite knowledge gaps."
+    }
+  ],
+  "emailQuestion": "How will search engines built for software agents differ from traditional consumer search engines like Google?"
+}
