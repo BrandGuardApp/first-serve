@@ -1,81 +1,73 @@
 {
-  "id": "2026-12-09-am",
-  "slot": "morning",
+  "id": "2026-12-09-pm",
+  "slot": "evening",
   "date": "2026-12-09",
   "dateLabel": "Wed, Dec 9, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-09T16:21:21.168Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Fed rate decision looms, USC ranking trial begins, and quant trading firms offer $200k+ packages.",
-  "storyCount": 11,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-10T06:43:42.815Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia's late filing warns of export fines, home sales slump to 2010 lows, and Rivian adds Claude to EVs.",
+  "storyCount": 10,
   "readMinutes": 4,
   "scoreboard": {
-    "asOf": "11:19 AM ET, Dec 9",
+    "asOf": "Close, Dec 9",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,261",
-        "change": "+0.06%",
+        "value": "7,258",
+        "change": "+0.01%",
         "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "24,095",
-        "change": "+0.29%",
+        "value": "24,063",
+        "change": "+0.16%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "50,733",
+        "value": "50,735",
         "change": "−0.01%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.97%",
-        "change": "−3 bp",
+        "value": "4.94%",
+        "change": "−7 bp",
         "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,812",
-        "change": "+0.39%",
-        "direction": "up"
+        "value": "$3,797",
+        "change": "−0.13%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Fed Expected to Hike Interest Rates to 4.25% Despite Pressure from Trump",
-    "body": "The Federal Reserve is expected to raise interest rates by 25 basis points on Wednesday to keep sticky inflation in check. Wall Street sees a rate hike as almost certain, even as President Donald Trump publicly demanded the lowest interest rates of any nation.",
+    "headline": "Nvidia warns of export fines in delayed regulatory filing",
+    "body": "Nvidia warned in a delayed quarterly filing that it faces potential fines and penalties from investigations into chip smuggling into China and its own review of Taiwan shipments. Chief executive Jensen Huang is also scheduled for a classified House Intelligence Committee briefing on Thursday, his third appearance before lawmakers in just over a week. Meanwhile, congressional negotiators added new AI chip export controls to drafts of the annual defense authorization bill.",
     "sources": [
       {
+        "name": "Pittsburgh Tribune-Review",
+        "url": "https://triblive.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+      },
+      {
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas"
+      },
+      {
         "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
-      },
-      {
-        "name": "NBC News",
-        "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
-      },
-      {
-        "name": "The Nation",
-        "url": "https://www.nation.com.pk/09-Dec-2026/support-tighter-monetary-policy-broadens-among-regional-fed-banks"
+        "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
       }
     ],
-    "why": "Higher benchmark interest rates raise borrowing costs across the economy, making startup capital tighter and raising the discount rates you use in corporate finance valuation models.",
-    "kicker": "Macro & Markets",
+    "why": "When you study tech valuations and portfolio risk in Merage, pay attention to headline risk. Geopolitical export restrictions can threaten a market leader's core sales channels almost overnight.",
+    "kicker": "Semiconductors + Regulation",
     "figures": [
       {
-        "value": "25 bps",
-        "label": "expected rate increase"
-      },
-      {
-        "value": "4.00%–4.25%",
-        "label": "target rate range"
-      },
-      {
-        "value": "95%",
-        "label": "Wall Street probability of hike"
+        "value": "3",
+        "label": "Huang appearances before lawmakers in just over a week"
       }
     ]
   },
@@ -85,26 +77,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "USC goes on trial over alleged graduate ranking manipulation",
-          "body": "A class-action lawsuit going to trial accuses the University of Southern California of artificially inflating national rankings to lure students into costly online graduate programs. Former students allege the university left them with over $100,000 in debt under misleading marketing.",
+          "headline": "U.S. home sales sink to 16-year low as high rates squeeze buyers",
+          "body": "Existing home sales fell in November to their lowest point since 2010 because elevated mortgage rates continue to depress buyer demand. Luxury builder Toll Brothers also reported a 15 percent drop in fourth-quarter signed contracts, showing that borrowing costs are now freezing affluent buyers too.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/08/us-news/usc-on-trial-for-allegedly-faking-online-grad-school-rankings/"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/economy/existing-home-sales-tumble-nearly-16-year-low-rcna613705"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/homebuilder-delivers-sobering-warning-about-us-housing-market"
             }
           ],
-          "why": "Higher education rankings directly impact institutional brand equity and employer recruiting, making transparent data metrics essential for business school graduates."
+          "why": "Tracking real estate slowdowns gives you an unvarnished look at how interest rate policies impact broad consumer borrowing and transaction activity."
         },
         {
-          "headline": "In-N-Out appeals $21.1 million verdict over applicant dispute",
-          "body": "In-N-Out Burger is taking its legal battle to court to challenge a $21.1 million jury award granted to a disabled teenager. The applicant alleged the California burger chain refused to hire him because he used a crutch.",
+          "headline": "PepsiCo reshuffles leadership and scraps supply chain merger",
+          "body": "PepsiCo announced new leadership for its U.S. foods and beverage divisions while halting plans to integrate their North American supply chains. The move reverses an earlier corporate initiative that sought to combine distribution and operations across both units.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/08/us-news/in-n-out-to-appeal-21-1m-jury-award-over-fired-teen-worker/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
             }
           ],
-          "why": "This case highlights how employment compliance and hiring practices directly affect brand reputation and liability exposure for large consumer chains."
+          "why": "In operations and consulting case studies, reversing a merger of business units highlights how difficult it is to capture theoretical cost synergies in practice."
         }
       ]
     },
@@ -113,26 +109,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Autonomous AI agents generate 79% of OpenRouter tokens",
-          "body": "AI agents accounted for 79% of all computing tokens processed on the OpenRouter platform in November 2026, surpassing human users for the first time. The shift reflects a rapid move toward software that executes multi-step tasks without step-by-step human prompts.",
+          "headline": "Rivian adds Claude and OpenAI voice models to its electric vehicles",
+          "body": "Rivian is integrating OpenAI's GPT-Live voice model and Anthropic's Claude into its electric vehicles. Alongside the software rollouts, the company is preparing volume production of its custom RAP1 autonomy chip for 2027.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/business/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/"
+              "name": "The Verge",
+              "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
             }
           ],
-          "why": "Learning how to build and delegate tasks to AI agents now will help you automate workflows and stand out during business internships."
+          "why": "Automakers are increasingly partnering with leading model providers rather than training their own, showing how startups can package foundation models into consumer hardware."
         },
         {
-          "headline": "ByteDance puts CEO in charge of AI development push",
-          "body": "ByteDance launched a major internal reorganization, putting co-founder and CEO Liang Rubo in direct command of all AI development. The TikTok owner wants to speed up model building to catch up with Western rivals Anthropic and OpenAI.",
+          "headline": "Anthropic allows enterprises to block sensitive Microsoft files from Claude",
+          "body": "Anthropic introduced a feature for Claude Enterprise that blocks files and emails tagged with Microsoft Purview sensitivity labels. The company cautioned that the safeguard still misses content such as pasted text and meeting transcripts.",
           "sources": [
             {
-              "name": "The Straits Times",
-              "url": "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development"
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/claude-enterprise-microsoft-purview-sensitivity-labels-blocking"
             }
           ],
-          "why": "Big Tech companies are restructuring their executive suites to prioritize foundational AI infrastructure over traditional business units."
+          "why": "Consultants spend considerable time on risk governance, and enterprise software clients will look closely at data leakage controls before rolling out AI assistants."
         }
       ]
     },
@@ -141,42 +137,30 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Quant trading firms roll out $200k+ packages for top grads",
-          "body": "High-frequency trading firms including Da Vinci Trading, QuadEye, and IMC Global Holdings issued pre-placement offers exceeding $200,000 to top technical graduates. The aggressive hiring push aims to lock in elite quantitative talent ahead of standard campus recruiting schedules.",
+          "headline": "BCG study finds AI suggests new brands in 71% of assisted shopping journeys",
+          "body": "A report by the Confederation of Indian Industry and Boston Consulting Group found that AI tools introduce shoppers to new brands in 71 percent of AI-assisted purchases. In addition, one in three urban online consumers in India already rely on AI for most of their shopping decisions.",
           "sources": [
             {
-              "name": "Business Today",
-              "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07"
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/business-economy/industry/ai-is-changing-how-indians-shop-71-discover-new-brands-through-ai-assisted-purchases-article-156641435"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/ai-brings-new-brands-into-71-of-assisted-shopping-journeys-in-india-ciibcg-report"
             }
           ],
-          "why": "Quantitative finance continues to offer higher entry-level compensation than traditional investment banking or management consulting for analytical skill sets."
+          "why": "Consumer marketing is shifting toward algorithmic discovery, a trend that will be central to brand strategy cases in retail and tech consulting."
         },
         {
-          "headline": "Young tech workers navigate entry-level automation dilemma",
-          "body": "Early-career tech professionals using tools like Claude Code are building autonomous AI agents while acknowledging those same tools threaten entry-level roles. Young workers face a delicate balance between leveraging productivity tools and protecting job stability.",
+          "headline": "Employers rank communication as top hiring skill for entry-level roles",
+          "body": "A Gallup-Lumina report found that 83 percent of employers view strong communication skills as critical when hiring entry-level talent. Critical thinking, adaptability, and collaboration also ranked at the top of employer wish lists.",
           "sources": [
             {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/haneen-azhar-claude-code-ai-agents-entry-level-jobs-2026-12"
+              "name": "News18",
+              "url": "https://www.news18.com/explainers/learning-ai-is-not-enough-this-could-be-an-important-skill-employers-are-looking-for-in-2027-shil-ws-el-10459147.html"
             }
           ],
-          "why": "Staying ahead means mastering tools that augment business operations rather than relying on routine analytical tasks that software can automate."
-        }
-      ]
-    },
-    {
-      "key": "uci",
-      "title": "UC Irvine",
-      "stories": [
-        {
-          "headline": "UCI researchers build Jell-O-like scaffold for mini-brains",
-          "body": "UC Irvine scientists created an engineered soft matrix environment to help 3D lab-grown mini-brains develop in a structured way. Grown from human stem cells, these organoids allow researchers to study early brain development and disease origins.",
-          "sources": [
-            {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
-            }
-          ]
+          "why": "While you build your technical and financial toolkit in class, recruiter feedback shows that presenting your ideas clearly remains the primary differentiator in early interviews."
         }
       ]
     },
@@ -185,12 +169,16 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Australian Open releases 2027 player entry list",
-          "body": "Tennis Australia announced that 99 of the top 100 men and 97 of the top 100 women are entered for the Australian Open at Melbourne Park in January. World No. 1 Alexander Zverev headlines the men's singles field.",
+          "headline": "Madison Keys to miss 2027 Australian Open for mental health break",
+          "body": "Madison Keys announced she will miss next month's Australian Open to take an extended break from professional tennis for her mental health. The 31-year-old American and current world number 19 previously won the tournament in 2025.",
           "sources": [
             {
-              "name": "ESPN",
-              "url": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles"
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/09/sports/madison-keys-reveals-so-scary-so-hard-decision-before-stunning-australian-open-announcement/"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/10/tennis-former-champion-keys-to-miss-australian-open"
             }
           ]
         }
@@ -198,55 +186,59 @@
     }
   ],
   "term": {
-    "name": "Federal Funds Rate Target",
-    "definition": "The interest rate target range set by the Federal Reserve to govern overnight lending between commercial banks. Adjusting this rate influences interest rates across the entire economy, from corporate credit lines to consumer loans. Wall Street expects the Fed to bump the target up by 25 basis points to a 4.00%–4.25% range.",
+    "name": "Form 10-Q",
+    "definition": "A mandatory quarterly financial report filed by public companies with the SEC. It provides an un-audited update on a company's financial condition, operating results, and significant legal or business risks. Nvidia stirred market volatility this week by filing its 10-Q late while disclosing potential penalties from export compliance reviews.",
     "sources": [
       {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        "name": "Investor's Business Daily",
+        "url": "https://www.investors.com/news/technology/nvidia-stock-investors-brace-for-10-q-report/"
       },
       {
-        "name": "NBC News",
-        "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html"
+      },
+      {
+        "name": "Pittsburgh Tribune-Review",
+        "url": "https://triblive.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
       }
     ]
   },
   "serve": {
-    "headline": "Mecka raises $126M at $1.4B valuation to supply robotics AI data",
-    "body": "Mecka closed a $126 million Series C round led by Lightspeed Ventures, valuing the startup at $1.4 billion just two months after its Series B. The company generates specialized physical data to help AI labs train models that control real-world robots.",
+    "headline": "AgentPhone raised $4.5M to give AI agents their own phone numbers",
+    "body": "The Y Combinator backed startup provides autonomous AI agents with dedicated phone numbers so they can place calls and message across multiple platforms without human oversight. The round will fund development of telecom infrastructure built specifically for automated software agents rather than human users.",
     "questions": [
-      "How could controlling proprietary training data create a durable moat against larger foundation model providers?",
-      "What physical or operational data on UCI's campus could be digitized to train specialized AI models?",
-      "How will AI-driven robotics alter labor economics and supply chain consulting for logistics companies?"
+      "What campus offices at UCI, from academic counseling to parking services, could be fully handled by dedicated AI phone agents?",
+      "If every student club had an AI agent with an active phone number, how would that change campus recruiting and event planning?",
+      "How could you build a business verifying whether incoming business calls are placed by real humans or autonomous AI agents?"
     ],
     "sources": [
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Fed expected to hike rates to 4.25% despite Trump pushback",
-      "blurb": "Wall Street sees a 25 basis point rate increase as almost certain as inflation concerns persist."
+      "headline": "Nvidia warned regulators it could face large export compliance fines.",
+      "blurb": "The chipmaker revealed the risk in a delayed quarterly filing as CEO Jensen Huang heads into a classified House briefing."
     },
     {
-      "headline": "USC goes on trial over alleged online ranking manipulation",
-      "blurb": "A class-action suit accuses the university of faking data to draw students into costly master's programs."
+      "headline": "U.S. home sales dropped to their lowest point since 2010.",
+      "blurb": "Elevated mortgage rates pushed existing sales down while luxury builder Toll Brothers posted a 15 percent drop in quarterly contracts."
     },
     {
-      "headline": "AI agents account for 79% of OpenRouter platform usage",
-      "blurb": "Autonomous software tools processed more tokens than human prompt engineering during November."
+      "headline": "Rivian is adding Claude and OpenAI voice models to its electric vehicles.",
+      "blurb": "The automaker is integrating the models alongside volume production of its custom RAP1 autonomy chip for 2027."
     },
     {
-      "headline": "Quant trading firms offer $200k+ packages to top graduates",
-      "blurb": "High-frequency traders are issuing pre-placement offers to lock down quantitative talent early."
+      "headline": "A BCG report shows AI is introducing consumers to brands in 71 percent of assisted purchases.",
+      "blurb": "The findings in India highlight how algorithmic shopping assistance is upending established brand loyalty."
     },
     {
-      "headline": "Robotics data startup Mecka hits $1.4B valuation in Series C",
-      "blurb": "The firm raised $126 million led by Lightspeed to supply AI labs with data for physical robots."
+      "headline": "Former champion Madison Keys announced she will skip the 2027 Australian Open.",
+      "blurb": "The world number 19 is taking an extended break from the tour to prioritize her mental health."
     }
   ],
-  "emailQuestion": "How could controlling proprietary training data create a durable moat against larger foundation model providers?"
+  "emailQuestion": "What campus offices at UCI, from academic counseling to parking services, could be fully handled by dedicated AI phone agents?"
 }

@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-09-pm",
+  "slot": "evening",
+  "date": "2026-12-09",
+  "dateLabel": "Wed, Dec 9, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-10T06:43:42.815Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Nvidia's late filing warns of export fines, home sales slump to 2010 lows, and Rivian adds Claude to EVs.",
+  "storyCount": 10,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 9",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,258",
+        "change": "+0.01%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,063",
+        "change": "+0.16%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,735",
+        "change": "−0.01%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.94%",
+        "change": "−7 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,797",
+        "change": "−0.13%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia warns of export fines in delayed regulatory filing",
+    "body": "Nvidia warned in a delayed quarterly filing that it faces potential fines and penalties from investigations into chip smuggling into China and its own review of Taiwan shipments. Chief executive Jensen Huang is also scheduled for a classified House Intelligence Committee briefing on Thursday, his third appearance before lawmakers in just over a week. Meanwhile, congressional negotiators added new AI chip export controls to drafts of the annual defense authorization bill.",
+    "sources": [
+      {
+        "name": "Pittsburgh Tribune-Review",
+        "url": "https://triblive.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+      },
+      {
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+      }
+    ],
+    "why": "When you study tech valuations and portfolio risk in Merage, pay attention to headline risk. Geopolitical export restrictions can threaten a market leader's core sales channels almost overnight.",
+    "kicker": "Semiconductors + Regulation",
+    "figures": [
+      {
+        "value": "3",
+        "label": "Huang appearances before lawmakers in just over a week"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "U.S. home sales sink to 16-year low as high rates squeeze buyers",
+          "body": "Existing home sales fell in November to their lowest point since 2010 because elevated mortgage rates continue to depress buyer demand. Luxury builder Toll Brothers also reported a 15 percent drop in fourth-quarter signed contracts, showing that borrowing costs are now freezing affluent buyers too.",
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/economy/existing-home-sales-tumble-nearly-16-year-low-rcna613705"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/homebuilder-delivers-sobering-warning-about-us-housing-market"
+            }
+          ],
+          "why": "Tracking real estate slowdowns gives you an unvarnished look at how interest rate policies impact broad consumer borrowing and transaction activity."
+        },
+        {
+          "headline": "PepsiCo reshuffles leadership and scraps supply chain merger",
+          "body": "PepsiCo announced new leadership for its U.S. foods and beverage divisions while halting plans to integrate their North American supply chains. The move reverses an earlier corporate initiative that sought to combine distribution and operations across both units.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
+            }
+          ],
+          "why": "In operations and consulting case studies, reversing a merger of business units highlights how difficult it is to capture theoretical cost synergies in practice."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Rivian adds Claude and OpenAI voice models to its electric vehicles",
+          "body": "Rivian is integrating OpenAI's GPT-Live voice model and Anthropic's Claude into its electric vehicles. Alongside the software rollouts, the company is preparing volume production of its custom RAP1 autonomy chip for 2027.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
+            }
+          ],
+          "why": "Automakers are increasingly partnering with leading model providers rather than training their own, showing how startups can package foundation models into consumer hardware."
+        },
+        {
+          "headline": "Anthropic allows enterprises to block sensitive Microsoft files from Claude",
+          "body": "Anthropic introduced a feature for Claude Enterprise that blocks files and emails tagged with Microsoft Purview sensitivity labels. The company cautioned that the safeguard still misses content such as pasted text and meeting transcripts.",
+          "sources": [
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/claude-enterprise-microsoft-purview-sensitivity-labels-blocking"
+            }
+          ],
+          "why": "Consultants spend considerable time on risk governance, and enterprise software clients will look closely at data leakage controls before rolling out AI assistants."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "BCG study finds AI suggests new brands in 71% of assisted shopping journeys",
+          "body": "A report by the Confederation of Indian Industry and Boston Consulting Group found that AI tools introduce shoppers to new brands in 71 percent of AI-assisted purchases. In addition, one in three urban online consumers in India already rely on AI for most of their shopping decisions.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/business-economy/industry/ai-is-changing-how-indians-shop-71-discover-new-brands-through-ai-assisted-purchases-article-156641435"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/ai-brings-new-brands-into-71-of-assisted-shopping-journeys-in-india-ciibcg-report"
+            }
+          ],
+          "why": "Consumer marketing is shifting toward algorithmic discovery, a trend that will be central to brand strategy cases in retail and tech consulting."
+        },
+        {
+          "headline": "Employers rank communication as top hiring skill for entry-level roles",
+          "body": "A Gallup-Lumina report found that 83 percent of employers view strong communication skills as critical when hiring entry-level talent. Critical thinking, adaptability, and collaboration also ranked at the top of employer wish lists.",
+          "sources": [
+            {
+              "name": "News18",
+              "url": "https://www.news18.com/explainers/learning-ai-is-not-enough-this-could-be-an-important-skill-employers-are-looking-for-in-2027-shil-ws-el-10459147.html"
+            }
+          ],
+          "why": "While you build your technical and financial toolkit in class, recruiter feedback shows that presenting your ideas clearly remains the primary differentiator in early interviews."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Madison Keys to miss 2027 Australian Open for mental health break",
+          "body": "Madison Keys announced she will miss next month's Australian Open to take an extended break from professional tennis for her mental health. The 31-year-old American and current world number 19 previously won the tournament in 2025.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/09/sports/madison-keys-reveals-so-scary-so-hard-decision-before-stunning-australian-open-announcement/"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/10/tennis-former-champion-keys-to-miss-australian-open"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Form 10-Q",
+    "definition": "A mandatory quarterly financial report filed by public companies with the SEC. It provides an un-audited update on a company's financial condition, operating results, and significant legal or business risks. Nvidia stirred market volatility this week by filing its 10-Q late while disclosing potential penalties from export compliance reviews.",
+    "sources": [
+      {
+        "name": "Investor's Business Daily",
+        "url": "https://www.investors.com/news/technology/nvidia-stock-investors-brace-for-10-q-report/"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html"
+      },
+      {
+        "name": "Pittsburgh Tribune-Review",
+        "url": "https://triblive.com/news/world/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "AgentPhone raised $4.5M to give AI agents their own phone numbers",
+    "body": "The Y Combinator backed startup provides autonomous AI agents with dedicated phone numbers so they can place calls and message across multiple platforms without human oversight. The round will fund development of telecom infrastructure built specifically for automated software agents rather than human users.",
+    "questions": [
+      "What campus offices at UCI, from academic counseling to parking services, could be fully handled by dedicated AI phone agents?",
+      "If every student club had an AI agent with an active phone number, how would that change campus recruiting and event planning?",
+      "How could you build a business verifying whether incoming business calls are placed by real humans or autonomous AI agents?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia warned regulators it could face large export compliance fines.",
+      "blurb": "The chipmaker revealed the risk in a delayed quarterly filing as CEO Jensen Huang heads into a classified House briefing."
+    },
+    {
+      "headline": "U.S. home sales dropped to their lowest point since 2010.",
+      "blurb": "Elevated mortgage rates pushed existing sales down while luxury builder Toll Brothers posted a 15 percent drop in quarterly contracts."
+    },
+    {
+      "headline": "Rivian is adding Claude and OpenAI voice models to its electric vehicles.",
+      "blurb": "The automaker is integrating the models alongside volume production of its custom RAP1 autonomy chip for 2027."
+    },
+    {
+      "headline": "A BCG report shows AI is introducing consumers to brands in 71 percent of assisted purchases.",
+      "blurb": "The findings in India highlight how algorithmic shopping assistance is upending established brand loyalty."
+    },
+    {
+      "headline": "Former champion Madison Keys announced she will skip the 2027 Australian Open.",
+      "blurb": "The world number 19 is taking an extended break from the tour to prioritize her mental health."
+    }
+  ],
+  "emailQuestion": "What campus offices at UCI, from academic counseling to parking services, could be fully handled by dedicated AI phone agents?"
+}
