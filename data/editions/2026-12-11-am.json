@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-11-am",
+  "slot": "morning",
+  "date": "2026-12-11",
+  "dateLabel": "Fri, Dec 11, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-11T14:49:36.745Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Nvidia erases post-CEO rally, AI cuts entry-level white-collar jobs, and Anthropic warns on AI risks.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "9:46 AM ET, Dec 11",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,036",
+        "change": "−0.16%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,296",
+        "change": "−0.16%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,075",
+        "change": "−0.15%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.88%",
+        "change": "−5 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,738",
+        "change": "−0.21%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia Erases Its CEO Reinstatement Rally",
+    "body": "Nvidia stock closed at $125.57 on Thursday after a 5.5% single-day drop, wiping out all price gains made since Jensen Huang returned as CEO on Nov. 23. The stock now sits just four cents above its pre-announcement level, reversing a rally that initially added nearly $1 trillion in market value.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+      }
+    ],
+    "why": "Following market swings helps you understand how rapidly investor sentiment shifts on executive announcements versus sustained underlying earnings.",
+    "kicker": "Markets + Tech",
+    "figures": [
+      {
+        "value": "$125.57",
+        "label": "closing stock price"
+      },
+      {
+        "value": "5.5%",
+        "label": "one-day drop"
+      },
+      {
+        "value": "$1 trillion",
+        "label": "rally market value added"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Treasury Issues New Cannabis Banking Guidance",
+          "body": "The U.S. Treasury Department released updated rules for financial institutions working with marijuana businesses, replacing 2014 guidelines. It committed to not penalizing banks serving DEA-registered medical cannabis operators.",
+          "sources": [
+            {
+              "name": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/"
+            }
+          ],
+          "why": "Understanding shifting federal banking rules is useful when evaluating financial compliance risks and legal emerging markets."
+        },
+        {
+          "headline": "US Finalizes H-1B Wage Rule Changes",
+          "body": "The Department of Labor finalized updated prevailing wage rules for foreign workers under the H-1B visa program. Major IT consulting employers including TCS, Infosys, and Wipro are among the top visa sponsors affected by the rule.",
+          "sources": [
+            {
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/markets/h-1b-visa-impact-tcs-infosys-ltm-wipro-among-it-stocks-in-focus-as-us-finalises-wage-hike-rule-12447997"
+            }
+          ],
+          "why": "If you are targeting management or tech consulting, changing labor regulations directly affect firm cost structures and entry-level hiring plans."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic CEO Warns of AI Risk Blindspots",
+          "body": "Anthropic CEO Dario Amodei warned that tech leaders like Mark Zuckerberg and Jensen Huang underestimate the unpredictable risks of AI systems. He stated that advanced AI models are far more complex than conventional software.",
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/technology/zuckerberg-and-jensen-huang-may-be-missing-ai-risks-warns-anthropic-ceo-dario-amodei-20052634.htm"
+            }
+          ],
+          "why": "Tracking corporate strategy disputes between chipmakers, platform giants, and AI research labs gives context to business competition in AI."
+        },
+        {
+          "headline": "AI Cyberattacks Hit State Unemployment Sites",
+          "body": "Unemployment insurance systems across at least 17 states experienced outages after being targeted by AI-driven cyberattacks. The breaches forced several state agencies to shut down public web systems temporarily.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/maryland/2026/12/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks-including-maryland/"
+            }
+          ],
+          "why": "As automated cyber tools become easier to deploy, risk management and cybersecurity become vital priorities for business operations."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Analysis Links AI to Entry-Level Job Shrinkage",
+          "body": "A new analysis by forecaster Implan found that AI adoption is reducing routine office jobs for recent college graduates. The study estimates that for every two entry-level jobs lost in AI-exposed fields, one additional job is lost in related sectors.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/"
+            }
+          ],
+          "why": "This reinforces why business students should focus on developing higher-order problem-solving and strategic analysis skills early in college."
+        },
+        {
+          "headline": "Deloitte Report Flags Tech Sovereignty Priority",
+          "body": "A report from Deloitte shows 71% of Indian business leaders view tech sovereignty as a strategic priority. Executives are focusing on which key technology capabilities their companies must directly control as AI usage grows.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/71-of-indian-business-leaders-see-tech-sovereignty-as-strategic-priority-amid-ai-expansion-report/"
+            }
+          ],
+          "why": "Data governance and technology control are increasingly central themes in corporate strategy consulting."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UCI Men's Basketball Hosts Northern Iowa",
+          "body": "The UC Irvine Anteaters (6-3, 2-0 Big West) host the Northern Iowa Panthers on Friday night. UCI enters the matchup undefeated at home with a 5-0 record.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/northern-iowa-plays-uc-irvine-on-5-game-road-skid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Nadal Clarifies Comments on Djokovic Record",
+          "body": "Rafael Nadal denied stating that Novak Djokovic would fail to reach 25 Grand Slam titles. Nadal stated that his remarks to Country Life magazine were misrepresented and reiterated his respect for Djokovic.",
+          "sources": [
+            {
+              "name": "ABC (Australian Broadcasting Corporation)",
+              "url": "https://www.abc.net.au/news/2026-12-11/nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles/107487758"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/11/tennis-nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Preemptive Round",
+    "definition": "A startup funding round initiated by venture capital investors before a company formally begins fundraising. Investors offer term sheets quickly to secure equity in competitive startups before rival firms can join.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Runlayer raises $90M Series B to secure enterprise AI agents",
+    "body": "Runlayer builds security infrastructure to protect enterprise AI agents against vulnerabilities. The $90 million preemptive round was led by Iconiq, with investments from Microsoft CEO Satya Nadella and Inflection AI co-founder Mustafa Suleyman.",
+    "questions": [
+      "If AI agents execute business workflows autonomously, what security risks emerge for enterprise customers?",
+      "Why would top tech executives invest personally in an AI security startup alongside major VC firms?",
+      "How can business students at UCI spot early enterprise software needs created by new AI tools?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia erases entire post-CEO reinstatement rally.",
+      "blurb": "The stock fell 5.5% on Thursday to close at $125.57, wiping out $1 trillion in market gains."
+    },
+    {
+      "headline": "AI tools cut entry-level white-collar jobs.",
+      "blurb": "An Implan study shows AI automation is reducing graduate hiring across multiple office fields."
+    },
+    {
+      "headline": "Anthropic CEO warns tech leaders overlook AI risks.",
+      "blurb": "Dario Amodei says Mark Zuckerberg and Jensen Huang underestimate how unpredictable AI can be."
+    },
+    {
+      "headline": "Treasury updates bank guidance for cannabis operators.",
+      "blurb": "New federal rules pledge no penalties for financial institutions serving DEA-registered medical operators."
+    },
+    {
+      "headline": "US finalizes H-1B visa wage hike rules.",
+      "blurb": "Updated Department of Labor rules will impact top tech consulting firms including TCS and Infosys."
+    }
+  ],
+  "emailQuestion": "If AI agents execute business workflows autonomously, what security risks emerge for enterprise customers?"
+}

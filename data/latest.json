@@ -1,73 +1,73 @@
 {
-  "id": "2026-12-10-am",
+  "id": "2026-12-11-am",
   "slot": "morning",
-  "date": "2026-12-10",
-  "dateLabel": "Thu, Dec 10, 2026",
+  "date": "2026-12-11",
+  "dateLabel": "Fri, Dec 11, 2026",
   "editionLabel": "Morning edition",
   "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-10T23:57:55.756Z",
+  "generatedAt": "2026-12-11T14:49:36.745Z",
   "greeting": "Morning, Samrudh.",
-  "preheader": "Nscale pauses $45B AI project, Fed raises rates, Exa hits $7B valuation, and BCG studies Gen Z investors.",
+  "preheader": "Nvidia erases post-CEO rally, AI cuts entry-level white-collar jobs, and Anthropic warns on AI risks.",
   "storyCount": 11,
-  "readMinutes": 4,
+  "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 10",
+    "asOf": "9:46 AM ET, Dec 11",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,047",
-        "change": "−2.91%",
+        "value": "7,036",
+        "change": "−0.16%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "23,334",
-        "change": "−3.03%",
+        "value": "23,296",
+        "change": "−0.16%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "49,149",
-        "change": "−3.13%",
+        "value": "49,075",
+        "change": "−0.15%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.93%",
-        "change": "−1 bp",
+        "value": "4.88%",
+        "change": "−5 bp",
         "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,692",
-        "change": "−1.43%",
+        "value": "$3,738",
+        "change": "−0.21%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Nscale pauses $45 billion Anthropic data center project as debt costs bite",
-    "body": "Nscale has paused construction on its West Virginia AI data center campus backing a $45 billion contract with Anthropic. Elon Musk warned that AI infrastructure firms are struggling to borrow money as interest rates stay high. The delay shows how financial pressure is hitting specialized neocloud providers rushing to build capital-intensive hardware.",
+    "headline": "Nvidia Erases Its CEO Reinstatement Rally",
+    "body": "Nvidia stock closed at $125.57 on Thursday after a 5.5% single-day drop, wiping out all price gains made since Jensen Huang returned as CEO on Nov. 23. The stock now sits just four cents above its pre-announcement level, reversing a rally that initially added nearly $1 trillion in market value.",
     "sources": [
       {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-today-dow-sp-500-and-nasdaq-futures-slide-as-nscale-pauses-site-behind-45-billion-ai-deal-nvidia-faces-probes-and-key-cpi-inflation-report-looms/articleshow/136621745.cms"
-      },
-      {
-        "name": "India Today",
-        "url": "https://www.indiatoday.in/technology/news/story/ai-data-centre-funding-elon-musk-nscale-west-virginia-campus-pause-3058491-2026-12-10"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
       }
     ],
-    "why": "If you want to build or fund tech startups, watch hardware economics closely. High interest rates make borrowing for GPU clusters expensive, which can slow down product rollouts across the AI industry.",
-    "kicker": "AI Infrastructure + Debt",
+    "why": "Following market swings helps you understand how rapidly investor sentiment shifts on executive announcements versus sustained underlying earnings.",
+    "kicker": "Markets + Tech",
     "figures": [
       {
-        "value": "$45B",
-        "label": "Anthropic contract size"
+        "value": "$125.57",
+        "label": "closing stock price"
       },
       {
-        "value": "75.8%",
-        "label": "Trader odds of further rate hikes"
+        "value": "5.5%",
+        "label": "one-day drop"
+      },
+      {
+        "value": "$1 trillion",
+        "label": "rally market value added"
       }
     ]
   },
@@ -77,30 +77,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Federal Reserve raises interest rates to a range of 4% to 4.25%",
-          "body": "The Federal Reserve hiked its benchmark interest rate by a quarter point. Chair Kevin Warsh signaled that at least two more rate increases could follow in 2027.",
+          "headline": "Treasury Issues New Cannabis Banking Guidance",
+          "body": "The U.S. Treasury Department released updated rules for financial institutions working with marijuana businesses, replacing 2014 guidelines. It committed to not penalizing banks serving DEA-registered medical cannabis operators.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
-            },
-            {
-              "name": "Portfolio Adviser",
-              "url": "https://portfolio-adviser.com/fed-raises-rates-but-chair-warsh-delivers-carefully-nuanced-message/"
+              "name": "Marijuana Moment",
+              "url": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/"
             }
           ],
-          "why": "Higher rates increase the cost of debt for corporations and startups alike. Understanding rate cycles will help you evaluate startup valuations and corporate balance sheets in your finance classes."
+          "why": "Understanding shifting federal banking rules is useful when evaluating financial compliance risks and legal emerging markets."
         },
         {
-          "headline": "Amazon threatens $5 surcharge or NYC departure over delivery bill",
-          "body": "New York City lawmakers vote next week on a bill restricting Amazon from subcontracting its deliveries. Amazon warned it may add a $5 fee per order or pull operations out of the city.",
+          "headline": "US Finalizes H-1B Wage Rule Changes",
+          "body": "The Department of Labor finalized updated prevailing wage rules for foreign workers under the H-1B visa program. Major IT consulting employers including TCS, Infosys, and Wipro are among the top visa sponsors affected by the rule.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/markets/h-1b-visa-impact-tcs-infosys-ltm-wipro-among-it-stocks-in-focus-as-us-finalises-wage-hike-rule-12447997"
             }
           ],
-          "why": "This is a real-time example of regulatory risk impacting logistics. Tracking how tech giants navigate municipal labor laws gives you actionable insights for supply chain case studies."
+          "why": "If you are targeting management or tech consulting, changing labor regulations directly affect firm cost structures and entry-level hiring plans."
         }
       ]
     },
@@ -109,26 +105,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Study shows AI warning labels fail to stop comment influence",
-          "body": "An experiment with 1,000 adults found that labeling comments as AI-written did little to prevent them from swaying readers. About 33% of participants shifted their views after reading AI comments, compared to 25% for human comments.",
+          "headline": "Anthropic CEO Warns of AI Risk Blindspots",
+          "body": "Anthropic CEO Dario Amodei warned that tech leaders like Mark Zuckerberg and Jensen Huang underestimate the unpredictable risks of AI systems. He stated that advanced AI models are far more complex than conventional software.",
           "sources": [
             {
-              "name": "Phys.org",
-              "url": "https://phys.org/news/2026-12-blunt-ai-comments.html"
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/technology/zuckerberg-and-jensen-huang-may-be-missing-ai-risks-warns-anthropic-ceo-dario-amodei-20052634.htm"
             }
           ],
-          "why": "As tech companies design platform safety tools, knowing that user disclaimers do not change behavior is crucial when consulting on AI governance and consumer trust."
+          "why": "Tracking corporate strategy disputes between chipmakers, platform giants, and AI research labs gives context to business competition in AI."
         },
         {
-          "headline": "Reserve Bank of India releases AI framework for financial institutions",
-          "body": "India's central bank issued guidelines for responsible AI adoption across banking and finance. The framework signals that formal regulations are likely as AI tools become widespread in financial services.",
+          "headline": "AI Cyberattacks Hit State Unemployment Sites",
+          "body": "Unemployment insurance systems across at least 17 states experienced outages after being targeted by AI-driven cyberattacks. The breaches forced several state agencies to shut down public web systems temporarily.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/business/rbi-issues-ai-framework-for-financial-sector-signals-possible-regulations-as-adoption-grows/"
+              "name": "WTOP",
+              "url": "https://wtop.com/maryland/2026/12/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks-including-maryland/"
             }
           ],
-          "why": "Fintech startups and financial consultants will need to adapt to compliance rules quickly, creating early opportunities for students with regulatory expertise."
+          "why": "As automated cyber tools become easier to deploy, risk management and cybersecurity become vital priorities for business operations."
         }
       ]
     },
@@ -137,26 +133,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "BCG study finds 91% of Gen Z investors feel confident despite low financial literacy",
-          "body": "A report by the World Economic Forum and Boston Consulting Group found that 47% of young investors in India have low financial literacy, yet 91% feel confident in their knowledge. Around 41% trade their portfolios daily or weekly.",
+          "headline": "Analysis Links AI to Entry-Level Job Shrinkage",
+          "body": "A new analysis by forecaster Implan found that AI adoption is reducing routine office jobs for recent college graduates. The study estimates that for every two entry-level jobs lost in AI-exposed fields, one additional job is lost in related sectors.",
           "sources": [
             {
-              "name": "ThePrint",
-              "url": "https://theprint.in/economy/gen-z-investors-starting-early-47-in-india-have-low-financial-literacy-yet-91-confident-of-their-knowledge/3122853/"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/"
             }
           ],
-          "why": "This research highlights a big gap in retail investing behavior, signaling market opportunities for fintech founders building simple wealth management tools for young users."
+          "why": "This reinforces why business students should focus on developing higher-order problem-solving and strategic analysis skills early in college."
         },
         {
-          "headline": "McKinsey report shows Indian businesses plan to boost AI marketing budgets",
-          "body": "A McKinsey report indicates that Indian firms plan to increase AI marketing spend over the coming years despite scaling challenges. Companies are prioritizing AI tools to automate campaign workflows and customer targeting.",
+          "headline": "Deloitte Report Flags Tech Sovereignty Priority",
+          "body": "A report from Deloitte shows 71% of Indian business leaders view tech sovereignty as a strategic priority. Executives are focusing on which key technology capabilities their companies must directly control as AI usage grows.",
           "sources": [
             {
-              "name": "Devdiscourse",
-              "url": "https://www.devdiscourse.com/article/business/4019254-indian-businesses-to-raise-ai-marketing-investments-despite-adoption-challenges-mckinsey"
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/71-of-indian-business-leaders-see-tech-sovereignty-as-strategic-priority-amid-ai-expansion-report/"
             }
           ],
-          "why": "Enterprise demand for marketing AI transformation is surging. Knowing where corporate strategy dollars are going helps you target the right consulting practice areas during recruitment."
+          "why": "Data governance and technology control are increasingly central themes in corporate strategy consulting."
         }
       ]
     },
@@ -165,12 +161,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UCI researchers use Jell-O-like scaffolds to grow 3D mini-brains",
-          "body": "UC Irvine scientists developed soft matrix environments that help lab-grown 3D cerebral organoids mimic early human brain development. The engineered scaffolds allow lab organoids to grow in a structured way to help study neurological diseases.",
+          "headline": "UCI Men's Basketball Hosts Northern Iowa",
+          "body": "The UC Irvine Anteaters (6-3, 2-0 Big West) host the Northern Iowa Panthers on Friday night. UCI enters the matchup undefeated at home with a 5-0 record.",
           "sources": [
             {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/northern-iowa-plays-uc-irvine-on-5-game-road-skid/"
             }
           ]
         }
@@ -181,12 +177,16 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Former top 40 player Maxime Cressy completes UCLA math and econ degree",
-          "body": "Former world No. 31 Maxime Cressy completed his degree in Mathematics and Economics at UCLA, opening up about the personal challenges of balancing college academics with competing on the ATP tour.",
+          "headline": "Nadal Clarifies Comments on Djokovic Record",
+          "body": "Rafael Nadal denied stating that Novak Djokovic would fail to reach 25 Grand Slam titles. Nadal stated that his remarks to Country Life magazine were misrepresented and reiterated his respect for Djokovic.",
           "sources": [
             {
-              "name": "Essentially Sports",
-              "url": "https://www.essentiallysports.com/tennis-news-former-top-fourty-star-reveals-personal-struggles-behind-academic-triumph-away-from-tennis/"
+              "name": "ABC (Australian Broadcasting Corporation)",
+              "url": "https://www.abc.net.au/news/2026-12-11/nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles/107487758"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/11/tennis-nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles"
             }
           ]
         }
@@ -194,55 +194,51 @@
     }
   ],
   "term": {
-    "name": "Neocloud",
-    "definition": "A specialized cloud service provider that buys high-performance hardware to rent out computing power specifically for AI workloads. Unlike traditional cloud giants, neoclouds often rely on heavy debt financing to purchase chips, leaving them exposed when borrowing costs rise.",
+    "name": "Preemptive Round",
+    "definition": "A startup funding round initiated by venture capital investors before a company formally begins fundraising. Investors offer term sheets quickly to secure equity in competitive startups before rival firms can join.",
     "sources": [
       {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-today-dow-sp-500-and-nasdaq-futures-slide-as-nscale-pauses-site-behind-45-billion-ai-deal-nvidia-faces-probes-and-key-cpi-inflation-report-looms/articleshow/136621745.cms"
-      },
-      {
-        "name": "India Today",
-        "url": "https://www.indiatoday.in/technology/news/story/ai-data-centre-funding-elon-musk-nscale-west-virginia-campus-pause-3058491-2026-12-10"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
       }
     ]
   },
   "serve": {
-    "headline": "Exa raised $500M at a $7B valuation to build AI search engines",
-    "body": "Exa raised $500 million in Series D funding led by Menlo Ventures to expand its search platform designed for autonomous software. The startup builds search infrastructure that allows AI agents to retrieve and organize web information efficiently.",
+    "headline": "Runlayer raises $90M Series B to secure enterprise AI agents",
+    "body": "Runlayer builds security infrastructure to protect enterprise AI agents against vulnerabilities. The $90 million preemptive round was led by Iconiq, with investments from Microsoft CEO Satya Nadella and Inflection AI co-founder Mustafa Suleyman.",
     "questions": [
-      "How will search engines built for software agents differ from traditional consumer search engines like Google?",
-      "What business models work best when your primary end users are AI agents rather than human visitors?",
-      "If you were pitching an AI startup at UCI, how could integrating agent-specific search give your product an edge?"
+      "If AI agents execute business workflows autonomously, what security risks emerge for enterprise customers?",
+      "Why would top tech executives invest personally in an AI security startup alongside major VC firms?",
+      "How can business students at UCI spot early enterprise software needs created by new AI tools?"
     ],
     "sources": [
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nscale pauses $45 billion Anthropic data center project over borrowing costs.",
-      "blurb": "Rising interest rates and tight debt markets are stressing smaller neocloud providers building AI hardware."
+      "headline": "Nvidia erases entire post-CEO reinstatement rally.",
+      "blurb": "The stock fell 5.5% on Thursday to close at $125.57, wiping out $1 trillion in market gains."
     },
     {
-      "headline": "The Federal Reserve hiked interest rates to a range of 4% to 4.25%.",
-      "blurb": "Chair Kevin Warsh signaled that two additional rate increases could follow in 2027."
+      "headline": "AI tools cut entry-level white-collar jobs.",
+      "blurb": "An Implan study shows AI automation is reducing graduate hiring across multiple office fields."
     },
     {
-      "headline": "Exa raised $500 million at a $7 billion valuation to power AI search.",
-      "blurb": "The startup is building search infrastructure designed specifically for autonomous software agents."
+      "headline": "Anthropic CEO warns tech leaders overlook AI risks.",
+      "blurb": "Dario Amodei says Mark Zuckerberg and Jensen Huang underestimate how unpredictable AI can be."
     },
     {
-      "headline": "Study finds AI comment warning labels fail to stop opinion shifts.",
-      "blurb": "About 33% of readers changed their views after seeing AI-generated comments despite clear disclaimers."
+      "headline": "Treasury updates bank guidance for cannabis operators.",
+      "blurb": "New federal rules pledge no penalties for financial institutions serving DEA-registered medical operators."
     },
     {
-      "headline": "BCG report reveals 91% of Gen Z investors feel confident despite low financial literacy.",
-      "blurb": "The study showed frequent trading habits among young investors despite knowledge gaps."
+      "headline": "US finalizes H-1B visa wage hike rules.",
+      "blurb": "Updated Department of Labor rules will impact top tech consulting firms including TCS and Infosys."
     }
   ],
-  "emailQuestion": "How will search engines built for software agents differ from traditional consumer search engines like Google?"
+  "emailQuestion": "If AI agents execute business workflows autonomously, what security risks emerge for enterprise customers?"
 }
