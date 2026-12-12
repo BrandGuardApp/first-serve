@@ -1,34 +1,34 @@
 {
-  "id": "2026-12-11-am",
-  "slot": "morning",
+  "id": "2026-12-11-pm",
+  "slot": "evening",
   "date": "2026-12-11",
   "dateLabel": "Fri, Dec 11, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-11T14:49:36.745Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Nvidia erases post-CEO rally, AI cuts entry-level white-collar jobs, and Anthropic warns on AI risks.",
-  "storyCount": 11,
-  "readMinutes": 3,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-12T07:35:10.960Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "OpenAI releases GPT-6.3 Astra, Goldman weighs junior cuts, and plunging oil lifts airlines.",
+  "storyCount": 10,
+  "readMinutes": 4,
   "scoreboard": {
-    "asOf": "9:46 AM ET, Dec 11",
+    "asOf": "Close, Dec 11",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,036",
-        "change": "−0.16%",
-        "direction": "down"
+        "value": "7,066",
+        "change": "+0.28%",
+        "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "23,296",
-        "change": "−0.16%",
-        "direction": "down"
+        "value": "23,588",
+        "change": "+1.09%",
+        "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "49,075",
-        "change": "−0.15%",
+        "value": "48,994",
+        "change": "−0.31%",
         "direction": "down"
       },
       {
@@ -39,35 +39,31 @@
       },
       {
         "name": "Gold",
-        "value": "$3,738",
-        "change": "−0.21%",
+        "value": "$3,744",
+        "change": "−0.06%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Nvidia Erases Its CEO Reinstatement Rally",
-    "body": "Nvidia stock closed at $125.57 on Thursday after a 5.5% single-day drop, wiping out all price gains made since Jensen Huang returned as CEO on Nov. 23. The stock now sits just four cents above its pre-announcement level, reversing a rally that initially added nearly $1 trillion in market value.",
+    "headline": "OpenAI Unveils GPT-6.3 Astra With 24-Hour Autonomous Mode",
+    "body": "OpenAI launched GPT-6.3 Astra across ChatGPT, Codex, and its developer API. The upgraded flagship model handles audio and video perception natively rather than relying on transcripts, and it adds a persistent mode capable of running autonomously for more than a full day on complex tasks.",
     "sources": [
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      },
+      {
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com/business/openai-chatgpt-gpt-astra-new-ai-model-6711276"
       }
     ],
-    "why": "Following market swings helps you understand how rapidly investor sentiment shifts on executive announcements versus sustained underlying earnings.",
-    "kicker": "Markets + Tech",
+    "why": "As you build out study workflows and test automation tools for coursework, models that run self-directed tasks for an entire day will transform how financial modeling and market research get done.",
+    "kicker": "Artificial Intelligence",
     "figures": [
       {
-        "value": "$125.57",
-        "label": "closing stock price"
-      },
-      {
-        "value": "5.5%",
-        "label": "one-day drop"
-      },
-      {
-        "value": "$1 trillion",
-        "label": "rally market value added"
+        "value": "24 hours",
+        "label": "continuous autonomous runtime"
       }
     ]
   },
@@ -77,26 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Treasury Issues New Cannabis Banking Guidance",
-          "body": "The U.S. Treasury Department released updated rules for financial institutions working with marijuana businesses, replacing 2014 guidelines. It committed to not penalizing banks serving DEA-registered medical cannabis operators.",
+          "headline": "Plunging Oil Prices Boost Airlines and Weigh on Energy Giants",
+          "body": "Brent crude tumbled as much as 7.1% to slip below $85 a barrel on Friday. The drop sent shares of American Airlines and United up more than 10% on cheaper fuel expectations, while ExxonMobil and Chevron fell over 5%.",
           "sources": [
             {
-              "name": "Marijuana Moment",
-              "url": "https://www.marijuanamoment.net/feds-issue-new-marijuana-banking-guidance-pledging-not-to-penalize-institutions-serving-dea-registered-businesses/"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/oil-plunge-lifts-airline-and-cruise-stocks-energy-shares-retreat/articleshow/136666102.cms"
             }
           ],
-          "why": "Understanding shifting federal banking rules is useful when evaluating financial compliance risks and legal emerging markets."
+          "why": "Jet fuel is an airline's single largest variable cost, offering a direct lesson in how commodity price shocks instantly reshape corporate operating margins."
         },
         {
-          "headline": "US Finalizes H-1B Wage Rule Changes",
-          "body": "The Department of Labor finalized updated prevailing wage rules for foreign workers under the H-1B visa program. Major IT consulting employers including TCS, Infosys, and Wipro are among the top visa sponsors affected by the rule.",
+          "headline": "Audit Shows Most Planned Texas Data Centers Lack Paying Customers",
+          "body": "A review published by Texas grid operator ERCOT revealed that most planned data centers in the state have no end-use customers signed under contract. The projects currently intend to pull the bulk of their power straight from the state grid.",
           "sources": [
             {
-              "name": "NDTV Profit",
-              "url": "https://www.ndtvprofit.com/markets/h-1b-visa-impact-tcs-infosys-ltm-wipro-among-it-stocks-in-focus-as-us-finalises-wage-hike-rule-12447997"
+              "name": "Utility Dive",
+              "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
             }
           ],
-          "why": "If you are targeting management or tech consulting, changing labor regulations directly affect firm cost structures and entry-level hiring plans."
+          "why": "When tracking tech infrastructure, watching whether facilities have locked-in buyers helps you separate genuine enterprise demand from speculative builder overreach."
         }
       ]
     },
@@ -105,26 +101,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Anthropic CEO Warns of AI Risk Blindspots",
-          "body": "Anthropic CEO Dario Amodei warned that tech leaders like Mark Zuckerberg and Jensen Huang underestimate the unpredictable risks of AI systems. He stated that advanced AI models are far more complex than conventional software.",
+          "headline": "Anthropic Co-Founder Pledges Shares to 20 Million American Children",
+          "body": "Anthropic co-founder Tom Brown and his wife Michelle announced they will donate personal equity to nearly 20 million American kids born between 2022 and 2026. The plan is designed to provide the next generation with a long-term financial stake in AI growth.",
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://www.cnbctv18.com/technology/zuckerberg-and-jensen-huang-may-be-missing-ai-risks-warns-anthropic-ceo-dario-amodei-20052634.htm"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
             }
           ],
-          "why": "Tracking corporate strategy disputes between chipmakers, platform giants, and AI research labs gives context to business competition in AI."
+          "why": "This is an unusual look at private company equity distribution, highlighting how modern tech founders manage personal wealth outside traditional foundation models."
         },
         {
-          "headline": "AI Cyberattacks Hit State Unemployment Sites",
-          "body": "Unemployment insurance systems across at least 17 states experienced outages after being targeted by AI-driven cyberattacks. The breaches forced several state agencies to shut down public web systems temporarily.",
+          "headline": "Nvidia Imposes Strict Curbs on China AI Chip Access",
+          "body": "Nvidia is advancing plans to keep its advanced AI processors out of China, a compliance effort that will add operating expenses. Despite the extra friction, Nvidia shares gained ground on Friday.",
           "sources": [
             {
-              "name": "WTOP",
-              "url": "https://wtop.com/maryland/2026/12/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks-including-maryland/"
+              "name": "Investor's Business Daily",
+              "url": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access/"
             }
           ],
-          "why": "As automated cyber tools become easier to deploy, risk management and cybersecurity become vital priorities for business operations."
+          "why": "Export controls and compliance overhead play a major role in tech equity valuations, which is vital context if you follow chipmakers or international trade policy."
         }
       ]
     },
@@ -133,42 +129,30 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Analysis Links AI to Entry-Level Job Shrinkage",
-          "body": "A new analysis by forecaster Implan found that AI adoption is reducing routine office jobs for recent college graduates. The study estimates that for every two entry-level jobs lost in AI-exposed fields, one additional job is lost in related sectors.",
+          "headline": "Goldman Sachs Considers Cutting Junior Banker Hiring by 10%",
+          "body": "Goldman Sachs executives are discussing reducing junior investment banker recruitment by at least 10% as AI software automates routine analyst assignments. The bank is weighing whether technology can permanently replace traditional entry-level pitch deck and data work.",
           "sources": [
             {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/"
+              "name": "TechStartups.com",
+              "url": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/"
             }
           ],
-          "why": "This reinforces why business students should focus on developing higher-order problem-solving and strategic analysis skills early in college."
+          "why": "For your future finance and consulting recruiting, baseline technical execution will not be enough to stand out; firms will expect you to interpret models and communicate advice early on."
         },
         {
-          "headline": "Deloitte Report Flags Tech Sovereignty Priority",
-          "body": "A report from Deloitte shows 71% of Indian business leaders view tech sovereignty as a strategic priority. Executives are focusing on which key technology capabilities their companies must directly control as AI usage grows.",
+          "headline": "BCG Report Highlights Overconfidence Among Young Retail Investors",
+          "body": "A study by the Boston Consulting Group and the World Economic Forum found that 91% of Gen Z investors in India feel confident in their financial knowledge, despite 47% displaying low financial literacy. The report noted that younger investors trade far more frequently and rely more on debt to fund their positions.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/business/71-of-indian-business-leaders-see-tech-sovereignty-as-strategic-priority-amid-ai-expansion-report/"
+              "name": "Outlook Money",
+              "url": "https://www.outlookmoney.com/personal-finance/investors-overrate-their-financial-knowledge-study-finds-prediction-markets-attract-overconfident-participants"
+            },
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/economy/gen-z-investors-starting-early-47-in-india-have-low-financial-literacy-yet-91-confident-of-their-knowledge/3122853/"
             }
           ],
-          "why": "Data governance and technology control are increasingly central themes in corporate strategy consulting."
-        }
-      ]
-    },
-    {
-      "key": "uci",
-      "title": "UC Irvine",
-      "stories": [
-        {
-          "headline": "UCI Men's Basketball Hosts Northern Iowa",
-          "body": "The UC Irvine Anteaters (6-3, 2-0 Big West) host the Northern Iowa Panthers on Friday night. UCI enters the matchup undefeated at home with a 5-0 record.",
-          "sources": [
-            {
-              "name": "WTOP",
-              "url": "https://wtop.com/college-sports/2026/12/northern-iowa-plays-uc-irvine-on-5-game-road-skid/"
-            }
-          ]
+          "why": "Management consultancies frequently study behavioral trends in retail finance, and spotting gaps between investor perception and actual risk is critical for both advisory projects and managing your own portfolio."
         }
       ]
     },
@@ -177,16 +161,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Nadal Clarifies Comments on Djokovic Record",
-          "body": "Rafael Nadal denied stating that Novak Djokovic would fail to reach 25 Grand Slam titles. Nadal stated that his remarks to Country Life magazine were misrepresented and reiterated his respect for Djokovic.",
+          "headline": "Alexander Zverev and Elena Rybakina Named World Champions of the Year",
+          "body": "Top-ranked Alexander Zverev and Elena Rybakina were named World Tennis champions of the year after each secured their maiden year-end number one rankings. Zverev took home Grand Slam titles at Roland Garros and the US Open, while Rybakina won the Australian Open and US Open.",
           "sources": [
             {
-              "name": "ABC (Australian Broadcasting Corporation)",
-              "url": "https://www.abc.net.au/news/2026-12-11/nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles/107487758"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/sport/tennis/2026/12/11/tennis-nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles"
+              "name": "Deccan Chronicle",
+              "url": "https://www.deccanchronicle.com/sports/alexander-zverev-elena-rybakina-named-world-tennis-champions-of-the-year-2012932"
             }
           ]
         }
@@ -194,51 +174,51 @@
     }
   ],
   "term": {
-    "name": "Preemptive Round",
-    "definition": "A startup funding round initiated by venture capital investors before a company formally begins fundraising. Investors offer term sheets quickly to secure equity in competitive startups before rival firms can join.",
+    "name": "Speculative Buildout",
+    "definition": "A speculative buildout happens when developers start construction on assets such as data centers, warehouses, or power facilities before signing agreements with paying tenants. Builders take on the financial risk upfront, betting that market appetite will surge by the time the doors open. If customer demand lags or power access falls short, developers end up carrying substantial financing costs on idle property.",
     "sources": [
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        "name": "Utility Dive",
+        "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
       }
     ]
   },
   "serve": {
-    "headline": "Runlayer raises $90M Series B to secure enterprise AI agents",
-    "body": "Runlayer builds security infrastructure to protect enterprise AI agents against vulnerabilities. The $90 million preemptive round was led by Iconiq, with investments from Microsoft CEO Satya Nadella and Inflection AI co-founder Mustafa Suleyman.",
+    "headline": "Karman Industries raised $320M to cool power-hungry data centers",
+    "body": "Karman Industries closed a $320 million Series B funding round at a $1.6 billion post-money valuation after pivoting from industrial heating to data center cooling. The startup launched just over two years ago with a $4 million seed round before adjusting its focus to tackle severe server heat constraints.",
     "questions": [
-      "If AI agents execute business workflows autonomously, what security risks emerge for enterprise customers?",
-      "Why would top tech executives invest personally in an AI security startup alongside major VC firms?",
-      "How can business students at UCI spot early enterprise software needs created by new AI tools?"
+      "How would you spot physical infrastructure bottlenecks like server heat before larger tech competitors step in?",
+      "If an initial startup project in your business classes stalls, what concrete data points would convince you to pivot?",
+      "How could business students partner with engineers at UC Irvine to validate hardware concepts for modern computing centers?"
     ],
     "sources": [
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nvidia erases entire post-CEO reinstatement rally.",
-      "blurb": "The stock fell 5.5% on Thursday to close at $125.57, wiping out $1 trillion in market gains."
+      "headline": "OpenAI introduced GPT-6.3 Astra with day-long autonomy.",
+      "blurb": "The new flagship AI model can run continuously for 24 hours and processes audio and video directly."
     },
     {
-      "headline": "AI tools cut entry-level white-collar jobs.",
-      "blurb": "An Implan study shows AI automation is reducing graduate hiring across multiple office fields."
+      "headline": "Goldman Sachs is considering a 10% cut to junior analyst hiring.",
+      "blurb": "Executives are weighing whether AI tools can permanently automate early-career banking tasks."
     },
     {
-      "headline": "Anthropic CEO warns tech leaders overlook AI risks.",
-      "blurb": "Dario Amodei says Mark Zuckerberg and Jensen Huang underestimate how unpredictable AI can be."
+      "headline": "Crude oil tumbled below $85, giving airlines a double-digit boost.",
+      "blurb": "Brent fell 7.1%, sparking rallies across airline shares while hitting major oil producers."
     },
     {
-      "headline": "Treasury updates bank guidance for cannabis operators.",
-      "blurb": "New federal rules pledge no penalties for financial institutions serving DEA-registered medical operators."
+      "headline": "Texas data center construction is running ahead of actual contracts.",
+      "blurb": "A state grid audit showed most planned facilities do not yet have confirmed buyers."
     },
     {
-      "headline": "US finalizes H-1B visa wage hike rules.",
-      "blurb": "Updated Department of Labor rules will impact top tech consulting firms including TCS and Infosys."
+      "headline": "Alexander Zverev and Elena Rybakina were crowned World Champions.",
+      "blurb": "Both players captured two Grand Slam titles apiece on their way to the year-end top ranking."
     }
   ],
-  "emailQuestion": "If AI agents execute business workflows autonomously, what security risks emerge for enterprise customers?"
+  "emailQuestion": "How would you spot physical infrastructure bottlenecks like server heat before larger tech competitors step in?"
 }

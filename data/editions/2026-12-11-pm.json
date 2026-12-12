@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-11-pm",
+  "slot": "evening",
+  "date": "2026-12-11",
+  "dateLabel": "Fri, Dec 11, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-12T07:35:10.960Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "OpenAI releases GPT-6.3 Astra, Goldman weighs junior cuts, and plunging oil lifts airlines.",
+  "storyCount": 10,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 11",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,066",
+        "change": "+0.28%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,588",
+        "change": "+1.09%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "48,994",
+        "change": "−0.31%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.88%",
+        "change": "−5 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,744",
+        "change": "−0.06%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "OpenAI Unveils GPT-6.3 Astra With 24-Hour Autonomous Mode",
+    "body": "OpenAI launched GPT-6.3 Astra across ChatGPT, Codex, and its developer API. The upgraded flagship model handles audio and video perception natively rather than relying on transcripts, and it adds a persistent mode capable of running autonomously for more than a full day on complex tasks.",
+    "sources": [
+      {
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      },
+      {
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com/business/openai-chatgpt-gpt-astra-new-ai-model-6711276"
+      }
+    ],
+    "why": "As you build out study workflows and test automation tools for coursework, models that run self-directed tasks for an entire day will transform how financial modeling and market research get done.",
+    "kicker": "Artificial Intelligence",
+    "figures": [
+      {
+        "value": "24 hours",
+        "label": "continuous autonomous runtime"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Plunging Oil Prices Boost Airlines and Weigh on Energy Giants",
+          "body": "Brent crude tumbled as much as 7.1% to slip below $85 a barrel on Friday. The drop sent shares of American Airlines and United up more than 10% on cheaper fuel expectations, while ExxonMobil and Chevron fell over 5%.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/oil-plunge-lifts-airline-and-cruise-stocks-energy-shares-retreat/articleshow/136666102.cms"
+            }
+          ],
+          "why": "Jet fuel is an airline's single largest variable cost, offering a direct lesson in how commodity price shocks instantly reshape corporate operating margins."
+        },
+        {
+          "headline": "Audit Shows Most Planned Texas Data Centers Lack Paying Customers",
+          "body": "A review published by Texas grid operator ERCOT revealed that most planned data centers in the state have no end-use customers signed under contract. The projects currently intend to pull the bulk of their power straight from the state grid.",
+          "sources": [
+            {
+              "name": "Utility Dive",
+              "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+            }
+          ],
+          "why": "When tracking tech infrastructure, watching whether facilities have locked-in buyers helps you separate genuine enterprise demand from speculative builder overreach."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic Co-Founder Pledges Shares to 20 Million American Children",
+          "body": "Anthropic co-founder Tom Brown and his wife Michelle announced they will donate personal equity to nearly 20 million American kids born between 2022 and 2026. The plan is designed to provide the next generation with a long-term financial stake in AI growth.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+            }
+          ],
+          "why": "This is an unusual look at private company equity distribution, highlighting how modern tech founders manage personal wealth outside traditional foundation models."
+        },
+        {
+          "headline": "Nvidia Imposes Strict Curbs on China AI Chip Access",
+          "body": "Nvidia is advancing plans to keep its advanced AI processors out of China, a compliance effort that will add operating expenses. Despite the extra friction, Nvidia shares gained ground on Friday.",
+          "sources": [
+            {
+              "name": "Investor's Business Daily",
+              "url": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access/"
+            }
+          ],
+          "why": "Export controls and compliance overhead play a major role in tech equity valuations, which is vital context if you follow chipmakers or international trade policy."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Goldman Sachs Considers Cutting Junior Banker Hiring by 10%",
+          "body": "Goldman Sachs executives are discussing reducing junior investment banker recruitment by at least 10% as AI software automates routine analyst assignments. The bank is weighing whether technology can permanently replace traditional entry-level pitch deck and data work.",
+          "sources": [
+            {
+              "name": "TechStartups.com",
+              "url": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/"
+            }
+          ],
+          "why": "For your future finance and consulting recruiting, baseline technical execution will not be enough to stand out; firms will expect you to interpret models and communicate advice early on."
+        },
+        {
+          "headline": "BCG Report Highlights Overconfidence Among Young Retail Investors",
+          "body": "A study by the Boston Consulting Group and the World Economic Forum found that 91% of Gen Z investors in India feel confident in their financial knowledge, despite 47% displaying low financial literacy. The report noted that younger investors trade far more frequently and rely more on debt to fund their positions.",
+          "sources": [
+            {
+              "name": "Outlook Money",
+              "url": "https://www.outlookmoney.com/personal-finance/investors-overrate-their-financial-knowledge-study-finds-prediction-markets-attract-overconfident-participants"
+            },
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/economy/gen-z-investors-starting-early-47-in-india-have-low-financial-literacy-yet-91-confident-of-their-knowledge/3122853/"
+            }
+          ],
+          "why": "Management consultancies frequently study behavioral trends in retail finance, and spotting gaps between investor perception and actual risk is critical for both advisory projects and managing your own portfolio."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Alexander Zverev and Elena Rybakina Named World Champions of the Year",
+          "body": "Top-ranked Alexander Zverev and Elena Rybakina were named World Tennis champions of the year after each secured their maiden year-end number one rankings. Zverev took home Grand Slam titles at Roland Garros and the US Open, while Rybakina won the Australian Open and US Open.",
+          "sources": [
+            {
+              "name": "Deccan Chronicle",
+              "url": "https://www.deccanchronicle.com/sports/alexander-zverev-elena-rybakina-named-world-tennis-champions-of-the-year-2012932"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Speculative Buildout",
+    "definition": "A speculative buildout happens when developers start construction on assets such as data centers, warehouses, or power facilities before signing agreements with paying tenants. Builders take on the financial risk upfront, betting that market appetite will surge by the time the doors open. If customer demand lags or power access falls short, developers end up carrying substantial financing costs on idle property.",
+    "sources": [
+      {
+        "name": "Utility Dive",
+        "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Karman Industries raised $320M to cool power-hungry data centers",
+    "body": "Karman Industries closed a $320 million Series B funding round at a $1.6 billion post-money valuation after pivoting from industrial heating to data center cooling. The startup launched just over two years ago with a $4 million seed round before adjusting its focus to tackle severe server heat constraints.",
+    "questions": [
+      "How would you spot physical infrastructure bottlenecks like server heat before larger tech competitors step in?",
+      "If an initial startup project in your business classes stalls, what concrete data points would convince you to pivot?",
+      "How could business students partner with engineers at UC Irvine to validate hardware concepts for modern computing centers?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "OpenAI introduced GPT-6.3 Astra with day-long autonomy.",
+      "blurb": "The new flagship AI model can run continuously for 24 hours and processes audio and video directly."
+    },
+    {
+      "headline": "Goldman Sachs is considering a 10% cut to junior analyst hiring.",
+      "blurb": "Executives are weighing whether AI tools can permanently automate early-career banking tasks."
+    },
+    {
+      "headline": "Crude oil tumbled below $85, giving airlines a double-digit boost.",
+      "blurb": "Brent fell 7.1%, sparking rallies across airline shares while hitting major oil producers."
+    },
+    {
+      "headline": "Texas data center construction is running ahead of actual contracts.",
+      "blurb": "A state grid audit showed most planned facilities do not yet have confirmed buyers."
+    },
+    {
+      "headline": "Alexander Zverev and Elena Rybakina were crowned World Champions.",
+      "blurb": "Both players captured two Grand Slam titles apiece on their way to the year-end top ranking."
+    }
+  ],
+  "emailQuestion": "How would you spot physical infrastructure bottlenecks like server heat before larger tech competitors step in?"
+}
