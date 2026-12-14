@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-12-pm",
+  "id": "2026-12-13-pm",
   "slot": "evening",
-  "date": "2026-12-12",
-  "dateLabel": "Sat, Dec 12, 2026",
+  "date": "2026-12-13",
+  "dateLabel": "Sun, Dec 13, 2026",
   "editionLabel": "Evening edition",
   "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-13T13:04:00.790Z",
+  "generatedAt": "2026-12-14T04:22:38.891Z",
   "greeting": "Evening, Samrudh.",
-  "preheader": "Goldman weighs cuts to junior banking roles, the Fed cools spending, and AI labs clash over math.",
+  "preheader": "Fed hikes rates by 25 bps, Deloitte faces payroll breach, and UCI basketball wins at home.",
   "storyCount": 11,
   "readMinutes": 3,
   "scoreboard": {
@@ -39,27 +39,35 @@
       },
       {
         "name": "Gold",
-        "value": "$3,744",
-        "change": "−0.06%",
+        "value": "$3,727",
+        "change": "−0.45%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Goldman Sachs considers cutting junior banker hiring by at least 10%",
-    "body": "Goldman Sachs leadership is discussing reducing entry-level investment banking hiring by at least 10%. The firm wants to lean on artificial intelligence to take over repetitive modeling and presentation work traditionally assigned to first-year analysts.",
+    "headline": "Fed Hikes Interest Rates by 25 Basis Points to Fight Inflation",
+    "body": "The Federal Reserve raised the benchmark interest rate by 25 basis points on Wednesday to curb inflation. Fed Chair Kevin Warsh noted that PCE inflation reached 3.8% in October, above the central bank's 2% target. The rate hike aims to protect consumer purchasing power by restoring price stability.",
     "sources": [
       {
-        "name": "TechStartups.com",
-        "url": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/"
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power"
       }
     ],
-    "why": "As you prepare for finance and consulting recruiting at Merage, routine technical tasks will not be enough to set you apart. You will need to build the communication and strategic judgment skills that software cannot duplicate.",
-    "kicker": "Careers + AI",
+    "why": "Higher interest rates increase borrowing costs across the economy, which depresses startup valuations and makes corporate capital expansion more expensive.",
+    "kicker": "MACRO & FED",
     "figures": [
       {
-        "value": "10%",
-        "label": "minimum junior hiring reduction under review"
+        "value": "25 bps",
+        "label": "rate increase"
+      },
+      {
+        "value": "3.8%",
+        "label": "October PCE inflation"
+      },
+      {
+        "value": "2%",
+        "label": "Fed inflation target"
       }
     ]
   },
@@ -69,26 +77,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Bank of America links stock selloff to Fed rate hike strategy",
-          "body": "The Federal Reserve raised rates again on Wednesday after nominal consumer spending climbed at a 6.4% annual pace, running well above the central bank's 2% target. Bank of America noted that policymakers welcome market pullbacks because lower portfolio values help cool consumer demand.",
+          "headline": "PepsiCo Board Considers CEO Replacement Amid Financial Slump",
+          "body": "PepsiCo's board of directors is evaluating potential candidates to replace CEO Ramon Laguarta. The move comes as stakeholders express growing dissatisfaction with the company's financial performance.",
           "sources": [
             {
-              "name": "Fortune",
-              "url": "https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/"
+              "name": "The Manila Times",
+              "url": "https://www.manilatimes.net/2026/12/14/business/foreign-business/pepsico-board-to-consider-candidates-to-replace-ceo/2489157"
             }
           ],
-          "why": "Connecting interest rate decisions to corporate valuations and consumer habits will give you concrete examples for your macroeconomics and finance classes."
+          "why": "Corporate restructuring and leadership changes at consumer giants provide practical case studies for management and strategy courses."
         },
         {
-          "headline": "Elon Musk rejects Tesla and SpaceX merger reports",
-          "body": "Elon Musk posted on X that recent reports describing his involvement in Tesla-SpaceX merger discussions were fake news. His statement pushed back against renewed speculation that the electric automaker and the rocket company might combine.",
+          "headline": "December Public Offerings Build Speed with 8 Upcoming IPOs",
+          "body": "Eight companies, including Carlsberg India and Svatantra Microfin, plan to launch initial public offerings next week. The additions will bring total IPO launches this month to over 24.",
           "sources": [
             {
-              "name": "Teslarati",
-              "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html"
             }
           ],
-          "why": "Studying large corporate structures will show you why merging distinct businesses often creates complex governance problems and regulatory friction."
+          "why": "Tracking public market issuance helps gauge investor appetite, which influences investment banking deal flow and venture capital exit options."
         }
       ]
     },
@@ -97,26 +105,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "OpenAI and Anthropic clash over AI-generated math proofs",
-          "body": "OpenAI published mathematical proofs that overlap with claims made days earlier by Anthropic researcher Levent Alpoge. Both research labs claim their models are finding solutions to long-standing open problems in number theory.",
+          "headline": "Anthropic CEO Warns AI Technology Is Unpredictable",
+          "body": "Anthropic CEO Dario Amodei cautioned that tech executives underestimate how unpredictable artificial intelligence systems can be. He argued that AI behavior does not follow standard software development expectations.",
           "sources": [
             {
-              "name": "Scientific American",
-              "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
             }
           ],
-          "why": "The push from conversational chatbots into formal mathematical proofs shows where next-generation quantitative modeling and analytical software are heading."
+          "why": "Understanding technical unpredictability is essential when assessing risk models for tech investments or building AI-driven software."
         },
         {
-          "headline": "OpenAI details data center water use driven by power users",
-          "body": "OpenAI released its most comprehensive report yet on data center water consumption. The findings show that a small tier of power users running heavy computing tasks drives a large portion of the cooling bill.",
+          "headline": "Homeowner Uses AI Agent to Save $1,400 on Property Taxes",
+          "body": "A homeowner used Anthropic's Claude AI to challenge a local property valuation. The AI successfully helped cut the home's assessed value by nearly $100,000, saving $1,400 in taxes.",
           "sources": [
             {
-              "name": "Futurism",
-              "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report"
+              "name": "Wccftech",
+              "url": "https://wccftech.com/homeowner-uses-anthropics-claude-ai-to-slash-his-property-taxes-by-1400-avoiding-hefty-fees-in-the-process/"
             }
           ],
-          "why": "Utility and cooling costs are becoming key drivers of software margins, an important factor to track when evaluating tech business models."
+          "why": "This demonstrates how consumer AI tools can automate administrative research and create direct financial value."
         }
       ]
     },
@@ -125,26 +133,38 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey projects AI could unlock $12 trillion in value by 2035",
-          "body": "A new McKinsey report estimates artificial intelligence could create up to $12 trillion in economic value over the next decade. The firm found that developing new business models and products will generate far more value than routine cost-cutting.",
+          "headline": "Deloitte US Employee Payroll Data Compromised in Cyberattack",
+          "body": "Deloitte confirmed a September cyberattack exposed payroll details and Social Security numbers of US employees. The consulting firm stated that client data and internal client systems were not affected.",
           "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/world/us/deloitte-sells-cybersecurity-advice-yet-hackers-got-into-its-own-payroll-records-5-questions-every-worker-should-ask-their-employer/articleshow/136679629.cms"
+            },
             {
               "name": "Firstpost",
-              "url": "https://www.firstpost.com/business/ai-could-unlock-12-trillion-in-economic-value-by-2035-innovation-to-drive-biggest-gains-mckinsey-14066262.html"
+              "url": "https://www.firstpost.com/explainers/inside-the-deloitte-hack-what-data-was-stolen-and-who-is-affected-14066204.html"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/technology/deloitte-hacked-payroll-records-and-personal-data-of-us-employees-exposed-in-cyberattack-11797064575785.html"
             }
           ],
-          "why": "When preparing for consulting case interviews, focus your frameworks on top-line revenue growth rather than defaulting only to headcount reductions."
+          "why": "Even top consulting firms face operational cybersecurity vulnerabilities, highlighting the importance of risk management in professional services."
         },
         {
-          "headline": "US Labour Department increases entry-level H-1B wage requirements",
-          "body": "A new rule raises prevailing wage benchmarks for H-1B visas by 20% to 33%, with the largest percentage jumps hitting entry-level roles. The change makes foreign worker sponsorship substantially more expensive for American employers.",
+          "headline": "AI Adoption Tighter Entry-Level Hiring Market",
+          "body": "A new economic report shows that automation in office roles is making entry-level positions harder to secure. Research firm Implan found that for every two entry jobs cut in AI-exposed sectors, another job is lost elsewhere in the economy.",
           "sources": [
             {
-              "name": "The Indian Express",
-              "url": "https://indianexpress.com/article/explained/explained-global/us-h1b-visa-wage-hike-impact-indian-workers-it-companies-11001190/"
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/ai-report-says-young-americans-face-tougher-entry-level-hiring/tldr"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/"
             }
           ],
-          "why": "Changes in visa salary requirements will shape recruitment budgets and the structure of campus hiring programs at major corporate employers."
+          "why": "To stay competitive for internships, focus on developing complex problem-solving skills rather than routine administrative tasks."
         }
       ]
     },
@@ -153,12 +173,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine researchers design hydrogel scaffolds to grow brain models",
-          "body": "UC Irvine researchers developed soft matrix environments to help lab-grown mini-brains better replicate early human brain development and disease progression.",
+          "headline": "Olivier Rioux Leads UC Irvine Basketball Past Northern Iowa",
+          "body": "The 7-foot-9 freshman scored a career-high 18 points and grabbed eight rebounds in 19 minutes during UC Irvine's 89-79 victory over Northern Iowa, keeping the Anteaters undefeated at home.",
           "sources": [
             {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
             }
           ]
         }
@@ -169,12 +189,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Tennis officials test eight-second serve clock after US Open controversy",
-          "body": "Following debate over pacing during Alexander Zverev's four-set win over Ben Shelton in the US Open final, the sport is testing an eight-second rule to enforce serve timing.",
+          "headline": "Jannik Sinner Breaks 53-Year-Old Tennis Record",
+          "body": "Jannik Sinner broke a 53-year-old tennis record despite missing half of the 2026 season due to injury. The 25-year-old Italian claimed the Wimbledon title earlier this year during his return.",
           "sources": [
             {
-              "name": "Essentially Sports",
-              "url": "https://www.essentiallysports.com/tennis-news-us-open-controversy-sparks-eight-second-experiment-to-fix-tennis-most-controversial-problem/"
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/jannik-sinner-breaks-tennis-record-injury-news-927928-20261213"
             }
           ]
         }
@@ -182,51 +202,51 @@
     }
   ],
   "term": {
-    "name": "Negative wealth effect",
-    "definition": "The negative wealth effect occurs when falling asset prices, such as a drop in the stock market, make households feel less financially secure. People respond by cutting back on everyday spending. The Federal Reserve often views this slowdown as an effective way to cool an overheated economy and bring inflation down.",
+    "name": "Return on Invested Capital (ROIC)",
+    "definition": "ROIC measures how efficiently a company allocates capital to generate profits. NVIDIA recently reported an 80.2% ROIC alongside strong revenue growth. Investors use this metric to check if a business turns capital investments into real profits.",
     "sources": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/"
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/nvidia-roic-hits-80-why-its-2027-growth-story-isnt-over-3810829"
       }
     ]
   },
   "serve": {
-    "headline": "Curefoods raised Rs 125 crore to expand its food brand network",
-    "body": "Curefoods secured Rs 125 crore in a fresh funding round to scale its food services and cloud kitchen operations. The round received backing from key investors including BlackSoil.",
+    "headline": "Andre Agassi's sports startup reported a $5.53M loss after a $2.7M AI push",
+    "body": "Former tennis champion Andre Agassi launched a sports startup that pursued a $2.7 million AI initiative. The company posted a $5.53 million business loss as costs outstripped operational revenue.",
     "questions": [
-      "If you launched a delivery-only food brand for UCI students, what single dish would win daily orders over campus dining?",
-      "How would you price a late-night meal to balance student budgets against kitchen and delivery expenses?",
-      "Would you grow faster by renting dedicated kitchen space in Irvine or partnering with existing local restaurants?"
+      "How do sports tech startups validate market demand before spending heavily on AI features?",
+      "What key unit economics break down when transitioning from a service product to tech platform?",
+      "How can student founders manage high development costs while building an initial prototype?"
     ],
     "sources": [
       {
-        "name": "Moneycontrol",
-        "url": "https://www.moneycontrol.com/news/business/funding/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-december-13-14102206.html"
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/sports/international-sports/from-sporting-glory-to-a-5-53-million-business-loss-andre-agassis-startup-pursued-a-2-7-million-ai-powered-future/articleshow/136678923.cms"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Goldman Sachs considers trimming junior investment banker intake by at least 10%.",
-      "blurb": "The bank is looking to automate entry-level analyst tasks with artificial intelligence tools."
+      "headline": "Fed raises benchmark interest rate by 25 basis points to curb 3.8% inflation.",
+      "blurb": "Chair Kevin Warsh stated the hike aims to protect consumer buying power."
     },
     {
-      "headline": "Bank of America calls the recent stock selloff an intended feature of Fed policy.",
-      "blurb": "Policymakers need lower asset values to cool consumer spending that ran at a 6.4% pace."
+      "headline": "PepsiCo board considers replacing CEO Ramon Laguarta amid sales slump.",
+      "blurb": "The company is reviewing executive leadership due to weak financial results."
     },
     {
-      "headline": "OpenAI and Anthropic clash over AI-generated mathematical proofs.",
-      "blurb": "Both labs claim their frontier models can solve long-standing problems in number theory."
+      "headline": "Anthropic CEO warns AI technology is far more unpredictable than rivals claim.",
+      "blurb": "Dario Amodei pushed back against optimistic development timelines from industry peers."
     },
     {
-      "headline": "McKinsey estimates AI could create $12 trillion in value by 2035.",
-      "blurb": "The report finds that new products and business models will matter far more than cost cuts."
+      "headline": "Deloitte US payroll data exposed in major September cyberattack.",
+      "blurb": "Employee personal details were compromised, though client systems remained untouched."
     },
     {
-      "headline": "Tennis officials test an eight-second serve clock following US Open pacing debates.",
-      "blurb": "The experiment aims to address clock management issues highlighted during the men's final."
+      "headline": "Olivier Rioux leads UC Irvine basketball to an 89-79 win over Northern Iowa.",
+      "blurb": "The 7-foot-9 freshman scored 18 points to keep the Anteaters undefeated at home."
     }
   ],
-  "emailQuestion": "If you launched a delivery-only food brand for UCI students, what single dish would win daily orders over campus dining?"
+  "emailQuestion": "How do sports tech startups validate market demand before spending heavily on AI features?"
 }

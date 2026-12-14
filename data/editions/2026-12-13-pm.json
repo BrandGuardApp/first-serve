@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-13-pm",
+  "slot": "evening",
+  "date": "2026-12-13",
+  "dateLabel": "Sun, Dec 13, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-14T04:22:38.891Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Fed hikes rates by 25 bps, Deloitte faces payroll breach, and UCI basketball wins at home.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 11",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,066",
+        "change": "+0.28%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,588",
+        "change": "+1.09%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "48,994",
+        "change": "−0.31%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.88%",
+        "change": "−5 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,727",
+        "change": "−0.45%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Fed Hikes Interest Rates by 25 Basis Points to Fight Inflation",
+    "body": "The Federal Reserve raised the benchmark interest rate by 25 basis points on Wednesday to curb inflation. Fed Chair Kevin Warsh noted that PCE inflation reached 3.8% in October, above the central bank's 2% target. The rate hike aims to protect consumer purchasing power by restoring price stability.",
+    "sources": [
+      {
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power"
+      }
+    ],
+    "why": "Higher interest rates increase borrowing costs across the economy, which depresses startup valuations and makes corporate capital expansion more expensive.",
+    "kicker": "MACRO & FED",
+    "figures": [
+      {
+        "value": "25 bps",
+        "label": "rate increase"
+      },
+      {
+        "value": "3.8%",
+        "label": "October PCE inflation"
+      },
+      {
+        "value": "2%",
+        "label": "Fed inflation target"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "PepsiCo Board Considers CEO Replacement Amid Financial Slump",
+          "body": "PepsiCo's board of directors is evaluating potential candidates to replace CEO Ramon Laguarta. The move comes as stakeholders express growing dissatisfaction with the company's financial performance.",
+          "sources": [
+            {
+              "name": "The Manila Times",
+              "url": "https://www.manilatimes.net/2026/12/14/business/foreign-business/pepsico-board-to-consider-candidates-to-replace-ceo/2489157"
+            }
+          ],
+          "why": "Corporate restructuring and leadership changes at consumer giants provide practical case studies for management and strategy courses."
+        },
+        {
+          "headline": "December Public Offerings Build Speed with 8 Upcoming IPOs",
+          "body": "Eight companies, including Carlsberg India and Svatantra Microfin, plan to launch initial public offerings next week. The additions will bring total IPO launches this month to over 24.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html"
+            }
+          ],
+          "why": "Tracking public market issuance helps gauge investor appetite, which influences investment banking deal flow and venture capital exit options."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic CEO Warns AI Technology Is Unpredictable",
+          "body": "Anthropic CEO Dario Amodei cautioned that tech executives underestimate how unpredictable artificial intelligence systems can be. He argued that AI behavior does not follow standard software development expectations.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+            }
+          ],
+          "why": "Understanding technical unpredictability is essential when assessing risk models for tech investments or building AI-driven software."
+        },
+        {
+          "headline": "Homeowner Uses AI Agent to Save $1,400 on Property Taxes",
+          "body": "A homeowner used Anthropic's Claude AI to challenge a local property valuation. The AI successfully helped cut the home's assessed value by nearly $100,000, saving $1,400 in taxes.",
+          "sources": [
+            {
+              "name": "Wccftech",
+              "url": "https://wccftech.com/homeowner-uses-anthropics-claude-ai-to-slash-his-property-taxes-by-1400-avoiding-hefty-fees-in-the-process/"
+            }
+          ],
+          "why": "This demonstrates how consumer AI tools can automate administrative research and create direct financial value."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte US Employee Payroll Data Compromised in Cyberattack",
+          "body": "Deloitte confirmed a September cyberattack exposed payroll details and Social Security numbers of US employees. The consulting firm stated that client data and internal client systems were not affected.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/world/us/deloitte-sells-cybersecurity-advice-yet-hackers-got-into-its-own-payroll-records-5-questions-every-worker-should-ask-their-employer/articleshow/136679629.cms"
+            },
+            {
+              "name": "Firstpost",
+              "url": "https://www.firstpost.com/explainers/inside-the-deloitte-hack-what-data-was-stolen-and-who-is-affected-14066204.html"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/technology/deloitte-hacked-payroll-records-and-personal-data-of-us-employees-exposed-in-cyberattack-11797064575785.html"
+            }
+          ],
+          "why": "Even top consulting firms face operational cybersecurity vulnerabilities, highlighting the importance of risk management in professional services."
+        },
+        {
+          "headline": "AI Adoption Tighter Entry-Level Hiring Market",
+          "body": "A new economic report shows that automation in office roles is making entry-level positions harder to secure. Research firm Implan found that for every two entry jobs cut in AI-exposed sectors, another job is lost elsewhere in the economy.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/ai-report-says-young-americans-face-tougher-entry-level-hiring/tldr"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/"
+            }
+          ],
+          "why": "To stay competitive for internships, focus on developing complex problem-solving skills rather than routine administrative tasks."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Olivier Rioux Leads UC Irvine Basketball Past Northern Iowa",
+          "body": "The 7-foot-9 freshman scored a career-high 18 points and grabbed eight rebounds in 19 minutes during UC Irvine's 89-79 victory over Northern Iowa, keeping the Anteaters undefeated at home.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Jannik Sinner Breaks 53-Year-Old Tennis Record",
+          "body": "Jannik Sinner broke a 53-year-old tennis record despite missing half of the 2026 season due to injury. The 25-year-old Italian claimed the Wimbledon title earlier this year during his return.",
+          "sources": [
+            {
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/jannik-sinner-breaks-tennis-record-injury-news-927928-20261213"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Return on Invested Capital (ROIC)",
+    "definition": "ROIC measures how efficiently a company allocates capital to generate profits. NVIDIA recently reported an 80.2% ROIC alongside strong revenue growth. Investors use this metric to check if a business turns capital investments into real profits.",
+    "sources": [
+      {
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/nvidia-roic-hits-80-why-its-2027-growth-story-isnt-over-3810829"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Andre Agassi's sports startup reported a $5.53M loss after a $2.7M AI push",
+    "body": "Former tennis champion Andre Agassi launched a sports startup that pursued a $2.7 million AI initiative. The company posted a $5.53 million business loss as costs outstripped operational revenue.",
+    "questions": [
+      "How do sports tech startups validate market demand before spending heavily on AI features?",
+      "What key unit economics break down when transitioning from a service product to tech platform?",
+      "How can student founders manage high development costs while building an initial prototype?"
+    ],
+    "sources": [
+      {
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/sports/international-sports/from-sporting-glory-to-a-5-53-million-business-loss-andre-agassis-startup-pursued-a-2-7-million-ai-powered-future/articleshow/136678923.cms"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Fed raises benchmark interest rate by 25 basis points to curb 3.8% inflation.",
+      "blurb": "Chair Kevin Warsh stated the hike aims to protect consumer buying power."
+    },
+    {
+      "headline": "PepsiCo board considers replacing CEO Ramon Laguarta amid sales slump.",
+      "blurb": "The company is reviewing executive leadership due to weak financial results."
+    },
+    {
+      "headline": "Anthropic CEO warns AI technology is far more unpredictable than rivals claim.",
+      "blurb": "Dario Amodei pushed back against optimistic development timelines from industry peers."
+    },
+    {
+      "headline": "Deloitte US payroll data exposed in major September cyberattack.",
+      "blurb": "Employee personal details were compromised, though client systems remained untouched."
+    },
+    {
+      "headline": "Olivier Rioux leads UC Irvine basketball to an 89-79 win over Northern Iowa.",
+      "blurb": "The 7-foot-9 freshman scored 18 points to keep the Anteaters undefeated at home."
+    }
+  ],
+  "emailQuestion": "How do sports tech startups validate market demand before spending heavily on AI features?"
+}
