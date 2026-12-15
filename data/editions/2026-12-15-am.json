@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-15-am",
+  "slot": "morning",
+  "date": "2026-12-15",
+  "dateLabel": "Tue, Dec 15, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-15T16:39:49.271Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Nvidia's slide, OpenAI's new Skydive tool, and ClickHouse's massive $25B valuation.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "11:37 AM ET, Dec 15",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "6,956",
+        "change": "−0.40%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,357",
+        "change": "+0.21%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "48,033",
+        "change": "−0.96%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.86%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,720",
+        "change": "+0.82%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Nvidia shares erase all gains since Jensen Huang's return as CEO",
+    "body": "Nvidia shares dropped 3.1% to close at $123.62 on Monday, hitting their lowest level since May 2025. The sell-off completely wiped out the gains the chipmaker accumulated after announcing Jensen Huang's return to the CEO role three weeks ago.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+      }
+    ],
+    "why": "When a bellwether like Nvidia drops this sharply, it shifts market sentiment across tech stocks and signals cooling momentum in hardware investing. Watch how this affects broader equity valuations in your finance classes and potential tech investments.",
+    "kicker": "Markets and Chips",
+    "figures": [
+      {
+        "value": "3.1%",
+        "label": "daily share price drop"
+      },
+      {
+        "value": "$123.62",
+        "label": "closing stock price"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Oracle's cloud sales surge, but heavy CapEx pushes free cash flow negative",
+          "body": "Oracle reported fiscal second-quarter revenue of $22 billion, driven by a 146% jump in cloud infrastructure sales to $10 billion. However, heavy capital expenditures resulted in a negative free cash flow of $24.4 billion for the quarter.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
+            }
+          ],
+          "why": "This is a textbook case of massive capital expenditure scaling in enterprise tech. It is worth studying for corporate finance to see how high infrastructure spending impacts short-term cash flows."
+        },
+        {
+          "headline": "StubHub tightens terms of service amid legal costs from World Cup scam",
+          "body": "Ticket reselling giant StubHub quietly updated its user terms to make it harder for customers to challenge company policies. The change follows mounting legal expenses after a World Cup ticket scam debacle.",
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599"
+            }
+          ],
+          "why": "A fascinating look at risk management and legal exposure in platform businesses. It highlights how consumer marketplaces protect themselves when trust and regulatory liabilities spike."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "OpenAI launches Skydive to let ChatGPT control desktop computers by voice",
+          "body": "OpenAI released Skydive, a new computer-use feature that lets users run desktop applications through voice and text commands. The tool aims to automate daily tasks and interact with Mac and Windows software at human speed.",
+          "sources": [
+            {
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/technology/news/openais-new-ai-tool-skydive-lets-users-operate-computers-simply-talking-4361341"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/united-states/openai-will-let-users-control-computers-by-voice-at-human-speed"
+            }
+          ],
+          "why": "This represents a major shift toward agentic software workflows. Think about how this level of desktop automation could disrupt traditional SaaS business models and create new opportunities for startups."
+        },
+        {
+          "headline": "Anthropic deal sends Macquarie Technology Group shares soaring over 20%",
+          "body": "Macquarie Technology Group signed a 15-year data center capacity deal with Anthropic for its IC3 SuperWest project in Sydney. The partnership sent Macquarie's shares up more than 20%.",
+          "sources": [
+            {
+              "name": "The Motley Fool Australia",
+              "url": "https://www.fool.com.au/2026/12/15/anthropic-deal-sends-macquarie-technology-group-shares-up-more-than-20/"
+            }
+          ],
+          "why": "Infrastructure deals like this show where venture and institutional capital are flowing to support heavy AI workloads. It is a prime example of physical real estate meeting software demand."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Blackstone hires former BCG partner Gaurav Jindal to lead AI deployment in Asia",
+          "body": "Private equity firm Blackstone has appointed former Boston Consulting Group managing director and partner Gaurav Jindal to spearhead AI integration across its portfolio companies in Asia. Based in Mumbai, Jindal will work to improve tech-driven productivity across more than 25 regional businesses.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/blackstone-hires-bcgs-gaurav-jindal-to-lead-ai-deployment-across-asia-portfolio-companies/articleshow/136714982.cms"
+            }
+          ],
+          "why": "This career trajectory bridges elite strategy consulting and private equity operations. If you are aiming for consulting or investing, notice how firms are creating dedicated roles to drive tech implementation."
+        },
+        {
+          "headline": "Goldman Sachs contemplates 10% cut to junior banker recruitment amid AI productivity gains",
+          "body": "Goldman Sachs is considering reducing its junior banker and intern hiring by at least 10%. The potential cut comes as artificial intelligence tools make routine banking tasks faster and more efficient.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/goldman-sachs-may-cut-junior-banker-hiring-amid-ai-productivity/tldr"
+            }
+          ],
+          "why": "AI is actively altering entry-level hiring models at top investment banks. Keep this in mind when mapping out your recruiting timelines and skill development for future finance internships."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "7-foot-9 Olivier Rioux leads UC Irvine basketball past Northern Iowa with 18 points",
+          "body": "Olivier Rioux scored a career-high 18 points and grabbed eight rebounds in 19 minutes, helping the Anteaters secure an 89-79 win to remain unbeaten at home.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Cruz Hewitt, 18-year-old son of Lleyton Hewitt, awarded Australian Open wildcard",
+          "body": "Cruz Hewitt has been granted a main draw wildcard for next month's Australian Open following a strong junior season that included a Wimbledon junior singles final appearance.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card"
+            },
+            {
+              "name": "FOX SPORTS",
+              "url": "https://www.foxsports.com.au/en-AU/news/tennis/australian-open-tennis-2026-cruz-hewitt-given-main-draw-wildcard-son-of-lleyton-to-make-grand-slam-debut/f9pxcqnc3apa1rexm6ksd71lo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Capital Expenditures (CapEx)",
+    "definition": "CapEx refers to the funds a company uses to acquire, upgrade, and maintain physical assets like property, industrial buildings, or tech infrastructure. In today's news, Oracle reported a massive free cash flow deficit after spending roughly $31 billion on CapEx to build out cloud capacity, showing how expensive it is to scale modern tech operations.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "ClickHouse raised a $500 million Series E at a $25 billion valuation led by Goldman Sachs",
+    "body": "ClickHouse builds high-performance relational databases and data infrastructure tailored for AI agents. The late-stage round saw its valuation jump significantly from $15 billion in about a year.",
+    "questions": [
+      "How does a database startup justify a $25 billion valuation in a cooling funding market?",
+      "What operational metrics do growth-equity investors look for when backing infrastructure plays?",
+      "How would you position ClickHouse's data solutions against traditional enterprise database providers?"
+    ],
+    "sources": [
+      {
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "blurb": "The chipmaker's stock fell 3.1% to hit its lowest close since May 2025."
+    },
+    {
+      "headline": "Oracle reports strong cloud demand but massive CapEx weighs on cash flow",
+      "blurb": "Heavy infrastructure spending pushed the company's free cash flow deep into negative territory."
+    },
+    {
+      "headline": "OpenAI unveils Skydive for voice-controlled computer automation",
+      "blurb": "The new feature lets ChatGPT control desktop applications on Mac and Windows."
+    },
+    {
+      "headline": "Blackstone taps former BCG partner to lead AI deployment in Asia",
+      "blurb": "Gaurav Jindal will oversee AI-driven productivity initiatives across regional portfolio companies."
+    },
+    {
+      "headline": "Goldman Sachs considers trimming junior banker hiring due to AI efficiencies",
+      "blurb": "The bank is weighing a 10% reduction as automation speeds up routine financial tasks."
+    }
+  ],
+  "emailQuestion": "How does a database startup justify a $25 billion valuation in a cooling funding market?"
+}

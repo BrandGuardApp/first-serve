@@ -1,65 +1,69 @@
 {
-  "id": "2026-12-14-am",
+  "id": "2026-12-15-am",
   "slot": "morning",
-  "date": "2026-12-14",
-  "dateLabel": "Mon, Dec 14, 2026",
+  "date": "2026-12-15",
+  "dateLabel": "Tue, Dec 15, 2026",
   "editionLabel": "Morning edition",
   "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-14T22:15:58.004Z",
+  "generatedAt": "2026-12-15T16:39:49.271Z",
   "greeting": "Morning, Samrudh.",
-  "preheader": "OpenAI secondary market cools, Blackstone recruits from BCG, and Karman raises $320M.",
+  "preheader": "Nvidia's slide, OpenAI's new Skydive tool, and ClickHouse's massive $25B valuation.",
   "storyCount": 11,
   "readMinutes": 4,
   "scoreboard": {
-    "asOf": "Close, Dec 14",
+    "asOf": "11:37 AM ET, Dec 15",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "6,985",
-        "change": "−1.15%",
+        "value": "6,956",
+        "change": "−0.40%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "23,309",
-        "change": "−1.18%",
-        "direction": "down"
+        "value": "23,357",
+        "change": "+0.21%",
+        "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "48,500",
-        "change": "−1.01%",
+        "value": "48,033",
+        "change": "−0.96%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
         "value": "4.86%",
-        "change": "−2 bp",
-        "direction": "down"
+        "change": "0 bp",
+        "direction": "flat"
       },
       {
         "name": "Gold",
-        "value": "$3,687",
-        "change": "−1.53%",
-        "direction": "down"
+        "value": "$3,720",
+        "change": "+0.82%",
+        "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "OpenAI Secondary Share Demand Drops Sharply After Anthropic IPO",
-    "body": "Sell orders for private shares of OpenAI are now outpacing buy orders by about 30 to 1 on the secondary trading platform Caplight. Investors who previously fought for private allocations appear to be looking for an exit following rival Anthropic's public market debut.",
+    "headline": "Nvidia shares erase all gains since Jensen Huang's return as CEO",
+    "body": "Nvidia shares dropped 3.1% to close at $123.62 on Monday, hitting their lowest level since May 2025. The sell-off completely wiped out the gains the chipmaker accumulated after announcing Jensen Huang's return to the CEO role three weeks ago.",
     "sources": [
       {
-        "name": "Business Insider",
-        "url": "https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
       }
     ],
-    "why": "When a major competitor goes public, private startup valuations face a reality check. If you track venture capital or late-stage startups, watch how public comps can quickly drain liquidity from private market darlings.",
-    "kicker": "Venture Capital + AI",
+    "why": "When a bellwether like Nvidia drops this sharply, it shifts market sentiment across tech stocks and signals cooling momentum in hardware investing. Watch how this affects broader equity valuations in your finance classes and potential tech investments.",
+    "kicker": "Markets and Chips",
     "figures": [
       {
-        "value": "30 to 1",
-        "label": "Sell-to-buy interest ratio on Caplight"
+        "value": "3.1%",
+        "label": "daily share price drop"
+      },
+      {
+        "value": "$123.62",
+        "label": "closing stock price"
       }
     ]
   },
@@ -69,26 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "BP Agrees to $3.6 Billion North Sea Asset Sale",
-          "body": "BP announced a $3.6 billion deal to sell its remaining North Sea oil and gas assets, ending more than six decades of production in United Kingdom waters. The move comes ahead of BP's Strategy Day, where investors want details on how CEO Meg O'Neill will allocate company capital.",
+          "headline": "Oracle's cloud sales surge, but heavy CapEx pushes free cash flow negative",
+          "body": "Oracle reported fiscal second-quarter revenue of $22 billion, driven by a 146% jump in cloud infrastructure sales to $10 billion. However, heavy capital expenditures resulted in a negative free cash flow of $24.4 billion for the quarter.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
             }
           ],
-          "why": "This is a clean case study in corporate portfolio restructuring and capital reallocation, which you will analyze frequently in corporate finance classes."
+          "why": "This is a textbook case of massive capital expenditure scaling in enterprise tech. It is worth studying for corporate finance to see how high infrastructure spending impacts short-term cash flows."
         },
         {
-          "headline": "Banks Push Back Against Proposed Credit Card Rate Cap",
-          "body": "United States banks are lobbying to prevent Washington from placing a cap on credit card interest rates. A potential bipartisan agreement between Congressional Democrats and the White House has raised the prospect of at least a temporary rate ceiling.",
+          "headline": "StubHub tightens terms of service amid legal costs from World Cup scam",
+          "body": "Ticket reselling giant StubHub quietly updated its user terms to make it harder for customers to challenge company policies. The change follows mounting legal expenses after a World Cup ticket scam debacle.",
           "sources": [
             {
-              "name": "Euronews.com",
-              "url": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599"
             }
           ],
-          "why": "Consumer credit is one of the highest-margin businesses for commercial banks. A cap would compress net interest margins and force lenders to alter their underwriting standards."
+          "why": "A fascinating look at risk management and legal exposure in platform businesses. It highlights how consumer marketplaces protect themselves when trust and regulatory liabilities spike."
         }
       ]
     },
@@ -97,26 +101,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "OpenAI Rolls Out GPT-6.3 Astra",
-          "body": "OpenAI launched a new model named GPT-6.3 Astra, designed to complete tasks with higher efficiency while keeping safety as a core priority. The launch arrives even as voices within the industry suggest developers should slow the pace of model releases.",
+          "headline": "OpenAI launches Skydive to let ChatGPT control desktop computers by voice",
+          "body": "OpenAI released Skydive, a new computer-use feature that lets users run desktop applications through voice and text commands. The tool aims to automate daily tasks and interact with Mac and Windows software at human speed.",
           "sources": [
             {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development"
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/technology/news/openais-new-ai-tool-skydive-lets-users-operate-computers-simply-talking-4361341"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/united-states/openai-will-let-users-control-computers-by-voice-at-human-speed"
             }
           ],
-          "why": "Enterprise tech buyers now evaluate cost efficiency and safety alongside raw power. Keep this balance in mind when pitching software solutions in case competitions."
+          "why": "This represents a major shift toward agentic software workflows. Think about how this level of desktop automation could disrupt traditional SaaS business models and create new opportunities for startups."
         },
         {
-          "headline": "Apple Plans Hardware Refresh for iPhone's 20th Anniversary",
-          "body": "Apple is preparing six iPhone models for 2027, along with smart glasses and camera-equipped AirPods. The target launch timeline depends heavily on whether Apple's in-house AI technology advances enough by fall 2027 to power the new devices.",
+          "headline": "Anthropic deal sends Macquarie Technology Group shares soaring over 20%",
+          "body": "Macquarie Technology Group signed a 15-year data center capacity deal with Anthropic for its IC3 SuperWest project in Sydney. The partnership sent Macquarie's shares up more than 20%.",
           "sources": [
             {
-              "name": "Seeking Alpha",
-              "url": "https://seekingalpha.com/news/4681956-apple-plans-product-overhaul-for-iphones-20th-anniversary---report"
+              "name": "The Motley Fool Australia",
+              "url": "https://www.fool.com.au/2026/12/15/anthropic-deal-sends-macquarie-technology-group-shares-up-more-than-20/"
             }
           ],
-          "why": "Hardware roadmaps increasingly depend on on-device software capabilities. Understanding how silicon and AI models sync up is essential for tech equity research."
+          "why": "Infrastructure deals like this show where venture and institutional capital are flowing to support heavy AI workloads. It is a prime example of physical real estate meeting software demand."
         }
       ]
     },
@@ -125,8 +133,8 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Blackstone Hires BCG Partner to Lead AI Deployment Across Asia",
-          "body": "Blackstone appointed Gaurav Jindal, formerly a partner and managing director at Boston Consulting Group in Mumbai, to direct AI deployment across its Asian portfolio companies. He will work with regional portfolio operations head Amit Dalmia to boost productivity across more than 25 businesses.",
+          "headline": "Blackstone hires former BCG partner Gaurav Jindal to lead AI deployment in Asia",
+          "body": "Private equity firm Blackstone has appointed former Boston Consulting Group managing director and partner Gaurav Jindal to spearhead AI integration across its portfolio companies in Asia. Based in Mumbai, Jindal will work to improve tech-driven productivity across more than 25 regional businesses.",
           "sources": [
             {
               "name": "Livemint",
@@ -137,18 +145,18 @@
               "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/blackstone-hires-bcgs-gaurav-jindal-to-lead-ai-deployment-across-asia-portfolio-companies/articleshow/136714982.cms"
             }
           ],
-          "why": "This highlights a major career bridge between management consulting and private equity operations, showing how consultancies build the exact operational skill sets mega-funds want."
+          "why": "This career trajectory bridges elite strategy consulting and private equity operations. If you are aiming for consulting or investing, notice how firms are creating dedicated roles to drive tech implementation."
         },
         {
-          "headline": "Goldman Sachs Weighs 10% Cut to Junior Banker Recruitment",
-          "body": "Goldman Sachs is considering reducing junior banker hiring by at least 10%, a move that could affect interns as early as its 2028 summer program. The prospective reduction comes as internal AI tools make routine tasks faster and more efficient.",
+          "headline": "Goldman Sachs contemplates 10% cut to junior banker recruitment amid AI productivity gains",
+          "body": "Goldman Sachs is considering reducing its junior banker and intern hiring by at least 10%. The potential cut comes as artificial intelligence tools make routine banking tasks faster and more efficient.",
           "sources": [
             {
               "name": "NewsBytes",
               "url": "https://www.newsbytesapp.com/news/business/goldman-sachs-may-cut-junior-banker-hiring-amid-ai-productivity/tldr"
             }
           ],
-          "why": "Investment banks are shifting how they value analyst labor. To stand out for future finance internships, you need to showcase judgment, communication, and financial modeling speed beyond automated tools."
+          "why": "AI is actively altering entry-level hiring models at top investment banks. Keep this in mind when mapping out your recruiting timelines and skill development for future finance internships."
         }
       ]
     },
@@ -157,12 +165,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine Researchers Model Brain Tissue Using Gel Scaffolds",
-          "body": "UC Irvine researchers developed a method to better model human brain development using engineered 3D cerebral organoids. The lab-grown stem cell clusters are placed inside engineered soft matrix environments to help scientists study neurological disease mechanisms.",
+          "headline": "7-foot-9 Olivier Rioux leads UC Irvine basketball past Northern Iowa with 18 points",
+          "body": "Olivier Rioux scored a career-high 18 points and grabbed eight rebounds in 19 minutes, helping the Anteaters secure an 89-79 win to remain unbeaten at home.",
           "sources": [
             {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html"
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
             }
           ]
         }
@@ -173,16 +181,16 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Martin Landaluce Captures Next Gen ATP Finals Title",
-          "body": "Spain's Martin Landaluce won the Next Gen ATP Finals in Reggio Calabria, defeating American Darwin Blanch 4-0, 4-2, 3-4(4), 4-2. The 20-year-old world number 71 finished the tournament undefeated and is the second Spaniard to win the event after Carlos Alcaraz.",
+          "headline": "Cruz Hewitt, 18-year-old son of Lleyton Hewitt, awarded Australian Open wildcard",
+          "body": "Cruz Hewitt has been granted a main draw wildcard for next month's Australian Open following a strong junior season that included a Wimbledon junior singles final appearance.",
           "sources": [
             {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/sport/tennis/2026/12/14/tennis-patient-landaluce-emulates-alcaraz-with-next-gen-triumph"
+              "name": "ESPN",
+              "url": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card"
             },
             {
-              "name": "Devdiscourse",
-              "url": "https://www.devdiscourse.com/article/international/4020593-tennis-landaluce-downs-blanch-to-clinch-next-gen-atp-finals-title"
+              "name": "FOX SPORTS",
+              "url": "https://www.foxsports.com.au/en-AU/news/tennis/australian-open-tennis-2026-cruz-hewitt-given-main-draw-wildcard-son-of-lleyton-to-make-grand-slam-debut/f9pxcqnc3apa1rexm6ksd71lo"
             }
           ]
         }
@@ -190,51 +198,55 @@
     }
   ],
   "term": {
-    "name": "Secondary Market",
-    "definition": "A marketplace where existing investors buy and sell securities they already own, rather than purchasing new shares directly from the issuing company. In private tech startups, secondary platforms let early employees and venture funds cash out before an initial public offering. Today's news highlights Caplight, where sellers of private OpenAI shares heavily outnumber buyers.",
+    "name": "Capital Expenditures (CapEx)",
+    "definition": "CapEx refers to the funds a company uses to acquire, upgrade, and maintain physical assets like property, industrial buildings, or tech infrastructure. In today's news, Oracle reported a massive free cash flow deficit after spending roughly $31 billion on CapEx to build out cloud capacity, showing how expensive it is to scale modern tech operations.",
     "sources": [
       {
-        "name": "Business Insider",
-        "url": "https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
       }
     ]
   },
   "serve": {
-    "headline": "Karman Industries raised $320M to cool AI data centers",
-    "body": "Karman Industries raised $320 million in a Series B round co-led by Interlagos and Riot Ventures, valuing the company at $1.6 billion. The California startup builds data center heat pumps using carbon dioxide refrigerant and turbomachinery derived from rocket engineering.",
+    "headline": "ClickHouse raised a $500 million Series E at a $25 billion valuation led by Goldman Sachs",
+    "body": "ClickHouse builds high-performance relational databases and data infrastructure tailored for AI agents. The late-stage round saw its valuation jump significantly from $15 billion in about a year.",
     "questions": [
-      "Data centers need massive cooling systems to run AI models. What other physical bottleneck around AI infrastructure could be solved by hardware startups?",
-      "Karman took engineering ideas from rockets and applied them to thermal management. What specialized tech from outside business could solve problems on campus?",
-      "With customers like Google and Microsoft already interested, how should early-stage B2B founders manage enterprise sales cycles while building hardware?"
+      "How does a database startup justify a $25 billion valuation in a cooling funding market?",
+      "What operational metrics do growth-equity investors look for when backing infrastructure plays?",
+      "How would you position ClickHouse's data solutions against traditional enterprise database providers?"
     ],
     "sources": [
       {
-        "name": "pv magazine",
-        "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round/"
+        "name": "SiliconANGLE News",
+        "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "OpenAI secondary share demand drops 30 to 1 following Anthropic's IPO.",
-      "blurb": "Data from private share platform Caplight shows sellers heavily outnumbering buyers."
+      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "blurb": "The chipmaker's stock fell 3.1% to hit its lowest close since May 2025."
     },
     {
-      "headline": "Blackstone recruits BCG partner Gaurav Jindal to head Asian AI deployment.",
-      "blurb": "He will lead tech implementation across more than 25 private equity portfolio companies."
+      "headline": "Oracle reports strong cloud demand but massive CapEx weighs on cash flow",
+      "blurb": "Heavy infrastructure spending pushed the company's free cash flow deep into negative territory."
     },
     {
-      "headline": "Goldman Sachs weighs cutting junior investment banker hiring by 10%.",
-      "blurb": "Increased analyst productivity from AI tools could reduce future intern headcounts."
+      "headline": "OpenAI unveils Skydive for voice-controlled computer automation",
+      "blurb": "The new feature lets ChatGPT control desktop applications on Mac and Windows."
     },
     {
-      "headline": "OpenAI releases GPT-6.3 Astra with an emphasis on task efficiency.",
-      "blurb": "The update focuses on cost and safety as industry voices call for a measured pace."
+      "headline": "Blackstone taps former BCG partner to lead AI deployment in Asia",
+      "blurb": "Gaurav Jindal will oversee AI-driven productivity initiatives across regional portfolio companies."
     },
     {
-      "headline": "BP sells remaining North Sea assets in a $3.6 billion transaction.",
-      "blurb": "The deal closes out more than 60 years of production ahead of the firm's Strategy Day."
+      "headline": "Goldman Sachs considers trimming junior banker hiring due to AI efficiencies",
+      "blurb": "The bank is weighing a 10% reduction as automation speeds up routine financial tasks."
     }
   ],
-  "emailQuestion": "Data centers need massive cooling systems to run AI models. What other physical bottleneck around AI infrastructure could be solved by hardware startups?"
+  "emailQuestion": "How does a database startup justify a $25 billion valuation in a cooling funding market?"
 }
