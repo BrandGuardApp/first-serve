@@ -1,69 +1,65 @@
 {
-  "id": "2026-12-15-am",
-  "slot": "morning",
+  "id": "2026-12-15-pm",
+  "slot": "evening",
   "date": "2026-12-15",
   "dateLabel": "Tue, Dec 15, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-15T16:39:49.271Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Nvidia's slide, OpenAI's new Skydive tool, and ClickHouse's massive $25B valuation.",
-  "storyCount": 11,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-16T07:57:54.394Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Sequoia backs Stripe at $159B, Berkshire cashes Coke dividends, and Rybakina wins Player of the Year.",
+  "storyCount": 10,
   "readMinutes": 4,
   "scoreboard": {
-    "asOf": "11:37 AM ET, Dec 15",
+    "asOf": "Close, Dec 15",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "6,956",
-        "change": "−0.40%",
+        "value": "6,893",
+        "change": "−1.30%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "23,357",
-        "change": "+0.21%",
-        "direction": "up"
+        "value": "23,106",
+        "change": "−0.87%",
+        "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "48,033",
-        "change": "−0.96%",
+        "value": "47,714",
+        "change": "−1.62%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.86%",
-        "change": "0 bp",
-        "direction": "flat"
+        "value": "4.84%",
+        "change": "−2 bp",
+        "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,720",
-        "change": "+0.82%",
-        "direction": "up"
+        "value": "$3,700",
+        "change": "−1.01%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Nvidia shares erase all gains since Jensen Huang's return as CEO",
-    "body": "Nvidia shares dropped 3.1% to close at $123.62 on Monday, hitting their lowest level since May 2025. The sell-off completely wiped out the gains the chipmaker accumulated after announcing Jensen Huang's return to the CEO role three weeks ago.",
+    "headline": "Sequoia creates a dedicated fund to buy Stripe shares at a $159 billion valuation",
+    "body": "Sequoia is raising billions of dollars for a new fund dedicated solely to its Stripe stake. The vehicle gives early limited partners a chance to sell their shares while allowing the venture firm to buy more. The deal values the payments giant at $159 billion as it shows no signs of planning an IPO.",
     "sources": [
       {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
       }
     ],
-    "why": "When a bellwether like Nvidia drops this sharply, it shifts market sentiment across tech stocks and signals cooling momentum in hardware investing. Watch how this affects broader equity valuations in your finance classes and potential tech investments.",
-    "kicker": "Markets and Chips",
+    "why": "This is a great real-world case study for your finance classes on how venture firms create liquidity for investors when high-performing startups choose to stay private.",
+    "kicker": "Venture Capital",
     "figures": [
       {
-        "value": "3.1%",
-        "label": "daily share price drop"
-      },
-      {
-        "value": "$123.62",
-        "label": "closing stock price"
+        "value": "$159B",
+        "label": "Stripe valuation"
       }
     ]
   },
@@ -73,26 +69,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Oracle's cloud sales surge, but heavy CapEx pushes free cash flow negative",
-          "body": "Oracle reported fiscal second-quarter revenue of $22 billion, driven by a 146% jump in cloud infrastructure sales to $10 billion. However, heavy capital expenditures resulted in a negative free cash flow of $24.4 billion for the quarter.",
+          "headline": "Berkshire Hathaway collects a $212 million dividend check from Coca-Cola",
+          "body": "Berkshire received a quarterly payout of 53 cents per share on its 400 million Coke shares, pushing its total dividends from the beverage giant to $848 million this year. The check arrived shortly after Coke appointed Howard G. Buffett, son of the late Warren Buffett and Berkshire's current chairman, to its board of directors.",
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/15/coke-coca-cola-warren-buffett-son-howard-dividends-profit/"
             }
           ],
-          "why": "This is a textbook case of massive capital expenditure scaling in enterprise tech. It is worth studying for corporate finance to see how high infrastructure spending impacts short-term cash flows."
+          "why": "It shows the sheer compounding power of holding stable, cash-generative public companies for decades, a foundational concept in fundamental investing."
         },
         {
-          "headline": "StubHub tightens terms of service amid legal costs from World Cup scam",
-          "body": "Ticket reselling giant StubHub quietly updated its user terms to make it harder for customers to challenge company policies. The change follows mounting legal expenses after a World Cup ticket scam debacle.",
+          "headline": "Fed's John Williams warns that further rate hikes are likely next year",
+          "body": "New York Federal Reserve President John Williams stated that higher borrowing costs will probably be necessary in 2027 to cool stubborn inflation. While describing economic growth as strong and the job market as solid, Williams emphasized that inflation remains persistent.",
           "sources": [
             {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599"
+              "name": "The Globe and Mail",
+              "url": "https://www.theglobeandmail.com/business/article-federal-reserve-john-williams-monetary-policy-2027/"
             }
           ],
-          "why": "A fascinating look at risk management and legal exposure in platform businesses. It highlights how consumer marketplaces protect themselves when trust and regulatory liabilities spike."
+          "why": "Higher interest rates keep debt expensive and compress startup valuations, which directly affects venture capital dealmaking and corporate hiring budgets."
         }
       ]
     },
@@ -101,30 +97,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "OpenAI launches Skydive to let ChatGPT control desktop computers by voice",
-          "body": "OpenAI released Skydive, a new computer-use feature that lets users run desktop applications through voice and text commands. The tool aims to automate daily tasks and interact with Mac and Windows software at human speed.",
+          "headline": "OpenAI pushes Congress to establish a federal agency for AI oversight",
+          "body": "OpenAI executives are in Washington proposing a new federal regulatory agency specifically designed to monitor powerful artificial intelligence systems. The company outlined the plan in a memo, stating that AI advancement should move only as quickly as humans can manage and control it.",
           "sources": [
             {
-              "name": "The Daily Star",
-              "url": "https://www.thedailystar.net/news/technology/news/openais-new-ai-tool-skydive-lets-users-operate-computers-simply-talking-4361341"
-            },
-            {
-              "name": "The Straits Times",
-              "url": "https://www.straitstimes.com/world/united-states/openai-will-let-users-control-computers-by-voice-at-human-speed"
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/world-news/us-news/sam-altman-openai-leaders-push-for-new-federal-agency-to-regulate-powerful-ai-systems-101797359907894.html"
             }
           ],
-          "why": "This represents a major shift toward agentic software workflows. Think about how this level of desktop automation could disrupt traditional SaaS business models and create new opportunities for startups."
+          "why": "If federal oversight takes hold, compliance and regulatory consulting will become massive practice areas for advisory firms helping tech clients navigate new legal rules."
         },
         {
-          "headline": "Anthropic deal sends Macquarie Technology Group shares soaring over 20%",
-          "body": "Macquarie Technology Group signed a 15-year data center capacity deal with Anthropic for its IC3 SuperWest project in Sydney. The partnership sent Macquarie's shares up more than 20%.",
+          "headline": "Google links its desktop Gemini app directly to Apple Mac services",
+          "body": "Google launched an update for its Gemini desktop application on Mac, adding direct connections to native apps including Apple Calendar, Mail, Messages, and Notes. The update allows the AI assistant to reference personal workflow tools across the desktop.",
           "sources": [
             {
-              "name": "The Motley Fool Australia",
-              "url": "https://www.fool.com.au/2026/12/15/anthropic-deal-sends-macquarie-technology-group-shares-up-more-than-20/"
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
             }
           ],
-          "why": "Infrastructure deals like this show where venture and institutional capital are flowing to support heavy AI workloads. It is a prime example of physical real estate meeting software demand."
+          "why": "Native workspace integrations make AI agents practical everyday study tools for organizing your coursework and team projects at Merage."
         }
       ]
     },
@@ -133,46 +125,30 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Blackstone hires former BCG partner Gaurav Jindal to lead AI deployment in Asia",
-          "body": "Private equity firm Blackstone has appointed former Boston Consulting Group managing director and partner Gaurav Jindal to spearhead AI integration across its portfolio companies in Asia. Based in Mumbai, Jindal will work to improve tech-driven productivity across more than 25 regional businesses.",
+          "headline": "Deloitte confirms cybersecurity breach of US employee payroll records",
+          "body": "Deloitte confirmed that hackers gained unauthorized access to internal payroll records containing personal information of staff members in its US business. The firm discovered the September 21 incident internally and notified US employees by email on December 11.",
           "sources": [
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html"
+              "name": "Mashable India",
+              "url": "https://in.mashable.com/tech/117292/deloitte-suffers-cyberattack-confirms-unauthorised-access-to-employee-payroll-records"
             },
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/blackstone-hires-bcgs-gaurav-jindal-to-lead-ai-deployment-across-asia-portfolio-companies/articleshow/136714982.cms"
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
             }
           ],
-          "why": "This career trajectory bridges elite strategy consulting and private equity operations. If you are aiming for consulting or investing, notice how firms are creating dedicated roles to drive tech implementation."
+          "why": "Cyber risk is now a boardroom-level operational risk for top consulting firms, showing why internal data security is just as critical as client-facing strategy work."
         },
         {
-          "headline": "Goldman Sachs contemplates 10% cut to junior banker recruitment amid AI productivity gains",
-          "body": "Goldman Sachs is considering reducing its junior banker and intern hiring by at least 10%. The potential cut comes as artificial intelligence tools make routine banking tasks faster and more efficient.",
+          "headline": "Report warns AI pullback in junior hiring could cost US workers $11 billion annually",
+          "body": "An economic analysis from research firm Implan estimates that slowing entry-level hiring in AI-exposed sectors could eliminate 79,500 jobs and drain $11 billion in wages each year. The report notes that reduced hiring creates ripple effects across customer-facing industries like retail, dining, and healthcare.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/goldman-sachs-may-cut-junior-banker-hiring-amid-ai-productivity/tldr"
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/ai-entry-level-hiring-slowdown-us-economy-3810761"
             }
           ],
-          "why": "AI is actively altering entry-level hiring models at top investment banks. Keep this in mind when mapping out your recruiting timelines and skill development for future finance internships."
-        }
-      ]
-    },
-    {
-      "key": "uci",
-      "title": "UC Irvine",
-      "stories": [
-        {
-          "headline": "7-foot-9 Olivier Rioux leads UC Irvine basketball past Northern Iowa with 18 points",
-          "body": "Olivier Rioux scored a career-high 18 points and grabbed eight rebounds in 19 minutes, helping the Anteaters secure an 89-79 win to remain unbeaten at home.",
-          "sources": [
-            {
-              "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
-            }
-          ]
+          "why": "To stand out in competitive business school recruiting cycles, prioritize specialized analytical judgment and hands-on case experience that AI cannot easily automate."
         }
       ]
     },
@@ -181,16 +157,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Cruz Hewitt, 18-year-old son of Lleyton Hewitt, awarded Australian Open wildcard",
-          "body": "Cruz Hewitt has been granted a main draw wildcard for next month's Australian Open following a strong junior season that included a Wimbledon junior singles final appearance.",
+          "headline": "Elena Rybakina captures her first WTA Player of the Year award",
+          "body": "World No. 1 Elena Rybakina was voted the Women's Tennis Association Player of the Year, securing more than 70% of the ballots from international tennis media.",
           "sources": [
             {
-              "name": "ESPN",
-              "url": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card"
-            },
-            {
-              "name": "FOX SPORTS",
-              "url": "https://www.foxsports.com.au/en-AU/news/tennis/australian-open-tennis-2026-cruz-hewitt-given-main-draw-wildcard-son-of-lleyton-to-make-grand-slam-debut/f9pxcqnc3apa1rexm6ksd71lo"
+              "name": "PR Newswire UK",
+              "url": "https://www.prnewswire.co.uk/news-releases/wta-names-elena-rybakina-player-of-the-year-302968065.html"
             }
           ]
         }
@@ -198,55 +170,51 @@
     }
   ],
   "term": {
-    "name": "Capital Expenditures (CapEx)",
-    "definition": "CapEx refers to the funds a company uses to acquire, upgrade, and maintain physical assets like property, industrial buildings, or tech infrastructure. In today's news, Oracle reported a massive free cash flow deficit after spending roughly $31 billion on CapEx to build out cloud capacity, showing how expensive it is to scale modern tech operations.",
+    "name": "Secondary Sale",
+    "definition": "A secondary sale happens when an existing shareholder, such as an early employee or venture capital investor, sells their equity to another private investor instead of the company issuing brand-new shares. Unlike an IPO, no new capital flows into the company's balance sheet. Firms use dedicated secondary funds to let early backers cash out when private companies choose to postpone going public.",
     "sources": [
       {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
       }
     ]
   },
   "serve": {
-    "headline": "ClickHouse raised a $500 million Series E at a $25 billion valuation led by Goldman Sachs",
-    "body": "ClickHouse builds high-performance relational databases and data infrastructure tailored for AI agents. The late-stage round saw its valuation jump significantly from $15 billion in about a year.",
+    "headline": "Goodfire raised $200M to reverse-engineer how AI models think",
+    "body": "Goodfire focuses on AI interpretability, researching the hidden internal mechanics that drive modern machine learning models. The startup raised a $200 million Series C round led by NEA at a $2.1 billion valuation, earmarking over $10 million specifically to reverse-engineer Alibaba's Qwen model.",
     "questions": [
-      "How does a database startup justify a $25 billion valuation in a cooling funding market?",
-      "What operational metrics do growth-equity investors look for when backing infrastructure plays?",
-      "How would you position ClickHouse's data solutions against traditional enterprise database providers?"
+      "When you use AI assistants for your Merage assignments, how often do you trust the output without knowing how the model reached its answer?",
+      "If enterprise AI tools remain complete black boxes, which corporate industries will be slowest to approve their use?",
+      "What kind of monitoring or audit tools could student founders build to help business clients detect software errors in AI decisions?"
     ],
     "sources": [
       {
-        "name": "SiliconANGLE News",
-        "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
-      },
-      {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "blurb": "The chipmaker's stock fell 3.1% to hit its lowest close since May 2025."
+      "headline": "Sequoia is raising a dedicated fund to buy Stripe shares at a $159 billion valuation.",
+      "blurb": "The firm is creating liquidity for early investors as the payments company continues to bypass an IPO."
     },
     {
-      "headline": "Oracle reports strong cloud demand but massive CapEx weighs on cash flow",
-      "blurb": "Heavy infrastructure spending pushed the company's free cash flow deep into negative territory."
+      "headline": "Berkshire Hathaway collected a $212 million quarterly dividend check from Coca-Cola.",
+      "blurb": "The payout brought Berkshire's annual cash return from Coke to $848 million."
     },
     {
-      "headline": "OpenAI unveils Skydive for voice-controlled computer automation",
-      "blurb": "The new feature lets ChatGPT control desktop applications on Mac and Windows."
+      "headline": "OpenAI is calling on federal lawmakers to establish an agency regulating high-level AI.",
+      "blurb": "Executives proposed that oversight should ensure model capabilities do not outpace human control."
     },
     {
-      "headline": "Blackstone taps former BCG partner to lead AI deployment in Asia",
-      "blurb": "Gaurav Jindal will oversee AI-driven productivity initiatives across regional portfolio companies."
+      "headline": "Deloitte confirmed a data breach involving personal payroll records of US staff.",
+      "blurb": "Hackers gained unauthorized access to internal files during an incident that began in September."
     },
     {
-      "headline": "Goldman Sachs considers trimming junior banker hiring due to AI efficiencies",
-      "blurb": "The bank is weighing a 10% reduction as automation speeds up routine financial tasks."
+      "headline": "Elena Rybakina was named the WTA Player of the Year for the first time.",
+      "blurb": "The World No. 1 won the honor with over 70% of the international media vote."
     }
   ],
-  "emailQuestion": "How does a database startup justify a $25 billion valuation in a cooling funding market?"
+  "emailQuestion": "When you use AI assistants for your Merage assignments, how often do you trust the output without knowing how the model reached its answer?"
 }
