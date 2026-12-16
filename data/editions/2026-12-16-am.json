@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-16-am",
+  "slot": "morning",
+  "date": "2026-12-16",
+  "dateLabel": "Wed, Dec 16, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-16T18:50:57.393Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Jensen Huang loses $102B in Nvidia plunge, McKinsey tests recruits with AI, and UCI basketball stays unbeaten.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "1:48 PM ET, Dec 16",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "6,972",
+        "change": "+1.14%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,434",
+        "change": "+1.42%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "47,988",
+        "change": "+0.57%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.89%",
+        "change": "+5 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,640",
+        "change": "−2.64%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Jensen Huang Loses $102 Billion as Nvidia Plunges Over 50%",
+    "body": "Nvidia shares have dropped by more than half over the past 70 days, wiping out roughly $102 billion of CEO Jensen Huang's personal fortune. The steep drop comes amid scrutiny over corporate governance, suspected chip smuggling to China, and broader market worries about heavy AI spending. President Trump defended Huang at the G20 summit, calling him a genius with a chip while asserting that Huang had the right to work for China if mistreated in the US.",
+    "sources": [
+      {
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com/trump-jensen-huang-right-work-for-china-treated-badly-g20-2026-12"
+      },
+      {
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+      },
+      {
+        "name": "News18",
+        "url": "https://www.news18.com/world/in-numbers-jensen-huang-loses-102-billion-in-just-70-days-nvidia-shares-crash-over-50-ws-l-10469408.html"
+      },
+      {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/explained/explained-global/jensen-huang-nvidia-scandal-timeline-affairs-chips-megaspeed-china-11007923/"
+      }
+    ],
+    "why": "Seeing the primary AI hardware supplier lose half its value shows how quickly regulatory pressure and geopolitical entanglements can reprice a market leader.",
+    "kicker": "Tech + Markets",
+    "figures": [
+      {
+        "value": "$102B",
+        "label": "Huang fortune lost"
+      },
+      {
+        "value": "50%",
+        "label": "Nvidia stock decline"
+      },
+      {
+        "value": "70 days",
+        "label": "Duration of selloff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Dow Erases 2026 Gains Amid Rate Fears and AI Spending Worries",
+          "body": "The Dow Jones Industrial Average dropped nearly 800 points to erase all of its 2026 gains. The S&P 500 fell 1.3% and the Nasdaq Composite fell 0.87% on investor worries over persistent inflation and potential Federal Reserve rate hikes.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/dow-jones-turns-negative-for-2026/story"
+            }
+          ],
+          "why": "Broad market pullbacks driven by interest rate expectations raise the cost of capital, directly hitting tech valuations and slowing public listing timelines."
+        },
+        {
+          "headline": "FDA Approves Grail's Blood Test for Multi-Cancer Screening",
+          "body": "The Food and Drug Administration cleared Galleri by Grail Inc., making it the first blood test approved to screen healthy adults aged 50 and older for dozens of cancer types. The test detects tumors before symptoms appear through a single blood draw.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/"
+            }
+          ],
+          "why": "This opens commercial reimbursement channels for liquid biopsies, establishing a new product category in preventive biotech."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Fontana Police Recover $200 Million in Stolen Nvidia Chips",
+          "body": "Police in Fontana, California arrested two men and recovered over $200 million worth of stolen Nvidia AI chips discovered inside tractor-trailers.",
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/world-news/us-news/police-in-fontana-recover-over-200-million-in-nvidia-chips-in-stolen-tractor-trailers-2-men-arrested-101797400618041.html"
+            }
+          ],
+          "why": "High market demand and tight supply have turned AI silicon into prime cargo targets right in Southern California."
+        },
+        {
+          "headline": "OpenAI Auditor Goodfire Raises $200 Million at $2.1 Billion Valuation",
+          "body": "AI interpretability startup Goodfire secured $200 million in a Series C round led by NEA. The startup audits model behavior inside frontier AI labs and plans to spend over $10 million reverse-engineering an Alibaba Qwen model.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/ai-safety-start-up-goodfire-raises-200b-at-2-1b-valuation/story"
+            },
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
+            }
+          ],
+          "why": "As foundational models grow in scale, third-party model auditing is transitioning from academic research into a heavily funded enterprise software niche."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Replaces Rehearsed Interview Questions With Live AI Role-Play",
+          "body": "McKinsey is dropping scripted 'tell me about a time when' interview questions for prospective consultants. The firm is introducing live AI role-playing scenarios to test candidate adaptability and practical reasoning under pressure.",
+          "sources": [
+            {
+              "name": "City A.M.",
+              "url": "https://www.cityam.com/ai-enters-the-interview-room-as-mckinsey-ditches-rehearsed-graduate-answers/"
+            }
+          ],
+          "why": "If you are preparing for consulting recruiting, memorizing structured behavioral stories will not work. You need to practice dynamic problem solving in live business scenarios."
+        },
+        {
+          "headline": "McKinsey Forecasts AI Will Reduce Bank Profits by Up to 10%",
+          "body": "A new McKinsey report projects that widespread AI adoption could shrink banking industry profit pools by 9% to 10% and lower average return on equity by 1% to 2%. Fierce market competition will likely force banks to pass productivity savings directly to customers.",
+          "sources": [
+            {
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/money-and-banking/banks-risk-losing-10-of-profit-pools-as-ai-adoption-intensifies-mckinsey/article71821227.ece"
+            }
+          ],
+          "why": "In finance consulting, it is critical to evaluate whether automation provides a durable competitive moat or merely sparks a price war among peers."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Olivier Rioux Leads UC Irvine Past Northern Iowa 89-79",
+          "body": "The 7-foot-9 freshman scored a career-high 18 points and pulled down eight rebounds in 19 minutes, keeping the Anteaters undefeated at home.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Sloane Stephens Eyeing Doubles Partnership With Alex Eala",
+          "body": "Former US Open champion Sloane Stephens announced that she wants to team up with Filipina rising star Alexandra Eala, who has been drawing sellout crowds worldwide during a breakout season.",
+          "sources": [
+            {
+              "name": "The Manila Times",
+              "url": "https://www.manilatimes.net/2026/12/16/sports/stephens-keen-on-pairing-with-eala/2490322"
+            },
+            {
+              "name": "SPORTbible",
+              "url": "https://www.sportbible.com/tennis/alex-eala-sloane-stephens-tennis-doubles-partner-offer-rising-star-560174-20261215"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Return on Equity (ROE)",
+    "definition": "Return on equity measures how efficiently a company turns shareholders' capital into net profit. It is calculated by dividing net income by total shareholders' equity. Today, McKinsey projected that banking ROE could fall by 1% to 2% as AI efficiencies get competed away and passed along to customers.",
+    "sources": [
+      {
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/banks-risk-losing-10-of-profit-pools-as-ai-adoption-intensifies-mckinsey/article71821227.ece"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Freebuff raised $15M to fund free AI coding tools through ads",
+    "body": "The Y Combinator-backed startup raised a $15 million Series A round to support its AI assistant and coding agent. The platform relies on text advertisements to cover model compute costs, claiming one million users and a $7.5 million annual run rate.",
+    "questions": [
+      "Would you put up with banner ads inside your coding workspace or study apps to get free access to frontier AI models?",
+      "How can an ad-funded software startup defend its margins against subsidized student plans from big tech platforms?",
+      "What recurring academic tasks at UCI have high daily usage but low student willingness to pay?"
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Jensen Huang loses $102 billion as Nvidia stock drops over 50%.",
+      "blurb": "The selloff over 70 days follows regulatory scrutiny, chip smuggling claims, and investor unease over AI spending."
+    },
+    {
+      "headline": "McKinsey ditches standard behavioral interview questions for live AI role-play.",
+      "blurb": "Aspiring consultants will face interactive AI simulations rather than memorized situational responses."
+    },
+    {
+      "headline": "The Dow turns negative for 2026 after dropping nearly 800 points.",
+      "blurb": "Persistent inflation and expectations of more interest rate hikes pulled down major stock indices."
+    },
+    {
+      "headline": "The FDA clears Grail's Galleri multi-cancer screening blood test.",
+      "blurb": "It is the first approved blood test to screen healthy adults aged 50 and older for dozens of cancer types."
+    },
+    {
+      "headline": "Olivier Rioux posts 18 points as UC Irvine basketball beats Northern Iowa.",
+      "blurb": "The 7-foot-9 freshman led the Anteaters to an 89-79 win to stay undefeated at home."
+    }
+  ],
+  "emailQuestion": "Would you put up with banner ads inside your coding workspace or study apps to get free access to frontier AI models?"
+}
