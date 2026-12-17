@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-16-pm",
-  "slot": "evening",
-  "date": "2026-12-16",
-  "dateLabel": "Wed, Dec 16, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-17T07:05:32.155Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Google settles with FTC, Micron surges ahead of earnings, and more.",
+  "id": "2026-12-17-am",
+  "slot": "morning",
+  "date": "2026-12-17",
+  "dateLabel": "Thu, Dec 17, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-17T14:16:08.381Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "US Senate scrutinizes Nvidia chip leaks, Amazon warns on NYC bill, and Bain tracks AI in banking.",
   "storyCount": 11,
   "readMinutes": 3,
   "scoreboard": {
@@ -33,33 +33,41 @@
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.89%",
-        "change": "+6 bp",
+        "value": "4.95%",
+        "change": "+5 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,702",
-        "change": "+1.73%",
+        "value": "$3,694",
+        "change": "+1.50%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Google Reaches Record $1 Billion FTC Settlement Over AI Features",
-    "body": "Google must let schools switch to a version of its search engine without AI features under a record $1 billion settlement with the Federal Trade Commission. Chris Phillips, vice president and general manager of Google's education division, confirmed the reversal.",
+    "headline": "US Senate Prepares to Question Commerce Chief Over $1.2 Billion Nvidia Chip Smuggling",
+    "body": "State Department officials flagged a systemic network smuggling advanced Nvidia microchips through Taiwan into China. US Commerce Secretary Howard Lutnick faces a Senate hearing Thursday over questions about lax enforcement of export restrictions.",
     "sources": [
       {
-        "name": "NBC News",
-        "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+      },
+      {
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com/world/united-states/us-senate-prepares-to-grill-commerce-chief-lutnick-over-nvidia-scandal-and-more-14067286.html"
+      },
+      {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html"
       }
     ],
-    "why": "Understanding how regulatory pressure and antitrust actions shift product strategy will matter when you look at tech industry business models in your management and strategy classes.",
-    "kicker": "Business + Regulation",
+    "why": "Understanding regulatory enforcement gaps in global tech policy helps you evaluate supply chain vulnerabilities for major semiconductor holdings.",
+    "kicker": "TECH POLICY + GEOPOLITICS",
     "figures": [
       {
-        "value": "$1B",
-        "label": "settlement amount"
+        "value": "$1.2B",
+        "label": "diverted microchips and hardware"
       }
     ]
   },
@@ -69,26 +77,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Micron Shares Rally on Expanded Apple Deal Ahead of Earnings",
-          "body": "Micron Technology stock jumped ahead of its earnings report after announcing a new, expanded set of agreements with Apple centred on memory chips.",
+          "headline": "Senate Passes Bill Banning Chinese Connected Vehicles Through 2042",
+          "body": "The Connected Vehicle Security Act of 2026 restricts Chinese-made connected vehicles and technology from being imported, sold, or manufactured in the US for sixteen years.",
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
             }
           ],
-          "why": "It is a great real-world example of how supply chain partnerships and major customer deals can drive stock momentum right before a crucial earnings release."
+          "why": "If you are studying trade policy or auto sector valuations in business class, protectionist legislation directly impacts how domestic firms face foreign competition."
         },
         {
-          "headline": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal",
-          "body": "Rocket Lab is moving forward with its plan to acquire Iridium Communications to pair a satellite network with its launch business, though investors remain cautious.",
+          "headline": "Amazon CEO Warns NYC Delivery Bill Could Cost 5,000 Jobs",
+          "body": "Amazon Chief Executive Andy Jassy criticized a New York City delivery protection bill backed by Mayor Zohran Mamdani. Amazon warns the proposed per-order fee could force the company to move delivery operations outside the city.",
           "sources": [
             {
-              "name": "Barron's",
-              "url": "https://www.barrons.com/articles/rocket-lab-stock-price-iridium-deal-spacex-68247855"
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/amazon-nyc-delivery-protection-act-andy-jassy-zohran-mamdani-2026-12"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas"
             }
           ],
-          "why": "This is a fascinating case study in aerospace M&A strategy and how public markets evaluate horizontal integration in capital-intensive sectors."
+          "why": "It provides a clear case study on how local municipal regulations hit e-commerce unit economics and logistics networks."
         }
       ]
     },
@@ -97,30 +109,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Adobe Adds Toggle to Disable Generative AI in Creative Cloud Apps",
-          "body": "After heavily integrating generative features, Adobe is now giving users the ability to block them entirely following ongoing debates over AI fakery and labeling.",
+          "headline": "Apple Quietly Pulls Back Retail Support for Vision Pro",
+          "body": "Only 3 out of 269 Apple retail stores still stock the Vision Pro headset. Retail staff say the device is fading away after struggling to generate sustained consumer interest.",
           "sources": [
             {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
             }
           ],
-          "why": "It shows how enterprise software companies must adapt when user pushback and authenticity concerns threaten product adoption."
+          "why": "Tracking early product cycles helps you assess hardware bets and understand when big tech pivot away from slow-selling consumer products."
         },
         {
-          "headline": "California Police Recover $200 Million in Stolen Nvidia Chips",
-          "body": "Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia computing chips after chasing down a hijacked tractor-trailer.",
+          "headline": "OpenAI Develops Skydive to Control Computers via Voice Commands",
+          "body": "OpenAI is building a system named Skydive that lets users control desktop computers using voice. The technology handles clicking, scrolling, and typing based on verbal instructions.",
           "sources": [
             {
-              "name": "The New Indian Express",
-              "url": "https://www.newindianexpress.com/business/2026/Dec/16/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips"
-            },
-            {
-              "name": "Wccftech",
-              "url": "https://wccftech.com/nvidia-chip-heist-worth-200-million-unravels-after-one-stolen-tractor-trailer-leads-police-to-two-more-trucks-and-a-sophisticated-criminal-syndicate/"
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/skydive-openai039s-plan-to-let-you-use-your-voice-instead-of-a-mouse"
             }
           ],
-          "why": "As hardware supply constraints dictate tech valuations, physical logistics and high-stakes supply chain security have become massive operational risks."
+          "why": "As voice navigation replaces standard desktop interfaces, new startup opportunities will open up for software workflow tools."
         }
       ]
     },
@@ -129,26 +137,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey Replaces Rehearsed Interview Questions With Live AI Role-Play",
-          "body": "Management consultancy giant McKinsey is ditching traditional behavioral interview questions in favor of live AI role-play to test candidate skills.",
+          "headline": "Bain Finds Only 9% of Companies Have Reworked Talent Systems for AI",
+          "body": "A report by Bain & Company shows that while 69% of large organizations track AI costs, only about a quarter evaluate whether employees have the judgment to oversee AI outputs properly.",
           "sources": [
             {
-              "name": "City A.M.",
-              "url": "https://www.cityam.com/ai-enters-the-interview-room-as-mckinsey-ditches-rehearsed-graduate-answers/"
+              "name": "HRM Asia",
+              "url": "https://hrmasia.com/only-9-of-organisations-have-reworked-their-talent-systems-for-ai-bain-finds/"
             }
           ],
-          "why": "If you are aiming for consulting internships, expect your interview prep to shift from memorizing stories to handling dynamic, real-time AI simulations."
+          "why": "In consulting case interviews, pointing out that corporate AI adoption lacks human oversight systems demonstrates strong strategic thinking."
         },
         {
-          "headline": "McKinsey Forecasts AI Will Reduce Bank Profits by Up to 10%",
-          "body": "A new McKinsey report warns that wider adoption of AI could reduce banking profit pools by 9 to 10 percent as institutions pass cost savings on to customers.",
+          "headline": "Bain Study Warns AI Will Weaken Customer Loyalty in Banking",
+          "body": "Bain & Company reports that AI tools will make it easier for customers to compare financial products and switch banks over the next five years, putting pressure on traditional profit margins.",
           "sources": [
             {
-              "name": "Devdiscourse",
-              "url": "https://www.devdiscourse.com/article/business/4021858-ai-adoption-could-shrink-bank-profit-pools-by-9-10-cut-average-roe-by-1-2-mckinsey"
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/ai-to-reshape-banking-competition-weaken-customer-loyalty-over-next-five-years-bain/"
             }
           ],
-          "why": "This highlights how operational efficiency in financial services often compresses margins rather than padding the bottom line due to intense market competition."
+          "why": "If you target financial services consulting or banking internships, expect strategy work to focus on customer retention against AI comparison tools."
         }
       ]
     },
@@ -157,12 +165,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "Nicole Nelson Swapped Academia for Writing Novels",
-          "body": "The author of \"Family Language\" earned her Ph.D. in linguistics and spent years teaching at institutions including UC Irvine before turning to fiction.",
+          "headline": "7-Foot-9 Olivier Rioux Leads UC Irvine Past Northern Iowa",
+          "body": "Anteaters freshman center Olivier Rioux scored a career-high 18 points and grabbed eight rebounds in 19 minutes during an 89-79 win over Northern Iowa, keeping UCI undefeated at home.",
           "sources": [
             {
               "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/12/15/orange-county-author-nicole-nelson-swapped-academia-for-writing-novels/"
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
             }
           ]
         }
@@ -173,12 +181,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Former ATP Star Maxime Cressy Earns UCLA Degree",
-          "body": "Former ATP World No. 31 Maxime Cressy has officially graduated from UCLA with a mathematics economics degree after stepping away from tennis due to a back injury.",
+          "headline": "Martín Landaluce Wins 2026 Next Gen ATP Finals Title",
+          "body": "Spanish teenager Martín Landaluce defeated Darwin Blanch to capture the Next Gen ATP Finals trophy in Jeddah.",
           "sources": [
             {
-              "name": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/sports/tennis/top-stories/meet-maxime-cressy-former-atp-world-no-31-who-faced-nadal-and-djokovic-earns-ucla-mathematics-degree-after-back-injury-exit/articleshow/136792722.cms"
+              "name": "Sports Illustrated",
+              "url": "https://www.si.com/tennis/tennis-mailbag-was-star-born-2026-next-gen-atp-finals"
             }
           ]
         }
@@ -186,47 +194,59 @@
     }
   ],
   "term": {
-    "name": "Put Spread",
-    "definition": "An options strategy used to limit potential losses during a market downturn by buying a put option at a specific strike price while selling another put at a lower strike price. Traders use this when they expect a pullback in tech stocks, like the recent Nasdaq correction, but want to cap the cost of their portfolio protection.",
+    "name": "Export Controls",
+    "definition": "Government regulations that limit the export of specific goods, software, or technology to protect national security. In the technology sector, strict export controls aim to prevent rival nations from acquiring advanced microchips and AI hardware.",
     "sources": [
       {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html"
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+      },
+      {
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com/world/united-states/us-senate-prepares-to-grill-commerce-chief-lutnick-over-nvidia-scandal-and-more-14067286.html"
+      },
+      {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html"
       }
     ]
   },
   "serve": {
-    "headline": "MemStera raised €2.5M to build photonic memory running entirely on light",
-    "body": "The Dutch deep tech startup secured pre-seed funding led by Positron Ventures to develop memory technology that stores and retrieves data without converting light back into electrical signals. It aims to eliminate major computing bottlenecks by operating over 1,000 times faster than high-bandwidth memory.",
+    "headline": "Coinflow raised $42M to speed up payouts for AI agent shopping",
+    "body": "Coinflow builds payments infrastructure that allows merchants to accept traditional credit cards and wire transfers while settling transactions instantly using stablecoins. The $42 million round values the startup at over $500 million.",
     "questions": [
-      "How do you pitch deep tech hardware to investors who usually favor asset-light software startups?",
-      "What is your go-to-market strategy when your target customers are massive chipmakers with entrenched supply chains?",
-      "How would you price a breakthrough product that operates 1,000 times faster than existing market alternatives?"
+      "Why might AI agents buying products on behalf of users require faster payment settlement than human shoppers?",
+      "How do stablecoin rails lower payment fees for merchants compared to standard credit card networks?",
+      "What campus service at UCI could be improved by using automated, instant payment payouts?"
     ],
     "sources": [
       {
-        "name": "TechStartups.com",
-        "url": "https://techstartups.com/2026/12/16/dutch-startup-memstera-raises-e2-5m-to-build-photonic-memory-that-runs-entirely-on-light/"
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Google settled with the FTC for $1 billion.",
-      "blurb": "The tech giant must offer schools a version of search without built-in AI features."
+      "headline": "Senate to grill Commerce chief over $1.2B Nvidia chip leak",
+      "blurb": "State Dept cables uncovered a massive smuggling network sending chips to China."
     },
     {
-      "headline": "Micron stock surged ahead of earnings.",
-      "blurb": "An expanded partnership with Apple gave the memory chipmaker a timely boost."
+      "headline": "Senate passes 16-year ban on Chinese connected vehicles",
+      "blurb": "The bill restricts imports and US sales of foreign adversary auto tech through 2042."
     },
     {
-      "headline": "Adobe made its generative AI optional.",
-      "blurb": "Users can now block the tools entirely following mounting authenticity concerns."
+      "headline": "Apple scales back retail footprint for Vision Pro",
+      "blurb": "Only 3 out of 269 stores still stock the headset as retail support fades."
     },
     {
-      "headline": "McKinsey is changing up consulting interviews.",
-      "blurb": "The firm is dropping rehearsed questions for live AI role-play scenarios."
+      "headline": "Bain finds only 9% of firms reworked talent systems for AI",
+      "blurb": "Most companies track AI spend but fail to evaluate if staff can oversee the outputs."
+    },
+    {
+      "headline": "7-foot-9 Olivier Rioux leads UCI basketball past Northern Iowa",
+      "blurb": "Rioux scored 18 points to keep the Anteaters unbeaten at home."
     }
   ],
-  "emailQuestion": "How do you pitch deep tech hardware to investors who usually favor asset-light software startups?"
+  "emailQuestion": "Why might AI agents buying products on behalf of users require faster payment settlement than human shoppers?"
 }

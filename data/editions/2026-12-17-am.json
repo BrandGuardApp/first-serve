@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-17-am",
+  "slot": "morning",
+  "date": "2026-12-17",
+  "dateLabel": "Thu, Dec 17, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-17T14:16:08.381Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "US Senate scrutinizes Nvidia chip leaks, Amazon warns on NYC bill, and Bain tracks AI in banking.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 16",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "6,974",
+        "change": "−0.15%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,448",
+        "change": "+1.48%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "47,916",
+        "change": "−1.20%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.95%",
+        "change": "+5 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,694",
+        "change": "+1.50%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "US Senate Prepares to Question Commerce Chief Over $1.2 Billion Nvidia Chip Smuggling",
+    "body": "State Department officials flagged a systemic network smuggling advanced Nvidia microchips through Taiwan into China. US Commerce Secretary Howard Lutnick faces a Senate hearing Thursday over questions about lax enforcement of export restrictions.",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+      },
+      {
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com/world/united-states/us-senate-prepares-to-grill-commerce-chief-lutnick-over-nvidia-scandal-and-more-14067286.html"
+      },
+      {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html"
+      }
+    ],
+    "why": "Understanding regulatory enforcement gaps in global tech policy helps you evaluate supply chain vulnerabilities for major semiconductor holdings.",
+    "kicker": "TECH POLICY + GEOPOLITICS",
+    "figures": [
+      {
+        "value": "$1.2B",
+        "label": "diverted microchips and hardware"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Senate Passes Bill Banning Chinese Connected Vehicles Through 2042",
+          "body": "The Connected Vehicle Security Act of 2026 restricts Chinese-made connected vehicles and technology from being imported, sold, or manufactured in the US for sixteen years.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+            }
+          ],
+          "why": "If you are studying trade policy or auto sector valuations in business class, protectionist legislation directly impacts how domestic firms face foreign competition."
+        },
+        {
+          "headline": "Amazon CEO Warns NYC Delivery Bill Could Cost 5,000 Jobs",
+          "body": "Amazon Chief Executive Andy Jassy criticized a New York City delivery protection bill backed by Mayor Zohran Mamdani. Amazon warns the proposed per-order fee could force the company to move delivery operations outside the city.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/amazon-nyc-delivery-protection-act-andy-jassy-zohran-mamdani-2026-12"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas"
+            }
+          ],
+          "why": "It provides a clear case study on how local municipal regulations hit e-commerce unit economics and logistics networks."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Apple Quietly Pulls Back Retail Support for Vision Pro",
+          "body": "Only 3 out of 269 Apple retail stores still stock the Vision Pro headset. Retail staff say the device is fading away after struggling to generate sustained consumer interest.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+            }
+          ],
+          "why": "Tracking early product cycles helps you assess hardware bets and understand when big tech pivot away from slow-selling consumer products."
+        },
+        {
+          "headline": "OpenAI Develops Skydive to Control Computers via Voice Commands",
+          "body": "OpenAI is building a system named Skydive that lets users control desktop computers using voice. The technology handles clicking, scrolling, and typing based on verbal instructions.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/skydive-openai039s-plan-to-let-you-use-your-voice-instead-of-a-mouse"
+            }
+          ],
+          "why": "As voice navigation replaces standard desktop interfaces, new startup opportunities will open up for software workflow tools."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Bain Finds Only 9% of Companies Have Reworked Talent Systems for AI",
+          "body": "A report by Bain & Company shows that while 69% of large organizations track AI costs, only about a quarter evaluate whether employees have the judgment to oversee AI outputs properly.",
+          "sources": [
+            {
+              "name": "HRM Asia",
+              "url": "https://hrmasia.com/only-9-of-organisations-have-reworked-their-talent-systems-for-ai-bain-finds/"
+            }
+          ],
+          "why": "In consulting case interviews, pointing out that corporate AI adoption lacks human oversight systems demonstrates strong strategic thinking."
+        },
+        {
+          "headline": "Bain Study Warns AI Will Weaken Customer Loyalty in Banking",
+          "body": "Bain & Company reports that AI tools will make it easier for customers to compare financial products and switch banks over the next five years, putting pressure on traditional profit margins.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/ai-to-reshape-banking-competition-weaken-customer-loyalty-over-next-five-years-bain/"
+            }
+          ],
+          "why": "If you target financial services consulting or banking internships, expect strategy work to focus on customer retention against AI comparison tools."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "7-Foot-9 Olivier Rioux Leads UC Irvine Past Northern Iowa",
+          "body": "Anteaters freshman center Olivier Rioux scored a career-high 18 points and grabbed eight rebounds in 19 minutes during an 89-79 win over Northern Iowa, keeping UCI undefeated at home.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Martín Landaluce Wins 2026 Next Gen ATP Finals Title",
+          "body": "Spanish teenager Martín Landaluce defeated Darwin Blanch to capture the Next Gen ATP Finals trophy in Jeddah.",
+          "sources": [
+            {
+              "name": "Sports Illustrated",
+              "url": "https://www.si.com/tennis/tennis-mailbag-was-star-born-2026-next-gen-atp-finals"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Export Controls",
+    "definition": "Government regulations that limit the export of specific goods, software, or technology to protect national security. In the technology sector, strict export controls aim to prevent rival nations from acquiring advanced microchips and AI hardware.",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+      },
+      {
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com/world/united-states/us-senate-prepares-to-grill-commerce-chief-lutnick-over-nvidia-scandal-and-more-14067286.html"
+      },
+      {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Coinflow raised $42M to speed up payouts for AI agent shopping",
+    "body": "Coinflow builds payments infrastructure that allows merchants to accept traditional credit cards and wire transfers while settling transactions instantly using stablecoins. The $42 million round values the startup at over $500 million.",
+    "questions": [
+      "Why might AI agents buying products on behalf of users require faster payment settlement than human shoppers?",
+      "How do stablecoin rails lower payment fees for merchants compared to standard credit card networks?",
+      "What campus service at UCI could be improved by using automated, instant payment payouts?"
+    ],
+    "sources": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Senate to grill Commerce chief over $1.2B Nvidia chip leak",
+      "blurb": "State Dept cables uncovered a massive smuggling network sending chips to China."
+    },
+    {
+      "headline": "Senate passes 16-year ban on Chinese connected vehicles",
+      "blurb": "The bill restricts imports and US sales of foreign adversary auto tech through 2042."
+    },
+    {
+      "headline": "Apple scales back retail footprint for Vision Pro",
+      "blurb": "Only 3 out of 269 stores still stock the headset as retail support fades."
+    },
+    {
+      "headline": "Bain finds only 9% of firms reworked talent systems for AI",
+      "blurb": "Most companies track AI spend but fail to evaluate if staff can oversee the outputs."
+    },
+    {
+      "headline": "7-foot-9 Olivier Rioux leads UCI basketball past Northern Iowa",
+      "blurb": "Rioux scored 18 points to keep the Anteaters unbeaten at home."
+    }
+  ],
+  "emailQuestion": "Why might AI agents buying products on behalf of users require faster payment settlement than human shoppers?"
+}
