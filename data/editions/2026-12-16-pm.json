@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-16-pm",
+  "slot": "evening",
+  "date": "2026-12-16",
+  "dateLabel": "Wed, Dec 16, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-17T07:05:32.155Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Google settles with FTC, Micron surges ahead of earnings, and more.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 16",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "6,974",
+        "change": "−0.15%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,448",
+        "change": "+1.48%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "47,916",
+        "change": "−1.20%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.89%",
+        "change": "+6 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,702",
+        "change": "+1.73%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Google Reaches Record $1 Billion FTC Settlement Over AI Features",
+    "body": "Google must let schools switch to a version of its search engine without AI features under a record $1 billion settlement with the Federal Trade Commission. Chris Phillips, vice president and general manager of Google's education division, confirmed the reversal.",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
+      }
+    ],
+    "why": "Understanding how regulatory pressure and antitrust actions shift product strategy will matter when you look at tech industry business models in your management and strategy classes.",
+    "kicker": "Business + Regulation",
+    "figures": [
+      {
+        "value": "$1B",
+        "label": "settlement amount"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Micron Shares Rally on Expanded Apple Deal Ahead of Earnings",
+          "body": "Micron Technology stock jumped ahead of its earnings report after announcing a new, expanded set of agreements with Apple centred on memory chips.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+            }
+          ],
+          "why": "It is a great real-world example of how supply chain partnerships and major customer deals can drive stock momentum right before a crucial earnings release."
+        },
+        {
+          "headline": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal",
+          "body": "Rocket Lab is moving forward with its plan to acquire Iridium Communications to pair a satellite network with its launch business, though investors remain cautious.",
+          "sources": [
+            {
+              "name": "Barron's",
+              "url": "https://www.barrons.com/articles/rocket-lab-stock-price-iridium-deal-spacex-68247855"
+            }
+          ],
+          "why": "This is a fascinating case study in aerospace M&A strategy and how public markets evaluate horizontal integration in capital-intensive sectors."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Adobe Adds Toggle to Disable Generative AI in Creative Cloud Apps",
+          "body": "After heavily integrating generative features, Adobe is now giving users the ability to block them entirely following ongoing debates over AI fakery and labeling.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+            }
+          ],
+          "why": "It shows how enterprise software companies must adapt when user pushback and authenticity concerns threaten product adoption."
+        },
+        {
+          "headline": "California Police Recover $200 Million in Stolen Nvidia Chips",
+          "body": "Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia computing chips after chasing down a hijacked tractor-trailer.",
+          "sources": [
+            {
+              "name": "The New Indian Express",
+              "url": "https://www.newindianexpress.com/business/2026/Dec/16/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips"
+            },
+            {
+              "name": "Wccftech",
+              "url": "https://wccftech.com/nvidia-chip-heist-worth-200-million-unravels-after-one-stolen-tractor-trailer-leads-police-to-two-more-trucks-and-a-sophisticated-criminal-syndicate/"
+            }
+          ],
+          "why": "As hardware supply constraints dictate tech valuations, physical logistics and high-stakes supply chain security have become massive operational risks."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Replaces Rehearsed Interview Questions With Live AI Role-Play",
+          "body": "Management consultancy giant McKinsey is ditching traditional behavioral interview questions in favor of live AI role-play to test candidate skills.",
+          "sources": [
+            {
+              "name": "City A.M.",
+              "url": "https://www.cityam.com/ai-enters-the-interview-room-as-mckinsey-ditches-rehearsed-graduate-answers/"
+            }
+          ],
+          "why": "If you are aiming for consulting internships, expect your interview prep to shift from memorizing stories to handling dynamic, real-time AI simulations."
+        },
+        {
+          "headline": "McKinsey Forecasts AI Will Reduce Bank Profits by Up to 10%",
+          "body": "A new McKinsey report warns that wider adoption of AI could reduce banking profit pools by 9 to 10 percent as institutions pass cost savings on to customers.",
+          "sources": [
+            {
+              "name": "Devdiscourse",
+              "url": "https://www.devdiscourse.com/article/business/4021858-ai-adoption-could-shrink-bank-profit-pools-by-9-10-cut-average-roe-by-1-2-mckinsey"
+            }
+          ],
+          "why": "This highlights how operational efficiency in financial services often compresses margins rather than padding the bottom line due to intense market competition."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Nicole Nelson Swapped Academia for Writing Novels",
+          "body": "The author of \"Family Language\" earned her Ph.D. in linguistics and spent years teaching at institutions including UC Irvine before turning to fiction.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/15/orange-county-author-nicole-nelson-swapped-academia-for-writing-novels/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Former ATP Star Maxime Cressy Earns UCLA Degree",
+          "body": "Former ATP World No. 31 Maxime Cressy has officially graduated from UCLA with a mathematics economics degree after stepping away from tennis due to a back injury.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/tennis/top-stories/meet-maxime-cressy-former-atp-world-no-31-who-faced-nadal-and-djokovic-earns-ucla-mathematics-degree-after-back-injury-exit/articleshow/136792722.cms"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Put Spread",
+    "definition": "An options strategy used to limit potential losses during a market downturn by buying a put option at a specific strike price while selling another put at a lower strike price. Traders use this when they expect a pullback in tech stocks, like the recent Nasdaq correction, but want to cap the cost of their portfolio protection.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "MemStera raised €2.5M to build photonic memory running entirely on light",
+    "body": "The Dutch deep tech startup secured pre-seed funding led by Positron Ventures to develop memory technology that stores and retrieves data without converting light back into electrical signals. It aims to eliminate major computing bottlenecks by operating over 1,000 times faster than high-bandwidth memory.",
+    "questions": [
+      "How do you pitch deep tech hardware to investors who usually favor asset-light software startups?",
+      "What is your go-to-market strategy when your target customers are massive chipmakers with entrenched supply chains?",
+      "How would you price a breakthrough product that operates 1,000 times faster than existing market alternatives?"
+    ],
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/16/dutch-startup-memstera-raises-e2-5m-to-build-photonic-memory-that-runs-entirely-on-light/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Google settled with the FTC for $1 billion.",
+      "blurb": "The tech giant must offer schools a version of search without built-in AI features."
+    },
+    {
+      "headline": "Micron stock surged ahead of earnings.",
+      "blurb": "An expanded partnership with Apple gave the memory chipmaker a timely boost."
+    },
+    {
+      "headline": "Adobe made its generative AI optional.",
+      "blurb": "Users can now block the tools entirely following mounting authenticity concerns."
+    },
+    {
+      "headline": "McKinsey is changing up consulting interviews.",
+      "blurb": "The firm is dropping rehearsed questions for live AI role-play scenarios."
+    }
+  ],
+  "emailQuestion": "How do you pitch deep tech hardware to investors who usually favor asset-light software startups?"
+}

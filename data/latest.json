@@ -1,85 +1,65 @@
 {
-  "id": "2026-12-16-am",
-  "slot": "morning",
+  "id": "2026-12-16-pm",
+  "slot": "evening",
   "date": "2026-12-16",
   "dateLabel": "Wed, Dec 16, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-16T18:50:57.393Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Jensen Huang loses $102B in Nvidia plunge, McKinsey tests recruits with AI, and UCI basketball stays unbeaten.",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-17T07:05:32.155Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Google settles with FTC, Micron surges ahead of earnings, and more.",
   "storyCount": 11,
-  "readMinutes": 4,
+  "readMinutes": 3,
   "scoreboard": {
-    "asOf": "1:48 PM ET, Dec 16",
+    "asOf": "Close, Dec 16",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "6,972",
-        "change": "+1.14%",
-        "direction": "up"
+        "value": "6,974",
+        "change": "−0.15%",
+        "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "23,434",
-        "change": "+1.42%",
+        "value": "23,448",
+        "change": "+1.48%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "47,988",
-        "change": "+0.57%",
-        "direction": "up"
+        "value": "47,916",
+        "change": "−1.20%",
+        "direction": "down"
       },
       {
         "name": "10-yr Treasury",
         "value": "4.89%",
-        "change": "+5 bp",
+        "change": "+6 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,640",
-        "change": "−2.64%",
-        "direction": "down"
+        "value": "$3,702",
+        "change": "+1.73%",
+        "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Jensen Huang Loses $102 Billion as Nvidia Plunges Over 50%",
-    "body": "Nvidia shares have dropped by more than half over the past 70 days, wiping out roughly $102 billion of CEO Jensen Huang's personal fortune. The steep drop comes amid scrutiny over corporate governance, suspected chip smuggling to China, and broader market worries about heavy AI spending. President Trump defended Huang at the G20 summit, calling him a genius with a chip while asserting that Huang had the right to work for China if mistreated in the US.",
+    "headline": "Google Reaches Record $1 Billion FTC Settlement Over AI Features",
+    "body": "Google must let schools switch to a version of its search engine without AI features under a record $1 billion settlement with the Federal Trade Commission. Chris Phillips, vice president and general manager of Google's education division, confirmed the reversal.",
     "sources": [
       {
-        "name": "Business Insider",
-        "url": "https://www.businessinsider.com/trump-jensen-huang-right-work-for-china-treated-badly-g20-2026-12"
-      },
-      {
-        "name": "Fox News",
-        "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
-      },
-      {
-        "name": "News18",
-        "url": "https://www.news18.com/world/in-numbers-jensen-huang-loses-102-billion-in-just-70-days-nvidia-shares-crash-over-50-ws-l-10469408.html"
-      },
-      {
-        "name": "The Indian Express",
-        "url": "https://indianexpress.com/article/explained/explained-global/jensen-huang-nvidia-scandal-timeline-affairs-chips-megaspeed-china-11007923/"
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
       }
     ],
-    "why": "Seeing the primary AI hardware supplier lose half its value shows how quickly regulatory pressure and geopolitical entanglements can reprice a market leader.",
-    "kicker": "Tech + Markets",
+    "why": "Understanding how regulatory pressure and antitrust actions shift product strategy will matter when you look at tech industry business models in your management and strategy classes.",
+    "kicker": "Business + Regulation",
     "figures": [
       {
-        "value": "$102B",
-        "label": "Huang fortune lost"
-      },
-      {
-        "value": "50%",
-        "label": "Nvidia stock decline"
-      },
-      {
-        "value": "70 days",
-        "label": "Duration of selloff"
+        "value": "$1B",
+        "label": "settlement amount"
       }
     ]
   },
@@ -89,26 +69,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Dow Erases 2026 Gains Amid Rate Fears and AI Spending Worries",
-          "body": "The Dow Jones Industrial Average dropped nearly 800 points to erase all of its 2026 gains. The S&P 500 fell 1.3% and the Nasdaq Composite fell 0.87% on investor worries over persistent inflation and potential Federal Reserve rate hikes.",
+          "headline": "Micron Shares Rally on Expanded Apple Deal Ahead of Earnings",
+          "body": "Micron Technology stock jumped ahead of its earnings report after announcing a new, expanded set of agreements with Apple centred on memory chips.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/dow-jones-turns-negative-for-2026/story"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
             }
           ],
-          "why": "Broad market pullbacks driven by interest rate expectations raise the cost of capital, directly hitting tech valuations and slowing public listing timelines."
+          "why": "It is a great real-world example of how supply chain partnerships and major customer deals can drive stock momentum right before a crucial earnings release."
         },
         {
-          "headline": "FDA Approves Grail's Blood Test for Multi-Cancer Screening",
-          "body": "The Food and Drug Administration cleared Galleri by Grail Inc., making it the first blood test approved to screen healthy adults aged 50 and older for dozens of cancer types. The test detects tumors before symptoms appear through a single blood draw.",
+          "headline": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal",
+          "body": "Rocket Lab is moving forward with its plan to acquire Iridium Communications to pair a satellite network with its launch business, though investors remain cautious.",
           "sources": [
             {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/"
+              "name": "Barron's",
+              "url": "https://www.barrons.com/articles/rocket-lab-stock-price-iridium-deal-spacex-68247855"
             }
           ],
-          "why": "This opens commercial reimbursement channels for liquid biopsies, establishing a new product category in preventive biotech."
+          "why": "This is a fascinating case study in aerospace M&A strategy and how public markets evaluate horizontal integration in capital-intensive sectors."
         }
       ]
     },
@@ -117,30 +97,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Fontana Police Recover $200 Million in Stolen Nvidia Chips",
-          "body": "Police in Fontana, California arrested two men and recovered over $200 million worth of stolen Nvidia AI chips discovered inside tractor-trailers.",
+          "headline": "Adobe Adds Toggle to Disable Generative AI in Creative Cloud Apps",
+          "body": "After heavily integrating generative features, Adobe is now giving users the ability to block them entirely following ongoing debates over AI fakery and labeling.",
           "sources": [
             {
-              "name": "Hindustan Times",
-              "url": "https://www.hindustantimes.com/world-news/us-news/police-in-fontana-recover-over-200-million-in-nvidia-chips-in-stolen-tractor-trailers-2-men-arrested-101797400618041.html"
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
             }
           ],
-          "why": "High market demand and tight supply have turned AI silicon into prime cargo targets right in Southern California."
+          "why": "It shows how enterprise software companies must adapt when user pushback and authenticity concerns threaten product adoption."
         },
         {
-          "headline": "OpenAI Auditor Goodfire Raises $200 Million at $2.1 Billion Valuation",
-          "body": "AI interpretability startup Goodfire secured $200 million in a Series C round led by NEA. The startup audits model behavior inside frontier AI labs and plans to spend over $10 million reverse-engineering an Alibaba Qwen model.",
+          "headline": "California Police Recover $200 Million in Stolen Nvidia Chips",
+          "body": "Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia computing chips after chasing down a hijacked tractor-trailer.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/ai-safety-start-up-goodfire-raises-200b-at-2-1b-valuation/story"
+              "name": "The New Indian Express",
+              "url": "https://www.newindianexpress.com/business/2026/Dec/16/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips"
             },
             {
-              "name": "TNW",
-              "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
+              "name": "Wccftech",
+              "url": "https://wccftech.com/nvidia-chip-heist-worth-200-million-unravels-after-one-stolen-tractor-trailer-leads-police-to-two-more-trucks-and-a-sophisticated-criminal-syndicate/"
             }
           ],
-          "why": "As foundational models grow in scale, third-party model auditing is transitioning from academic research into a heavily funded enterprise software niche."
+          "why": "As hardware supply constraints dictate tech valuations, physical logistics and high-stakes supply chain security have become massive operational risks."
         }
       ]
     },
@@ -150,25 +130,25 @@
       "stories": [
         {
           "headline": "McKinsey Replaces Rehearsed Interview Questions With Live AI Role-Play",
-          "body": "McKinsey is dropping scripted 'tell me about a time when' interview questions for prospective consultants. The firm is introducing live AI role-playing scenarios to test candidate adaptability and practical reasoning under pressure.",
+          "body": "Management consultancy giant McKinsey is ditching traditional behavioral interview questions in favor of live AI role-play to test candidate skills.",
           "sources": [
             {
               "name": "City A.M.",
               "url": "https://www.cityam.com/ai-enters-the-interview-room-as-mckinsey-ditches-rehearsed-graduate-answers/"
             }
           ],
-          "why": "If you are preparing for consulting recruiting, memorizing structured behavioral stories will not work. You need to practice dynamic problem solving in live business scenarios."
+          "why": "If you are aiming for consulting internships, expect your interview prep to shift from memorizing stories to handling dynamic, real-time AI simulations."
         },
         {
           "headline": "McKinsey Forecasts AI Will Reduce Bank Profits by Up to 10%",
-          "body": "A new McKinsey report projects that widespread AI adoption could shrink banking industry profit pools by 9% to 10% and lower average return on equity by 1% to 2%. Fierce market competition will likely force banks to pass productivity savings directly to customers.",
+          "body": "A new McKinsey report warns that wider adoption of AI could reduce banking profit pools by 9 to 10 percent as institutions pass cost savings on to customers.",
           "sources": [
             {
-              "name": "The Hindu Business Line",
-              "url": "https://www.thehindubusinessline.com/money-and-banking/banks-risk-losing-10-of-profit-pools-as-ai-adoption-intensifies-mckinsey/article71821227.ece"
+              "name": "Devdiscourse",
+              "url": "https://www.devdiscourse.com/article/business/4021858-ai-adoption-could-shrink-bank-profit-pools-by-9-10-cut-average-roe-by-1-2-mckinsey"
             }
           ],
-          "why": "In finance consulting, it is critical to evaluate whether automation provides a durable competitive moat or merely sparks a price war among peers."
+          "why": "This highlights how operational efficiency in financial services often compresses margins rather than padding the bottom line due to intense market competition."
         }
       ]
     },
@@ -177,12 +157,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "Olivier Rioux Leads UC Irvine Past Northern Iowa 89-79",
-          "body": "The 7-foot-9 freshman scored a career-high 18 points and pulled down eight rebounds in 19 minutes, keeping the Anteaters undefeated at home.",
+          "headline": "Nicole Nelson Swapped Academia for Writing Novels",
+          "body": "The author of \"Family Language\" earned her Ph.D. in linguistics and spent years teaching at institutions including UC Irvine before turning to fiction.",
           "sources": [
             {
               "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
+              "url": "https://www.ocregister.com/2026/12/15/orange-county-author-nicole-nelson-swapped-academia-for-writing-novels/"
             }
           ]
         }
@@ -193,16 +173,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Sloane Stephens Eyeing Doubles Partnership With Alex Eala",
-          "body": "Former US Open champion Sloane Stephens announced that she wants to team up with Filipina rising star Alexandra Eala, who has been drawing sellout crowds worldwide during a breakout season.",
+          "headline": "Former ATP Star Maxime Cressy Earns UCLA Degree",
+          "body": "Former ATP World No. 31 Maxime Cressy has officially graduated from UCLA with a mathematics economics degree after stepping away from tennis due to a back injury.",
           "sources": [
             {
-              "name": "The Manila Times",
-              "url": "https://www.manilatimes.net/2026/12/16/sports/stephens-keen-on-pairing-with-eala/2490322"
-            },
-            {
-              "name": "SPORTbible",
-              "url": "https://www.sportbible.com/tennis/alex-eala-sloane-stephens-tennis-doubles-partner-offer-rising-star-560174-20261215"
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/tennis/top-stories/meet-maxime-cressy-former-atp-world-no-31-who-faced-nadal-and-djokovic-earns-ucla-mathematics-degree-after-back-injury-exit/articleshow/136792722.cms"
             }
           ]
         }
@@ -210,51 +186,47 @@
     }
   ],
   "term": {
-    "name": "Return on Equity (ROE)",
-    "definition": "Return on equity measures how efficiently a company turns shareholders' capital into net profit. It is calculated by dividing net income by total shareholders' equity. Today, McKinsey projected that banking ROE could fall by 1% to 2% as AI efficiencies get competed away and passed along to customers.",
+    "name": "Put Spread",
+    "definition": "An options strategy used to limit potential losses during a market downturn by buying a put option at a specific strike price while selling another put at a lower strike price. Traders use this when they expect a pullback in tech stocks, like the recent Nasdaq correction, but want to cap the cost of their portfolio protection.",
     "sources": [
       {
-        "name": "The Hindu Business Line",
-        "url": "https://www.thehindubusinessline.com/money-and-banking/banks-risk-losing-10-of-profit-pools-as-ai-adoption-intensifies-mckinsey/article71821227.ece"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html"
       }
     ]
   },
   "serve": {
-    "headline": "Freebuff raised $15M to fund free AI coding tools through ads",
-    "body": "The Y Combinator-backed startup raised a $15 million Series A round to support its AI assistant and coding agent. The platform relies on text advertisements to cover model compute costs, claiming one million users and a $7.5 million annual run rate.",
+    "headline": "MemStera raised €2.5M to build photonic memory running entirely on light",
+    "body": "The Dutch deep tech startup secured pre-seed funding led by Positron Ventures to develop memory technology that stores and retrieves data without converting light back into electrical signals. It aims to eliminate major computing bottlenecks by operating over 1,000 times faster than high-bandwidth memory.",
     "questions": [
-      "Would you put up with banner ads inside your coding workspace or study apps to get free access to frontier AI models?",
-      "How can an ad-funded software startup defend its margins against subsidized student plans from big tech platforms?",
-      "What recurring academic tasks at UCI have high daily usage but low student willingness to pay?"
+      "How do you pitch deep tech hardware to investors who usually favor asset-light software startups?",
+      "What is your go-to-market strategy when your target customers are massive chipmakers with entrenched supply chains?",
+      "How would you price a breakthrough product that operates 1,000 times faster than existing market alternatives?"
     ],
     "sources": [
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/16/dutch-startup-memstera-raises-e2-5m-to-build-photonic-memory-that-runs-entirely-on-light/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Jensen Huang loses $102 billion as Nvidia stock drops over 50%.",
-      "blurb": "The selloff over 70 days follows regulatory scrutiny, chip smuggling claims, and investor unease over AI spending."
+      "headline": "Google settled with the FTC for $1 billion.",
+      "blurb": "The tech giant must offer schools a version of search without built-in AI features."
     },
     {
-      "headline": "McKinsey ditches standard behavioral interview questions for live AI role-play.",
-      "blurb": "Aspiring consultants will face interactive AI simulations rather than memorized situational responses."
+      "headline": "Micron stock surged ahead of earnings.",
+      "blurb": "An expanded partnership with Apple gave the memory chipmaker a timely boost."
     },
     {
-      "headline": "The Dow turns negative for 2026 after dropping nearly 800 points.",
-      "blurb": "Persistent inflation and expectations of more interest rate hikes pulled down major stock indices."
+      "headline": "Adobe made its generative AI optional.",
+      "blurb": "Users can now block the tools entirely following mounting authenticity concerns."
     },
     {
-      "headline": "The FDA clears Grail's Galleri multi-cancer screening blood test.",
-      "blurb": "It is the first approved blood test to screen healthy adults aged 50 and older for dozens of cancer types."
-    },
-    {
-      "headline": "Olivier Rioux posts 18 points as UC Irvine basketball beats Northern Iowa.",
-      "blurb": "The 7-foot-9 freshman led the Anteaters to an 89-79 win to stay undefeated at home."
+      "headline": "McKinsey is changing up consulting interviews.",
+      "blurb": "The firm is dropping rehearsed questions for live AI role-play scenarios."
     }
   ],
-  "emailQuestion": "Would you put up with banner ads inside your coding workspace or study apps to get free access to frontier AI models?"
+  "emailQuestion": "How do you pitch deep tech hardware to investors who usually favor asset-light software startups?"
 }
