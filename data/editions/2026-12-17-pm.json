@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-17-pm",
+  "slot": "evening",
+  "date": "2026-12-17",
+  "dateLabel": "Thu, Dec 17, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-18T04:59:51.505Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Zuckerberg passes Page, bank stocks slide, OpenAI pauses its device, and Sinner misses Melbourne.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 17",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,197",
+        "change": "+3.19%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,420",
+        "change": "+4.14%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "48,974",
+        "change": "+2.21%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.97%",
+        "change": "+8 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,690",
+        "change": "−1.20%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Mark Zuckerberg Overtakes Larry Page as Big Tech AI Spending Splits Investors",
+    "body": "Mark Zuckerberg is now the world's third-richest person with a net worth of $232.7 billion. Meta's Muse agent attracted 10 million users in six weeks, while Alphabet's $51.4 billion quarterly AI spend pushed its free cash flow into negative territory.",
+    "sources": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/"
+      }
+    ],
+    "why": "In your Merage finance classes, watch how Wall Street rewards rapid software adoption over heavy infrastructure spending that drains cash reserves.",
+    "kicker": "Tech + Corporate Finance",
+    "figures": [
+      {
+        "value": "$232.7B",
+        "label": "Zuckerberg net worth"
+      },
+      {
+        "value": "10M",
+        "label": "Muse users in six weeks"
+      },
+      {
+        "value": "$51.4B",
+        "label": "Alphabet quarterly AI spend"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Big U.S. Bank Stocks Suffer Worst Skid in Decades",
+          "body": "Shares of top lenders including JPMorgan Chase and Bank of America have dropped at least 20 percent from recent peaks. Investors are rattled by mounting worries over cybersecurity, broader economic health, and the return on AI investments.",
+          "sources": [
+            {
+              "name": "The Globe and Mail",
+              "url": "https://www.theglobeandmail.com/business/article-us-bank-stocks-ai-cybersecurity-economic-growth/"
+            }
+          ],
+          "why": "If you are targeting banking or finance internships, track how unexpected tech and security risks can quickly depress the valuations of otherwise stable financial institutions."
+        },
+        {
+          "headline": "Charles Schwab Extends Thinkorswim Outage Following Suspicious Activity",
+          "body": "Charles Schwab took its Thinkorswim trading platform offline for a second consecutive day after spotting suspicious activity during an internal security review.",
+          "sources": [
+            {
+              "name": "Investor's Business Daily",
+              "url": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/"
+            }
+          ],
+          "why": "Operational stability is central to fintech. Outages directly damage client trust, providing a real-world case study in platform risk management."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "OpenAI Halts Consumer Device Rollout Over Funding and IPO Worries",
+          "body": "OpenAI postponed the debut of its dedicated AI hardware device as investor enthusiasm around its planned public offering softens. The company is now pursuing up to $20 billion in its latest funding round, down sharply from the more than $100 billion secured earlier this year.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/openai-pauses-new-ai-device-amid-funding-and-ipo-concerns/tldr"
+            }
+          ],
+          "why": "This demonstrates how quickly private valuations and product roadmaps reset when revenue growth slows down and capital costs remain heavy."
+        },
+        {
+          "headline": "Police Recover $200 Million in Stolen Nvidia Processors in California",
+          "body": "California law enforcement recovered more than $200 million worth of stolen Nvidia data center chips found in tractor-trailers after a string of highway cargo thefts.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"
+            }
+          ],
+          "why": "High chip costs make physical security a board-level issue, opening up specialized consulting work in hardware logistics and high-value supply chain protection."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte India Rolls Out Nvidia-Powered Digital Twin for AI Data Centers",
+          "body": "Deloitte India launched a virtual engineering platform built on Nvidia Omniverse to help clients simulate and test AI factories before building physical infrastructure.",
+          "sources": [
+            {
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/info-tech/deloitte-india-launches-nvidia-powered-data-centre-digital-twin/article71826745.ece"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece"
+            }
+          ],
+          "why": "Consulting firms are increasingly winning business by deploying technical simulation software rather than traditional advisory presentations."
+        },
+        {
+          "headline": "McKinsey Warns Executives Against Treating AI as a Software Tool",
+          "body": "Senior partners at McKinsey reported that corporate leaders are failing to capture profitable revenue growth from AI because they focus on buying software seats and tokens instead of business outcomes.",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/16/ceos-ai-growth-not-efficiency-mckinsey-reis-freundt/"
+            }
+          ],
+          "why": "In case interviews, prioritize showing how an enterprise uses technology to win new customers and increase sales, not merely cut operating expenses."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Study Finds Weight Loss Depends on Provider Trust and Lifestyle Confidence",
+          "body": "A study conducted by researchers at UC Irvine revealed that successful long-term weight loss requires strong patient-provider relationships and personal confidence in lifestyle changes, rather than medication alone.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Jannik Sinner Sidelined for Upcoming Australian Open",
+          "body": "World star Jannik Sinner confirmed he will miss the 2027 Australian Open due to an ongoing injury that has kept him off the court since his 2026 Wimbledon title victory.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/sinners-tennis-heartbreak-italian-star-reveals-pain-of-watching-from-the-sidelines-article-156687456"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Free Cash Flow",
+    "definition": "Free cash flow measures the actual cash a business generates after paying for day-to-day operations and capital investments, such as data centers and hardware. Unlike accounting profits, it reveals how much hard cash remains to reinvest or distribute to shareholders. Alphabet recently slid into negative free cash flow due to a $51.4 billion quarterly AI investment.",
+    "sources": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Kara raised $8.2M to cool AI processors using diamond materials",
+    "body": "Kara, an early-stage startup backed by Y Combinator, raised $8.2 million in seed funding. The company develops diamond-based semiconductor technology to draw heat away from powerful AI computing chips.",
+    "questions": [
+      "What computing setups or research labs at UCI face operational bottlenecks caused by high energy and heat output?",
+      "How would you convince university faculty to partner with your startup to test experimental semiconductor materials?",
+      "How would you price a premium hardware component to enterprise data centers if it lowers long-term electricity bills?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/kara-raises-82-million-for-diamond-based-ai-cooling-chips/tldr"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Mark Zuckerberg passes Larry Page as Big Tech AI spending splinters cash flow.",
+      "blurb": "Meta's new agent added 10 million users while Alphabet's $51.4 billion quarterly spend pushed free cash flow into the red."
+    },
+    {
+      "headline": "U.S. bank stocks plunge into their deepest losing streak in two decades.",
+      "blurb": "JPMorgan Chase and Bank of America have dropped over 20 percent amid cybersecurity and AI ROI doubts."
+    },
+    {
+      "headline": "OpenAI pauses its planned hardware device as IPO demand wanes.",
+      "blurb": "The company reduced its funding target to $20 billion as revenue expansion begins to moderate."
+    },
+    {
+      "headline": "Deloitte India launches virtual digital twin tools for data center design.",
+      "blurb": "The platform simulates AI factories with Nvidia technology before physical construction starts."
+    },
+    {
+      "headline": "California police locate $200 million in stolen Nvidia chips.",
+      "blurb": "Cargo theft rings are increasingly targeting highway shipments transporting expensive AI server gear."
+    }
+  ],
+  "emailQuestion": "What computing setups or research labs at UCI face operational bottlenecks caused by high energy and heat output?"
+}

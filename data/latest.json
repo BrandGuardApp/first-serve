@@ -1,73 +1,73 @@
 {
-  "id": "2026-12-17-am",
-  "slot": "morning",
+  "id": "2026-12-17-pm",
+  "slot": "evening",
   "date": "2026-12-17",
   "dateLabel": "Thu, Dec 17, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-17T14:16:08.381Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "US Senate scrutinizes Nvidia chip leaks, Amazon warns on NYC bill, and Bain tracks AI in banking.",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-18T04:59:51.505Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Zuckerberg passes Page, bank stocks slide, OpenAI pauses its device, and Sinner misses Melbourne.",
   "storyCount": 11,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 16",
+    "asOf": "Close, Dec 17",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "6,974",
-        "change": "−0.15%",
-        "direction": "down"
+        "value": "7,197",
+        "change": "+3.19%",
+        "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "23,448",
-        "change": "+1.48%",
+        "value": "24,420",
+        "change": "+4.14%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "47,916",
-        "change": "−1.20%",
-        "direction": "down"
+        "value": "48,974",
+        "change": "+2.21%",
+        "direction": "up"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.95%",
-        "change": "+5 bp",
+        "value": "4.97%",
+        "change": "+8 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,694",
-        "change": "+1.50%",
-        "direction": "up"
+        "value": "$3,690",
+        "change": "−1.20%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "US Senate Prepares to Question Commerce Chief Over $1.2 Billion Nvidia Chip Smuggling",
-    "body": "State Department officials flagged a systemic network smuggling advanced Nvidia microchips through Taiwan into China. US Commerce Secretary Howard Lutnick faces a Senate hearing Thursday over questions about lax enforcement of export restrictions.",
+    "headline": "Mark Zuckerberg Overtakes Larry Page as Big Tech AI Spending Splits Investors",
+    "body": "Mark Zuckerberg is now the world's third-richest person with a net worth of $232.7 billion. Meta's Muse agent attracted 10 million users in six weeks, while Alphabet's $51.4 billion quarterly AI spend pushed its free cash flow into negative territory.",
     "sources": [
       {
-        "name": "CBS News",
-        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
-      },
-      {
-        "name": "Firstpost",
-        "url": "https://www.firstpost.com/world/united-states/us-senate-prepares-to-grill-commerce-chief-lutnick-over-nvidia-scandal-and-more-14067286.html"
-      },
-      {
-        "name": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html"
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/"
       }
     ],
-    "why": "Understanding regulatory enforcement gaps in global tech policy helps you evaluate supply chain vulnerabilities for major semiconductor holdings.",
-    "kicker": "TECH POLICY + GEOPOLITICS",
+    "why": "In your Merage finance classes, watch how Wall Street rewards rapid software adoption over heavy infrastructure spending that drains cash reserves.",
+    "kicker": "Tech + Corporate Finance",
     "figures": [
       {
-        "value": "$1.2B",
-        "label": "diverted microchips and hardware"
+        "value": "$232.7B",
+        "label": "Zuckerberg net worth"
+      },
+      {
+        "value": "10M",
+        "label": "Muse users in six weeks"
+      },
+      {
+        "value": "$51.4B",
+        "label": "Alphabet quarterly AI spend"
       }
     ]
   },
@@ -77,30 +77,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Senate Passes Bill Banning Chinese Connected Vehicles Through 2042",
-          "body": "The Connected Vehicle Security Act of 2026 restricts Chinese-made connected vehicles and technology from being imported, sold, or manufactured in the US for sixteen years.",
+          "headline": "Big U.S. Bank Stocks Suffer Worst Skid in Decades",
+          "body": "Shares of top lenders including JPMorgan Chase and Bank of America have dropped at least 20 percent from recent peaks. Investors are rattled by mounting worries over cybersecurity, broader economic health, and the return on AI investments.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+              "name": "The Globe and Mail",
+              "url": "https://www.theglobeandmail.com/business/article-us-bank-stocks-ai-cybersecurity-economic-growth/"
             }
           ],
-          "why": "If you are studying trade policy or auto sector valuations in business class, protectionist legislation directly impacts how domestic firms face foreign competition."
+          "why": "If you are targeting banking or finance internships, track how unexpected tech and security risks can quickly depress the valuations of otherwise stable financial institutions."
         },
         {
-          "headline": "Amazon CEO Warns NYC Delivery Bill Could Cost 5,000 Jobs",
-          "body": "Amazon Chief Executive Andy Jassy criticized a New York City delivery protection bill backed by Mayor Zohran Mamdani. Amazon warns the proposed per-order fee could force the company to move delivery operations outside the city.",
+          "headline": "Charles Schwab Extends Thinkorswim Outage Following Suspicious Activity",
+          "body": "Charles Schwab took its Thinkorswim trading platform offline for a second consecutive day after spotting suspicious activity during an internal security review.",
           "sources": [
             {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/amazon-nyc-delivery-protection-act-andy-jassy-zohran-mamdani-2026-12"
-            },
-            {
-              "name": "Fox News",
-              "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas"
+              "name": "Investor's Business Daily",
+              "url": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/"
             }
           ],
-          "why": "It provides a clear case study on how local municipal regulations hit e-commerce unit economics and logistics networks."
+          "why": "Operational stability is central to fintech. Outages directly damage client trust, providing a real-world case study in platform risk management."
         }
       ]
     },
@@ -109,26 +105,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Apple Quietly Pulls Back Retail Support for Vision Pro",
-          "body": "Only 3 out of 269 Apple retail stores still stock the Vision Pro headset. Retail staff say the device is fading away after struggling to generate sustained consumer interest.",
+          "headline": "OpenAI Halts Consumer Device Rollout Over Funding and IPO Worries",
+          "body": "OpenAI postponed the debut of its dedicated AI hardware device as investor enthusiasm around its planned public offering softens. The company is now pursuing up to $20 billion in its latest funding round, down sharply from the more than $100 billion secured earlier this year.",
           "sources": [
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/openai-pauses-new-ai-device-amid-funding-and-ipo-concerns/tldr"
             }
           ],
-          "why": "Tracking early product cycles helps you assess hardware bets and understand when big tech pivot away from slow-selling consumer products."
+          "why": "This demonstrates how quickly private valuations and product roadmaps reset when revenue growth slows down and capital costs remain heavy."
         },
         {
-          "headline": "OpenAI Develops Skydive to Control Computers via Voice Commands",
-          "body": "OpenAI is building a system named Skydive that lets users control desktop computers using voice. The technology handles clicking, scrolling, and typing based on verbal instructions.",
+          "headline": "Police Recover $200 Million in Stolen Nvidia Processors in California",
+          "body": "California law enforcement recovered more than $200 million worth of stolen Nvidia data center chips found in tractor-trailers after a string of highway cargo thefts.",
           "sources": [
             {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/skydive-openai039s-plan-to-let-you-use-your-voice-instead-of-a-mouse"
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"
             }
           ],
-          "why": "As voice navigation replaces standard desktop interfaces, new startup opportunities will open up for software workflow tools."
+          "why": "High chip costs make physical security a board-level issue, opening up specialized consulting work in hardware logistics and high-value supply chain protection."
         }
       ]
     },
@@ -137,26 +137,30 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Bain Finds Only 9% of Companies Have Reworked Talent Systems for AI",
-          "body": "A report by Bain & Company shows that while 69% of large organizations track AI costs, only about a quarter evaluate whether employees have the judgment to oversee AI outputs properly.",
+          "headline": "Deloitte India Rolls Out Nvidia-Powered Digital Twin for AI Data Centers",
+          "body": "Deloitte India launched a virtual engineering platform built on Nvidia Omniverse to help clients simulate and test AI factories before building physical infrastructure.",
           "sources": [
             {
-              "name": "HRM Asia",
-              "url": "https://hrmasia.com/only-9-of-organisations-have-reworked-their-talent-systems-for-ai-bain-finds/"
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/info-tech/deloitte-india-launches-nvidia-powered-data-centre-digital-twin/article71826745.ece"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece"
             }
           ],
-          "why": "In consulting case interviews, pointing out that corporate AI adoption lacks human oversight systems demonstrates strong strategic thinking."
+          "why": "Consulting firms are increasingly winning business by deploying technical simulation software rather than traditional advisory presentations."
         },
         {
-          "headline": "Bain Study Warns AI Will Weaken Customer Loyalty in Banking",
-          "body": "Bain & Company reports that AI tools will make it easier for customers to compare financial products and switch banks over the next five years, putting pressure on traditional profit margins.",
+          "headline": "McKinsey Warns Executives Against Treating AI as a Software Tool",
+          "body": "Senior partners at McKinsey reported that corporate leaders are failing to capture profitable revenue growth from AI because they focus on buying software seats and tokens instead of business outcomes.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/business/ai-to-reshape-banking-competition-weaken-customer-loyalty-over-next-five-years-bain/"
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/16/ceos-ai-growth-not-efficiency-mckinsey-reis-freundt/"
             }
           ],
-          "why": "If you target financial services consulting or banking internships, expect strategy work to focus on customer retention against AI comparison tools."
+          "why": "In case interviews, prioritize showing how an enterprise uses technology to win new customers and increase sales, not merely cut operating expenses."
         }
       ]
     },
@@ -165,12 +169,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "7-Foot-9 Olivier Rioux Leads UC Irvine Past Northern Iowa",
-          "body": "Anteaters freshman center Olivier Rioux scored a career-high 18 points and grabbed eight rebounds in 19 minutes during an 89-79 win over Northern Iowa, keeping UCI undefeated at home.",
+          "headline": "UC Irvine Study Finds Weight Loss Depends on Provider Trust and Lifestyle Confidence",
+          "body": "A study conducted by researchers at UC Irvine revealed that successful long-term weight loss requires strong patient-provider relationships and personal confidence in lifestyle changes, rather than medication alone.",
           "sources": [
             {
-              "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/12/11/olivier-rioux-leads-uc-irvine-past-northern-iowa/"
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html"
             }
           ]
         }
@@ -181,12 +185,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Martín Landaluce Wins 2026 Next Gen ATP Finals Title",
-          "body": "Spanish teenager Martín Landaluce defeated Darwin Blanch to capture the Next Gen ATP Finals trophy in Jeddah.",
+          "headline": "Jannik Sinner Sidelined for Upcoming Australian Open",
+          "body": "World star Jannik Sinner confirmed he will miss the 2027 Australian Open due to an ongoing injury that has kept him off the court since his 2026 Wimbledon title victory.",
           "sources": [
             {
-              "name": "Sports Illustrated",
-              "url": "https://www.si.com/tennis/tennis-mailbag-was-star-born-2026-next-gen-atp-finals"
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/sinners-tennis-heartbreak-italian-star-reveals-pain-of-watching-from-the-sidelines-article-156687456"
             }
           ]
         }
@@ -194,59 +198,51 @@
     }
   ],
   "term": {
-    "name": "Export Controls",
-    "definition": "Government regulations that limit the export of specific goods, software, or technology to protect national security. In the technology sector, strict export controls aim to prevent rival nations from acquiring advanced microchips and AI hardware.",
+    "name": "Free Cash Flow",
+    "definition": "Free cash flow measures the actual cash a business generates after paying for day-to-day operations and capital investments, such as data centers and hardware. Unlike accounting profits, it reveals how much hard cash remains to reinvest or distribute to shareholders. Alphabet recently slid into negative free cash flow due to a $51.4 billion quarterly AI investment.",
     "sources": [
       {
-        "name": "CBS News",
-        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
-      },
-      {
-        "name": "Firstpost",
-        "url": "https://www.firstpost.com/world/united-states/us-senate-prepares-to-grill-commerce-chief-lutnick-over-nvidia-scandal-and-more-14067286.html"
-      },
-      {
-        "name": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html"
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/"
       }
     ]
   },
   "serve": {
-    "headline": "Coinflow raised $42M to speed up payouts for AI agent shopping",
-    "body": "Coinflow builds payments infrastructure that allows merchants to accept traditional credit cards and wire transfers while settling transactions instantly using stablecoins. The $42 million round values the startup at over $500 million.",
+    "headline": "Kara raised $8.2M to cool AI processors using diamond materials",
+    "body": "Kara, an early-stage startup backed by Y Combinator, raised $8.2 million in seed funding. The company develops diamond-based semiconductor technology to draw heat away from powerful AI computing chips.",
     "questions": [
-      "Why might AI agents buying products on behalf of users require faster payment settlement than human shoppers?",
-      "How do stablecoin rails lower payment fees for merchants compared to standard credit card networks?",
-      "What campus service at UCI could be improved by using automated, instant payment payouts?"
+      "What computing setups or research labs at UCI face operational bottlenecks caused by high energy and heat output?",
+      "How would you convince university faculty to partner with your startup to test experimental semiconductor materials?",
+      "How would you price a premium hardware component to enterprise data centers if it lowers long-term electricity bills?"
     ],
     "sources": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/kara-raises-82-million-for-diamond-based-ai-cooling-chips/tldr"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Senate to grill Commerce chief over $1.2B Nvidia chip leak",
-      "blurb": "State Dept cables uncovered a massive smuggling network sending chips to China."
+      "headline": "Mark Zuckerberg passes Larry Page as Big Tech AI spending splinters cash flow.",
+      "blurb": "Meta's new agent added 10 million users while Alphabet's $51.4 billion quarterly spend pushed free cash flow into the red."
     },
     {
-      "headline": "Senate passes 16-year ban on Chinese connected vehicles",
-      "blurb": "The bill restricts imports and US sales of foreign adversary auto tech through 2042."
+      "headline": "U.S. bank stocks plunge into their deepest losing streak in two decades.",
+      "blurb": "JPMorgan Chase and Bank of America have dropped over 20 percent amid cybersecurity and AI ROI doubts."
     },
     {
-      "headline": "Apple scales back retail footprint for Vision Pro",
-      "blurb": "Only 3 out of 269 stores still stock the headset as retail support fades."
+      "headline": "OpenAI pauses its planned hardware device as IPO demand wanes.",
+      "blurb": "The company reduced its funding target to $20 billion as revenue expansion begins to moderate."
     },
     {
-      "headline": "Bain finds only 9% of firms reworked talent systems for AI",
-      "blurb": "Most companies track AI spend but fail to evaluate if staff can oversee the outputs."
+      "headline": "Deloitte India launches virtual digital twin tools for data center design.",
+      "blurb": "The platform simulates AI factories with Nvidia technology before physical construction starts."
     },
     {
-      "headline": "7-foot-9 Olivier Rioux leads UCI basketball past Northern Iowa",
-      "blurb": "Rioux scored 18 points to keep the Anteaters unbeaten at home."
+      "headline": "California police locate $200 million in stolen Nvidia chips.",
+      "blurb": "Cargo theft rings are increasingly targeting highway shipments transporting expensive AI server gear."
     }
   ],
-  "emailQuestion": "Why might AI agents buying products on behalf of users require faster payment settlement than human shoppers?"
+  "emailQuestion": "What computing setups or research labs at UCI face operational bottlenecks caused by high energy and heat output?"
 }
