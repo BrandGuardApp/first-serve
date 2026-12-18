@@ -1,73 +1,69 @@
 {
-  "id": "2026-12-17-pm",
-  "slot": "evening",
-  "date": "2026-12-17",
-  "dateLabel": "Thu, Dec 17, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-18T04:59:51.505Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Zuckerberg passes Page, bank stocks slide, OpenAI pauses its device, and Sinner misses Melbourne.",
+  "id": "2026-12-18-am",
+  "slot": "morning",
+  "date": "2026-12-18",
+  "dateLabel": "Fri, Dec 18, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-18T16:44:07.462Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Google settles FTC AI suit for $1B, Micron guidance dips tech stocks, and Bain tracks AI hiring.",
   "storyCount": 11,
-  "readMinutes": 3,
+  "readMinutes": 4,
   "scoreboard": {
-    "asOf": "Close, Dec 17",
+    "asOf": "11:43 AM ET, Dec 18",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,197",
-        "change": "+3.19%",
+        "value": "7,305",
+        "change": "+1.51%",
         "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "24,420",
-        "change": "+4.14%",
+        "value": "24,773",
+        "change": "+1.44%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "48,974",
-        "change": "+2.21%",
+        "value": "49,813",
+        "change": "+1.71%",
         "direction": "up"
       },
       {
         "name": "10-yr Treasury",
-        "value": "4.97%",
-        "change": "+8 bp",
+        "value": "4.98%",
+        "change": "+1 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,690",
-        "change": "−1.20%",
+        "value": "$3,664",
+        "change": "−1.90%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Mark Zuckerberg Overtakes Larry Page as Big Tech AI Spending Splits Investors",
-    "body": "Mark Zuckerberg is now the world's third-richest person with a net worth of $232.7 billion. Meta's Muse agent attracted 10 million users in six weeks, while Alphabet's $51.4 billion quarterly AI spend pushed its free cash flow into negative territory.",
+    "headline": "Google Agrees to $1B FTC Settlement Over Forced Gemini AI Search in Schools",
+    "body": "Google agreed to pay $1 billion to federal regulators following an FTC complaint over deploying AI search features to children. Under the settlement, schools and parents can now opt out of artificial intelligence tools integrated into Google search. Internal documents showed Google knew back in 2023 that parents were concerned about AI exposure.",
     "sources": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/"
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+      },
+      {
+        "name": "Spokane Spokesman-Review",
+        "url": "https://www.spokesman.com/stories/2026/dec/17/google-scraps-ai-search-requirement-for-schools-in/"
       }
     ],
-    "why": "In your Merage finance classes, watch how Wall Street rewards rapid software adoption over heavy infrastructure spending that drains cash reserves.",
-    "kicker": "Tech + Corporate Finance",
+    "why": "If you work in tech consulting or product management, this shows that forced feature rollouts carry massive legal and commercial risks. Companies must design opt-in compliance frameworks early when selling AI tools to institutions.",
+    "kicker": "AI REGULATION + PRODUCT STRATEGY",
     "figures": [
       {
-        "value": "$232.7B",
-        "label": "Zuckerberg net worth"
-      },
-      {
-        "value": "10M",
-        "label": "Muse users in six weeks"
-      },
-      {
-        "value": "$51.4B",
-        "label": "Alphabet quarterly AI spend"
+        "value": "$1B",
+        "label": "FTC settlement payout"
       }
     ]
   },
@@ -77,26 +73,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Big U.S. Bank Stocks Suffer Worst Skid in Decades",
-          "body": "Shares of top lenders including JPMorgan Chase and Bank of America have dropped at least 20 percent from recent peaks. Investors are rattled by mounting worries over cybersecurity, broader economic health, and the return on AI investments.",
+          "headline": "Micron Beats Earnings Estimates but Stock Falls on Weak Guidance",
+          "body": "Micron delivered strong first-quarter fiscal 2027 earnings that beat Wall Street expectations and expanded its share buyback program. Despite the beat, shares declined after company guidance disappointed investors and pulled down broader AI tech stocks.",
           "sources": [
             {
-              "name": "The Globe and Mail",
-              "url": "https://www.theglobeandmail.com/business/article-us-bank-stocks-ai-cybersecurity-economic-growth/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/"
             }
           ],
-          "why": "If you are targeting banking or finance internships, track how unexpected tech and security risks can quickly depress the valuations of otherwise stable financial institutions."
+          "why": "When analyzing stocks for your portfolio, remember that markets look forward rather than backward. A company can beat quarterly numbers, but weak future projections will still drive the stock down."
         },
         {
-          "headline": "Charles Schwab Extends Thinkorswim Outage Following Suspicious Activity",
-          "body": "Charles Schwab took its Thinkorswim trading platform offline for a second consecutive day after spotting suspicious activity during an internal security review.",
+          "headline": "Last-Mile Shipper UniUni Abruptly Halts US Pickups During Holiday Peak",
+          "body": "Shipping company UniUni suddenly suspended new U.S. shipments until further notice. The unexpected freeze leaves retailers scrambling during the busiest week of the holiday shipping season.",
           "sources": [
             {
-              "name": "Investor's Business Daily",
-              "url": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/"
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627"
             }
           ],
-          "why": "Operational stability is central to fintech. Outages directly damage client trust, providing a real-world case study in platform risk management."
+          "why": "Operations and strategy classes at Merage emphasize supply chain resilience. Single-point carrier failures create severe bottlenecks for e-commerce startups during peak revenue periods."
         }
       ]
     },
@@ -105,30 +105,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "OpenAI Halts Consumer Device Rollout Over Funding and IPO Worries",
-          "body": "OpenAI postponed the debut of its dedicated AI hardware device as investor enthusiasm around its planned public offering softens. The company is now pursuing up to $20 billion in its latest funding round, down sharply from the more than $100 billion secured earlier this year.",
+          "headline": "OpenAI Highlights Visual Reasoning with GPT-6.3 Astra",
+          "body": "Social media users demonstrated advanced visual reasoning in OpenAI's GPT-6.3 Astra model. Tests showed the AI reconstructing shredded documents, guessing phone passwords from hand motions, and spotting hidden video details.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/openai-pauses-new-ai-device-amid-funding-and-ipo-concerns/tldr"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/ai/from-shredded-epstein-files-to-hidden-phone-passwords-openai-s-gpt-6-3-astra-stuns-users-with-ai-experiments-11797567244991.html"
             }
           ],
-          "why": "This demonstrates how quickly private valuations and product roadmaps reset when revenue growth slows down and capital costs remain heavy."
+          "why": "Visual AI capabilities are moving from basic image recognition to complex spatial inference. This creates new opportunities if you build AI applications that process video or physical inputs."
         },
         {
-          "headline": "Police Recover $200 Million in Stolen Nvidia Processors in California",
-          "body": "California law enforcement recovered more than $200 million worth of stolen Nvidia data center chips found in tractor-trailers after a string of highway cargo thefts.",
+          "headline": "Anthropic Adds Voice Dictation Features to Claude",
+          "body": "Anthropic introduced voice capabilities for its Claude chatbot, starting with a beta feature called Quick Write. Users can dictate emails, draft messages, and translate live conversations without typing.",
           "sources": [
             {
-              "name": "Ars Technica",
-              "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
-            },
-            {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-brings-new-voice-features-to-claude-users-can-now-dictate-emails-translate-conversations-and-more/articleshow/136839452.cms"
             }
           ],
-          "why": "High chip costs make physical security a board-level issue, opening up specialized consulting work in hardware logistics and high-value supply chain protection."
+          "why": "Voice interfaces are quickly becoming standard input methods for software. Product teams at tech companies are prioritizing hands-free workflows to boost daily user engagement."
         }
       ]
     },
@@ -137,30 +133,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Deloitte India Rolls Out Nvidia-Powered Digital Twin for AI Data Centers",
-          "body": "Deloitte India launched a virtual engineering platform built on Nvidia Omniverse to help clients simulate and test AI factories before building physical infrastructure.",
+          "headline": "Bain Finds Only 9% of Companies Have Reworked Talent Systems for AI",
+          "body": "A new Bain & Company study reveals that 69% of large companies track their AI spending, but only 9% have updated their talent systems. Additionally, only a quarter evaluate whether employees have the judgment to oversee AI outputs.",
           "sources": [
             {
-              "name": "The Hindu Business Line",
-              "url": "https://www.thehindubusinessline.com/info-tech/deloitte-india-launches-nvidia-powered-data-centre-digital-twin/article71826745.ece"
-            },
-            {
-              "name": "The Hindu",
-              "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece"
+              "name": "HRM Asia",
+              "url": "https://hrmasia.com/only-9-of-organisations-have-reworked-their-talent-systems-for-ai-bain-finds/"
             }
           ],
-          "why": "Consulting firms are increasingly winning business by deploying technical simulation software rather than traditional advisory presentations."
+          "why": "This gap is a direct opportunity for future consultants. Clients need help restructuring workforce training and governance frameworks, not just purchasing software licenses."
         },
         {
-          "headline": "McKinsey Warns Executives Against Treating AI as a Software Tool",
-          "body": "Senior partners at McKinsey reported that corporate leaders are failing to capture profitable revenue growth from AI because they focus on buying software seats and tokens instead of business outcomes.",
+          "headline": "McKinsey Warns AI Efficiency Could Cut Bank Profits by 10%",
+          "body": "McKinsey reports that rapid AI adoption in banking could reduce industry profit pools by 9% to 10%. While AI tools lower operating costs, market competition will force banks to pass those savings to consumers.",
           "sources": [
             {
-              "name": "Fortune",
-              "url": "https://fortune.com/2026/12/16/ceos-ai-growth-not-efficiency-mckinsey-reis-freundt/"
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/ai-could-reduce-banking-profit-pools-by-9-10-mckinsey/story"
             }
           ],
-          "why": "In case interviews, prioritize showing how an enterprise uses technology to win new customers and increase sales, not merely cut operating expenses."
+          "why": "In corporate finance, cost reductions do not automatically equal higher profit margins. If competitors adopt the same tech, market forces transfer the value straight to customers."
         }
       ]
     },
@@ -169,12 +161,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine Study Finds Weight Loss Depends on Provider Trust and Lifestyle Confidence",
-          "body": "A study conducted by researchers at UC Irvine revealed that successful long-term weight loss requires strong patient-provider relationships and personal confidence in lifestyle changes, rather than medication alone.",
+          "headline": "UNM Lobos Basketball Visits Bren Center to Take On UC Irvine Defense",
+          "body": "The University of New Mexico men's basketball team opens a California road trip at UC Irvine. The Lobos face an Anteaters team known for elite rim protection and home court strength at the Bren Center.",
           "sources": [
             {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html"
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/lobos-three-game-california-road-trip-begins-with-a-big-problem-waiting-in-irvine/3183395"
             }
           ]
         }
@@ -185,12 +177,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Jannik Sinner Sidelined for Upcoming Australian Open",
-          "body": "World star Jannik Sinner confirmed he will miss the 2027 Australian Open due to an ongoing injury that has kept him off the court since his 2026 Wimbledon title victory.",
+          "headline": "Four Sons of 1997 Australian Open Players Set for 2027 Melbourne Draw",
+          "body": "Thirty years after Lleyton Hewitt, Bryan Shelton, Christian Ruud, and Petr Korda played in the 1997 Australian Open, their sons will all compete in the 2027 main draw. Cruz Hewitt, Ben Shelton, Casper Ruud, and Sebastian Korda carry on the family legacies.",
           "sources": [
             {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/sports/tennis/sinners-tennis-heartbreak-italian-star-reveals-pain-of-watching-from-the-sidelines-article-156687456"
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-thirty-years-later-four-tennis-legacies-return-to-the-australian-open-through-their-sons/"
             }
           ]
         }
@@ -198,22 +190,22 @@
     }
   ],
   "term": {
-    "name": "Free Cash Flow",
-    "definition": "Free cash flow measures the actual cash a business generates after paying for day-to-day operations and capital investments, such as data centers and hardware. Unlike accounting profits, it reveals how much hard cash remains to reinvest or distribute to shareholders. Alphabet recently slid into negative free cash flow due to a $51.4 billion quarterly AI investment.",
+    "name": "Last-Mile Delivery",
+    "definition": "The final leg of a supply chain where goods move from a local distribution center to the customer's front door. It is usually the most expensive and complex part of shipping due to traffic, route planning, and individual stop costs. A failure in last-mile logistics, like UniUni's sudden suspension, breaks the customer promise.",
     "sources": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/"
+        "name": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627"
       }
     ]
   },
   "serve": {
-    "headline": "Kara raised $8.2M to cool AI processors using diamond materials",
-    "body": "Kara, an early-stage startup backed by Y Combinator, raised $8.2 million in seed funding. The company develops diamond-based semiconductor technology to draw heat away from powerful AI computing chips.",
+    "headline": "Kara raises $8.2M to develop diamond-based cooling hardware for AI chips",
+    "body": "Semiconductor startup Kara raised $8.2 million in seed funding backed by Y Combinator. The company uses synthetic diamond materials to draw heat away from high-power AI silicon chips.",
     "questions": [
-      "What computing setups or research labs at UCI face operational bottlenecks caused by high energy and heat output?",
-      "How would you convince university faculty to partner with your startup to test experimental semiconductor materials?",
-      "How would you price a premium hardware component to enterprise data centers if it lowers long-term electricity bills?"
+      "How can hardware startups validate hard tech ideas before spending millions on manufacturing?",
+      "What key bottleneck in AI infrastructure could you build a specialized startup around?",
+      "Why are venture capital firms willing to fund deep-tech hardware despite longer development timelines?"
     ],
     "sources": [
       {
@@ -224,25 +216,25 @@
   },
   "emailItems": [
     {
-      "headline": "Mark Zuckerberg passes Larry Page as Big Tech AI spending splinters cash flow.",
-      "blurb": "Meta's new agent added 10 million users while Alphabet's $51.4 billion quarterly spend pushed free cash flow into the red."
+      "headline": "Google agreed to a $1 billion FTC settlement over forced AI features in search.",
+      "blurb": "The deal allows schools and parents to opt out of Gemini tools."
     },
     {
-      "headline": "U.S. bank stocks plunge into their deepest losing streak in two decades.",
-      "blurb": "JPMorgan Chase and Bank of America have dropped over 20 percent amid cybersecurity and AI ROI doubts."
+      "headline": "Micron dropped despite beating earnings estimates due to weak guidance.",
+      "blurb": "Disappointing future projections dented broader market enthusiasm for AI tech stocks."
     },
     {
-      "headline": "OpenAI pauses its planned hardware device as IPO demand wanes.",
-      "blurb": "The company reduced its funding target to $20 billion as revenue expansion begins to moderate."
+      "headline": "Bain found that only 9% of enterprises have updated talent systems for AI.",
+      "blurb": "Most companies track AI spending without training staff to evaluate AI outputs."
     },
     {
-      "headline": "Deloitte India launches virtual digital twin tools for data center design.",
-      "blurb": "The platform simulates AI factories with Nvidia technology before physical construction starts."
+      "headline": "OpenAI unveiled GPT-6.3 Astra with advanced visual reasoning features.",
+      "blurb": "Users showed the model reconstructing shredded documents and guessing passwords from hand movements."
     },
     {
-      "headline": "California police locate $200 million in stolen Nvidia chips.",
-      "blurb": "Cargo theft rings are increasingly targeting highway shipments transporting expensive AI server gear."
+      "headline": "Y Combinator backed Kara with $8.2M to cool AI chips using synthetic diamonds.",
+      "blurb": "The startup aims to solve thermal bottlenecks in high-performance silicon."
     }
   ],
-  "emailQuestion": "What computing setups or research labs at UCI face operational bottlenecks caused by high energy and heat output?"
+  "emailQuestion": "How can hardware startups validate hard tech ideas before spending millions on manufacturing?"
 }

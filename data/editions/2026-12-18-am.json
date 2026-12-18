@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-18-am",
+  "slot": "morning",
+  "date": "2026-12-18",
+  "dateLabel": "Fri, Dec 18, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-18T16:44:07.462Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Google settles FTC AI suit for $1B, Micron guidance dips tech stocks, and Bain tracks AI hiring.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "11:43 AM ET, Dec 18",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,305",
+        "change": "+1.51%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,773",
+        "change": "+1.44%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "49,813",
+        "change": "+1.71%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.98%",
+        "change": "+1 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,664",
+        "change": "−1.90%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Google Agrees to $1B FTC Settlement Over Forced Gemini AI Search in Schools",
+    "body": "Google agreed to pay $1 billion to federal regulators following an FTC complaint over deploying AI search features to children. Under the settlement, schools and parents can now opt out of artificial intelligence tools integrated into Google search. Internal documents showed Google knew back in 2023 that parents were concerned about AI exposure.",
+    "sources": [
+      {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+      },
+      {
+        "name": "Spokane Spokesman-Review",
+        "url": "https://www.spokesman.com/stories/2026/dec/17/google-scraps-ai-search-requirement-for-schools-in/"
+      }
+    ],
+    "why": "If you work in tech consulting or product management, this shows that forced feature rollouts carry massive legal and commercial risks. Companies must design opt-in compliance frameworks early when selling AI tools to institutions.",
+    "kicker": "AI REGULATION + PRODUCT STRATEGY",
+    "figures": [
+      {
+        "value": "$1B",
+        "label": "FTC settlement payout"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Micron Beats Earnings Estimates but Stock Falls on Weak Guidance",
+          "body": "Micron delivered strong first-quarter fiscal 2027 earnings that beat Wall Street expectations and expanded its share buyback program. Despite the beat, shares declined after company guidance disappointed investors and pulled down broader AI tech stocks.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/"
+            }
+          ],
+          "why": "When analyzing stocks for your portfolio, remember that markets look forward rather than backward. A company can beat quarterly numbers, but weak future projections will still drive the stock down."
+        },
+        {
+          "headline": "Last-Mile Shipper UniUni Abruptly Halts US Pickups During Holiday Peak",
+          "body": "Shipping company UniUni suddenly suspended new U.S. shipments until further notice. The unexpected freeze leaves retailers scrambling during the busiest week of the holiday shipping season.",
+          "sources": [
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627"
+            }
+          ],
+          "why": "Operations and strategy classes at Merage emphasize supply chain resilience. Single-point carrier failures create severe bottlenecks for e-commerce startups during peak revenue periods."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "OpenAI Highlights Visual Reasoning with GPT-6.3 Astra",
+          "body": "Social media users demonstrated advanced visual reasoning in OpenAI's GPT-6.3 Astra model. Tests showed the AI reconstructing shredded documents, guessing phone passwords from hand motions, and spotting hidden video details.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/ai/from-shredded-epstein-files-to-hidden-phone-passwords-openai-s-gpt-6-3-astra-stuns-users-with-ai-experiments-11797567244991.html"
+            }
+          ],
+          "why": "Visual AI capabilities are moving from basic image recognition to complex spatial inference. This creates new opportunities if you build AI applications that process video or physical inputs."
+        },
+        {
+          "headline": "Anthropic Adds Voice Dictation Features to Claude",
+          "body": "Anthropic introduced voice capabilities for its Claude chatbot, starting with a beta feature called Quick Write. Users can dictate emails, draft messages, and translate live conversations without typing.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-brings-new-voice-features-to-claude-users-can-now-dictate-emails-translate-conversations-and-more/articleshow/136839452.cms"
+            }
+          ],
+          "why": "Voice interfaces are quickly becoming standard input methods for software. Product teams at tech companies are prioritizing hands-free workflows to boost daily user engagement."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Bain Finds Only 9% of Companies Have Reworked Talent Systems for AI",
+          "body": "A new Bain & Company study reveals that 69% of large companies track their AI spending, but only 9% have updated their talent systems. Additionally, only a quarter evaluate whether employees have the judgment to oversee AI outputs.",
+          "sources": [
+            {
+              "name": "HRM Asia",
+              "url": "https://hrmasia.com/only-9-of-organisations-have-reworked-their-talent-systems-for-ai-bain-finds/"
+            }
+          ],
+          "why": "This gap is a direct opportunity for future consultants. Clients need help restructuring workforce training and governance frameworks, not just purchasing software licenses."
+        },
+        {
+          "headline": "McKinsey Warns AI Efficiency Could Cut Bank Profits by 10%",
+          "body": "McKinsey reports that rapid AI adoption in banking could reduce industry profit pools by 9% to 10%. While AI tools lower operating costs, market competition will force banks to pass those savings to consumers.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/ai-could-reduce-banking-profit-pools-by-9-10-mckinsey/story"
+            }
+          ],
+          "why": "In corporate finance, cost reductions do not automatically equal higher profit margins. If competitors adopt the same tech, market forces transfer the value straight to customers."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UNM Lobos Basketball Visits Bren Center to Take On UC Irvine Defense",
+          "body": "The University of New Mexico men's basketball team opens a California road trip at UC Irvine. The Lobos face an Anteaters team known for elite rim protection and home court strength at the Bren Center.",
+          "sources": [
+            {
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/lobos-three-game-california-road-trip-begins-with-a-big-problem-waiting-in-irvine/3183395"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Four Sons of 1997 Australian Open Players Set for 2027 Melbourne Draw",
+          "body": "Thirty years after Lleyton Hewitt, Bryan Shelton, Christian Ruud, and Petr Korda played in the 1997 Australian Open, their sons will all compete in the 2027 main draw. Cruz Hewitt, Ben Shelton, Casper Ruud, and Sebastian Korda carry on the family legacies.",
+          "sources": [
+            {
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-thirty-years-later-four-tennis-legacies-return-to-the-australian-open-through-their-sons/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Last-Mile Delivery",
+    "definition": "The final leg of a supply chain where goods move from a local distribution center to the customer's front door. It is usually the most expensive and complex part of shipping due to traffic, route planning, and individual stop costs. A failure in last-mile logistics, like UniUni's sudden suspension, breaks the customer promise.",
+    "sources": [
+      {
+        "name": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Kara raises $8.2M to develop diamond-based cooling hardware for AI chips",
+    "body": "Semiconductor startup Kara raised $8.2 million in seed funding backed by Y Combinator. The company uses synthetic diamond materials to draw heat away from high-power AI silicon chips.",
+    "questions": [
+      "How can hardware startups validate hard tech ideas before spending millions on manufacturing?",
+      "What key bottleneck in AI infrastructure could you build a specialized startup around?",
+      "Why are venture capital firms willing to fund deep-tech hardware despite longer development timelines?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/kara-raises-82-million-for-diamond-based-ai-cooling-chips/tldr"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Google agreed to a $1 billion FTC settlement over forced AI features in search.",
+      "blurb": "The deal allows schools and parents to opt out of Gemini tools."
+    },
+    {
+      "headline": "Micron dropped despite beating earnings estimates due to weak guidance.",
+      "blurb": "Disappointing future projections dented broader market enthusiasm for AI tech stocks."
+    },
+    {
+      "headline": "Bain found that only 9% of enterprises have updated talent systems for AI.",
+      "blurb": "Most companies track AI spending without training staff to evaluate AI outputs."
+    },
+    {
+      "headline": "OpenAI unveiled GPT-6.3 Astra with advanced visual reasoning features.",
+      "blurb": "Users showed the model reconstructing shredded documents and guessing passwords from hand movements."
+    },
+    {
+      "headline": "Y Combinator backed Kara with $8.2M to cool AI chips using synthetic diamonds.",
+      "blurb": "The startup aims to solve thermal bottlenecks in high-performance silicon."
+    }
+  ],
+  "emailQuestion": "How can hardware startups validate hard tech ideas before spending millions on manufacturing?"
+}
