@@ -1,15 +1,15 @@
 {
-  "id": "2026-12-18-pm",
-  "slot": "evening",
-  "date": "2026-12-18",
-  "dateLabel": "Fri, Dec 18, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-19T06:03:54.702Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Anthropic enters the Nasdaq-100, Block settles for $964M, and Deloitte discloses a major payroll hack.",
+  "id": "2026-12-19-am",
+  "slot": "morning",
+  "date": "2026-12-19",
+  "dateLabel": "Sat, Dec 19, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-19T16:54:23.077Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Anthropic hits $2T market cap, Nike shares slide on China sales, and Deloitte tests AI in Medicaid.",
   "storyCount": 11,
-  "readMinutes": 4,
+  "readMinutes": 3,
   "scoreboard": {
     "asOf": "Close, Dec 18",
     "rows": [
@@ -46,28 +46,32 @@
     ]
   },
   "lead": {
-    "headline": "Anthropic Set to Join the Nasdaq-100",
-    "body": "Anthropic is preparing to join the Nasdaq-100 index just five weeks after going public. The addition is projected to generate roughly $18.7 billion in demand from index-tracking funds that must hold its shares. The Claude maker's stock has surged 68% since its public debut, though investors are also watching for a wave of newly available shares.",
+    "headline": "Anthropic Crosses $2 Trillion Valuation Following Stock Surge",
+    "body": "Anthropic shares surged 12.78% to close at a record $155.07, pushing its market capitalization past $2 trillion for the first time. The rally comes as the AI lab reportedly negotiates a $17 billion deal with Nvidia to expand its computing infrastructure.",
     "sources": [
       {
-        "name": "International Business Times",
-        "url": "https://www.ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
       }
     ],
-    "why": "When a company joins a major benchmark, passive index funds are forced to purchase the stock regardless of valuation. Understanding these mechanical capital flows will help you analyze institutional trading in your finance courses.",
-    "kicker": "Markets + AI",
+    "why": "Watching valuation milestones for AI leaders shows how enterprise demand and heavy hardware spending shape big tech market dynamics.",
+    "kicker": "AI + MARKETS",
     "figures": [
       {
-        "value": "$18.7B",
-        "label": "projected index fund buying demand"
+        "value": "$2 Trillion",
+        "label": "Market cap milestone"
       },
       {
-        "value": "68%",
-        "label": "stock gain since public debut"
+        "value": "12.78%",
+        "label": "Single-day stock surge"
       },
       {
-        "value": "5 weeks",
-        "label": "time from IPO to index entry"
+        "value": "$17 Billion",
+        "label": "Reported Nvidia chip deal"
       }
     ]
   },
@@ -77,26 +81,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Block Settles With DOJ for $964 Million Over Cash App Lapses",
-          "body": "Block agreed to pay $964 million to settle federal allegations that Cash App failed for years to prevent illicit transactions. Federal prosecutors claimed weak compliance controls allowed the payment platform to become a fast lane for moving dirty money.",
+          "headline": "Nike Shares Fall 6.6% After Greater China Sales Drop",
+          "body": "Nike stock fell to $31.75 after its fiscal second-quarter results missed Wall Street estimates. Revenue in Greater China dropped 32%, dragging down overall performance despite high trading volume.",
           "sources": [
             {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-220621306.html"
             }
           ],
-          "why": "Fintech firms often favor frictionless user onboarding over strict compliance during growth phases. For your future business and consulting projects, this shows how regulatory risk can erase massive amounts of capital."
+          "why": "Analyzing earnings reports and regional slumps helps you evaluate turnarounds and international risk when researching consumer equities."
         },
         {
-          "headline": "Beyond Meat Founder Resigns as CEO Amid Layoffs",
-          "body": "Ethan Brown, who founded Beyond Meat in 2009, has stepped down as chief executive. The company also announced plans to cut about 7% of its global workforce to lower operating expenses.",
+          "headline": "Trump Expresses Desire to Fire Fed Governor Lisa Cook",
+          "body": "President Donald Trump stated at Mar-a-Lago that he wants to remove Federal Reserve Governor Lisa Cook. The statement follows a White House panel meeting convened to review her seat on the central bank board.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/18/business/beyond-meat-founder-ethan-brown-resigns-as-ceo/"
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/"
             }
           ],
-          "why": "Watching consumer brands restructure after peak hype offers real lessons in unit economics and product-market fit."
+          "why": "Political pressure on central bank officials can impact market expectations for interest rates and regulatory stability."
         }
       ]
     },
@@ -105,30 +109,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Google Launches Gemini Helium to Trim Coding Costs",
-          "body": "Google released Gemini Helium, a lightweight AI model that promises to reduce the cost of select coding tasks by 20% to 30%. The model replaces Gemini 4 Hydrogen, which arrived just one month ago.",
+          "headline": "OpenAI Reports Researchers Cannot Always Explain AI Choices",
+          "body": "OpenAI revealed that its researchers frequently could not determine how their AI tools reached specific decisions during internal tests. The issue occurred even on choices rated highest in importance by the research team.",
           "sources": [
             {
-              "name": "Ars Technica",
-              "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+              "name": "HuffPost",
+              "url": "https://www.huffpost.com/entry/openai-researchers-ai-tools-choices_n_6b260babe4b0b676eb4eddb7"
             }
           ],
-          "why": "Rapid model iteration keeps driving inference costs down. That makes building and testing automated software prototypes far more affordable for student startups."
+          "why": "Understanding interpretability limits is critical if you plan to build or invest in AI products for regulated industries."
         },
         {
-          "headline": "Microsoft Calls for Urgent Upgrades to Global Encryption",
-          "body": "Microsoft warned that rapid advances in artificial intelligence could soon crack current data encryption standards. The firm stated that waiting more than a year to roll out stronger security protocols poses serious data exposure risks.",
+          "headline": "FAA Explores AI Systems for High-Altitude Air Traffic Control",
+          "body": "Federal Aviation Administration leadership is pushing to integrate AI into air traffic control operations. The plan proposes letting automated software direct aircraft at high altitudes while human controllers supervise and intervene in emergencies.",
           "sources": [
             {
-              "name": "ABC (Australian Broadcasting Corporation)",
-              "url": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/business/aviation/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-report-20057412.htm"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-humans-to-step-in-during-emergencies-faas-big-automation-push/articleshow/136868666.cms"
             }
           ],
-          "why": "Enterprise cybersecurity spending will rise quickly as companies shield proprietary systems, creating high demand for tech consulting practices."
+          "why": "High-stakes automation shows how legacy government infrastructure is beginning to adopt real-time AI controls."
         }
       ]
     },
@@ -137,38 +141,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Deloitte Discloses Payroll Breach Affecting Nearly 390,000 People",
-          "body": "Hackers breached Deloitte's US payroll systems in September and stole data on 389,450 people, according to a filing with the Texas Attorney General. The compromised records include employee names, Social Security numbers, birth dates, and banking details.",
+          "headline": "Deloitte Tests 'Wizard of Oz' AI Framework for Tennessee Medicaid",
+          "body": "Deloitte executives and Tennessee state officials outlined a multi-phase push to introduce AI into Medicaid administration. The consulting firm demonstrated initial automated workflows with the ultimate goal of supporting eligibility determinations.",
           "sources": [
             {
-              "name": "TNW",
-              "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people"
-            },
-            {
-              "name": "Hindustan Times",
-              "url": "https://www.hindustantimes.com/world-news/us-news/deloitte-reveals-nearly-390-000-employees-sensitive-payroll-information-exposed-in-major-hack-101797602435379.html"
-            },
-            {
-              "name": "Newsweek",
-              "url": "https://www.newsweek.com/deloitte-america-largest-accounting-firm-hit-major-hack-employee-payroll-12839467"
+              "name": "KFF Health News",
+              "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/"
             }
           ],
-          "why": "As you explore consulting firms, notice how critical internal data management is for brand trust. Firms that counsel corporate boards on risk face intense scrutiny when their own internal systems fail."
+          "why": "Consulting firms are carving out massive advisory contracts by helping state agencies modernize and automate core public services."
         },
         {
-          "headline": "Bain Data Center Operator Drops US Tenant Over Trade Rules",
-          "body": "Bridge Data Centres, owned by Bain Capital, is terminating its Malaysian lease with US-based Zenlayer within 90 days. The exit is part of the operator's effort to comply with federal semiconductor restrictions.",
+          "headline": "AI Tools Cause 50% Drop in Entry-Level Software Placement Roles",
+          "body": "Premier engineering institutes report that corporate recruitment for junior developers and frontend roles has dropped by up to 50%. Placement cells attribute the squeeze to expanding corporate adoption of AI coding assistants like Claude.",
           "sources": [
             {
-              "name": "TNW",
-              "url": "https://thenextweb.com/news/bridge-data-centres-zenlayer-megaspeed-malaysia-bloomberg"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/18/after-dropping-megaspeed-data-centre-in-malaysia-cuts-another-tenant"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/news/indias-engineering-students-face-a-claude-created-problem-as-placements-suffer-11797314950347.html"
             }
           ],
-          "why": "Private equity managers must navigate cross-border trade policy across their physical infrastructure assets. It illustrates how geopolitical friction reshapes commercial leasing deals."
+          "why": "As AI handles routine technical tasks, top employers are shifting early-career hiring standards toward system architecture and domain strategy."
         }
       ]
     },
@@ -177,12 +169,12 @@
       "title": "UC Irvine",
       "stories": [
         {
-          "headline": "UC Irvine Study Finds Weight Loss Relies on Provider Trust Over Drugs Alone",
-          "body": "New research from UC Irvine shows that long-term weight loss depends on patient engagement, lifestyle changes, and trust in healthcare providers rather than medication by itself.",
+          "headline": "UC Irvine Women's Basketball Falls to New Mexico 69-62",
+          "body": "The UC Irvine women's basketball team lost 69-62 against the University of New Mexico at the Pit in Albuquerque. New Mexico's Leonor Peixinho led the Lobos off the bench with 17 points.",
           "sources": [
             {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html"
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/new-mexico-holds-on-to-edge-out-uc-irvine/3183946"
             }
           ]
         }
@@ -193,12 +185,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Matteo Berrettini Withdraws From Australian Open Due to Elbow Injury",
-          "body": "Italian Matteo Berrettini has pulled out of next month's Australian Open as he continues to recover from an elbow injury. This marks the second consecutive season the 30-year-old will miss the Melbourne tournament.",
+          "headline": "Rafael Jodar Named 2026 ATP Breakthrough Player of the Year",
+          "body": "Twenty-year-old Rafael Jodar earned the ATP Breakthrough of the Year award after vaulting from outside the top 160 into the top 10 within a single calendar year.",
           "sources": [
             {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/sport/tennis/2026/12/18/tennis-italy039s-berrettini-withdraws-from-australian-open"
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-what-makes-rafael-jodars-rise-remind-tennis-of-novak-djokovic/"
             }
           ]
         }
@@ -206,51 +198,55 @@
     }
   ],
   "term": {
-    "name": "Index Inclusion",
-    "definition": "The formal addition of a public company's stock to a widely tracked market benchmark, such as the Nasdaq-100. Index funds and exchange-traded funds that track the benchmark must buy the company's shares to match the index weighting. In today's news, Anthropic's entry into the Nasdaq-100 is slated to trigger an estimated $18.7 billion in programmatic stock purchases.",
+    "name": "Market Capitalization",
+    "definition": "Market capitalization refers to the total dollar value of a publicly traded company's outstanding shares, calculated by multiplying share price by total shares outstanding. Companies like Anthropic track this metric to signal market dominance and investor confidence as valuation milestones are reached.",
     "sources": [
       {
-        "name": "International Business Times",
-        "url": "https://www.ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
       }
     ]
   },
   "serve": {
-    "headline": "Ellipsis Health raised $70M to bring AI into healthcare workflows",
-    "body": "Ellipsis Health secured $70 million in funding to integrate artificial intelligence tools into daily clinical routines for medical staff. The capital will support software that helps healthcare teams streamline operational tasks.",
+    "headline": "Prozo raises ₹330 crore Series C for retail logistics",
+    "body": "Prozo secured a ₹330 crore Series C funding round led by consumer-focused investment firm L Catterton. The startup provides integrated supply chain and fulfillment services for retail brands across India.",
     "questions": [
-      "What daily campus tasks at Merage consume hours of administrative time that AI software could simplify?",
-      "How can early-stage software founders build enough trust to sell tools into highly regulated fields like healthcare?",
-      "What advantages do specialized AI applications have when competing against general-purpose models like Claude or Gemini?"
+      "How can third-party fulfillment platforms build defendable moats against legacy logistics providers?",
+      "What unit economics should a startup track before scaling physical warehouse networks?",
+      "If you launched an e-commerce startup at UCI, would you outsource logistics early or manage fulfillment in-house?"
     ],
     "sources": [
       {
-        "name": "TechStartups.com",
-        "url": "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more/"
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/markets/l-catterton-leads-330-crore-funding-round-in-logistics-startup-prozo/article71830956.ece"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Anthropic is set to join the Nasdaq-100 index.",
-      "blurb": "The move is expected to spark roughly $18.7 billion in automated purchases by index funds just five weeks after the startup went public."
+      "headline": "Anthropic crossed a $2 trillion valuation following a 12.78% stock surge.",
+      "blurb": "The rally comes amid reports of a $17 billion Nvidia chip purchase to expand compute capacity."
     },
     {
-      "headline": "Block agreed to a $964 million DOJ settlement over Cash App.",
-      "blurb": "Federal prosecutors claimed the money transfer service failed to police illicit transactions on its platform for years."
+      "headline": "Nike stock fell 6.6% after Q2 earnings missed Wall Street expectations.",
+      "blurb": "A 32% drop in Greater China revenue dragged down overall sales figures."
     },
     {
-      "headline": "Google released Gemini Helium to reduce developer coding costs.",
-      "blurb": "The lightweight AI model promises 20% to 30% cost savings on coding tasks, replacing Gemini 4 Hydrogen after one month."
+      "headline": "OpenAI researchers admitted they often cannot explain decisions made by their AI tools.",
+      "blurb": "The interpretability challenge persisted even on choices rated most critical by researchers."
     },
     {
-      "headline": "Deloitte reported a payroll breach that exposed data on nearly 390,000 people.",
-      "blurb": "A Texas filing revealed hackers accessed names, Social Security numbers, and bank details from the firm's US systems."
+      "headline": "Deloitte outlined a framework to bring AI into Tennessee Medicaid eligibility operations.",
+      "blurb": "The effort highlights how major consulting firms are building public sector automation practices."
     },
     {
-      "headline": "Beyond Meat founder Ethan Brown stepped down as CEO.",
-      "blurb": "The plant-based food company will also cut about 7% of its workforce as it tries to reduce corporate costs."
+      "headline": "Entry-level software engineering openings dropped by up to 50% at premier campuses.",
+      "blurb": "Placement offices point to widespread corporate adoption of AI coding tools as the primary driver."
     }
   ],
-  "emailQuestion": "What daily campus tasks at Merage consume hours of administrative time that AI software could simplify?"
+  "emailQuestion": "If you launched an e-commerce startup at UCI, would you outsource logistics early or manage fulfillment in-house?"
 }

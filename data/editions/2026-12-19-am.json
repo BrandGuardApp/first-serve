@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-19-am",
+  "slot": "morning",
+  "date": "2026-12-19",
+  "dateLabel": "Sat, Dec 19, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-19T16:54:23.077Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Anthropic hits $2T market cap, Nike shares slide on China sales, and Deloitte tests AI in Medicaid.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 18",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,301",
+        "change": "+1.46%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888",
+        "change": "+1.92%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "49,575",
+        "change": "+1.23%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.98%",
+        "change": "+1 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,678",
+        "change": "−1.52%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Anthropic Crosses $2 Trillion Valuation Following Stock Surge",
+    "body": "Anthropic shares surged 12.78% to close at a record $155.07, pushing its market capitalization past $2 trillion for the first time. The rally comes as the AI lab reportedly negotiates a $17 billion deal with Nvidia to expand its computing infrastructure.",
+    "sources": [
+      {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
+      }
+    ],
+    "why": "Watching valuation milestones for AI leaders shows how enterprise demand and heavy hardware spending shape big tech market dynamics.",
+    "kicker": "AI + MARKETS",
+    "figures": [
+      {
+        "value": "$2 Trillion",
+        "label": "Market cap milestone"
+      },
+      {
+        "value": "12.78%",
+        "label": "Single-day stock surge"
+      },
+      {
+        "value": "$17 Billion",
+        "label": "Reported Nvidia chip deal"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Nike Shares Fall 6.6% After Greater China Sales Drop",
+          "body": "Nike stock fell to $31.75 after its fiscal second-quarter results missed Wall Street estimates. Revenue in Greater China dropped 32%, dragging down overall performance despite high trading volume.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-220621306.html"
+            }
+          ],
+          "why": "Analyzing earnings reports and regional slumps helps you evaluate turnarounds and international risk when researching consumer equities."
+        },
+        {
+          "headline": "Trump Expresses Desire to Fire Fed Governor Lisa Cook",
+          "body": "President Donald Trump stated at Mar-a-Lago that he wants to remove Federal Reserve Governor Lisa Cook. The statement follows a White House panel meeting convened to review her seat on the central bank board.",
+          "sources": [
+            {
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/"
+            }
+          ],
+          "why": "Political pressure on central bank officials can impact market expectations for interest rates and regulatory stability."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "OpenAI Reports Researchers Cannot Always Explain AI Choices",
+          "body": "OpenAI revealed that its researchers frequently could not determine how their AI tools reached specific decisions during internal tests. The issue occurred even on choices rated highest in importance by the research team.",
+          "sources": [
+            {
+              "name": "HuffPost",
+              "url": "https://www.huffpost.com/entry/openai-researchers-ai-tools-choices_n_6b260babe4b0b676eb4eddb7"
+            }
+          ],
+          "why": "Understanding interpretability limits is critical if you plan to build or invest in AI products for regulated industries."
+        },
+        {
+          "headline": "FAA Explores AI Systems for High-Altitude Air Traffic Control",
+          "body": "Federal Aviation Administration leadership is pushing to integrate AI into air traffic control operations. The plan proposes letting automated software direct aircraft at high altitudes while human controllers supervise and intervene in emergencies.",
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/business/aviation/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-report-20057412.htm"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-humans-to-step-in-during-emergencies-faas-big-automation-push/articleshow/136868666.cms"
+            }
+          ],
+          "why": "High-stakes automation shows how legacy government infrastructure is beginning to adopt real-time AI controls."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte Tests 'Wizard of Oz' AI Framework for Tennessee Medicaid",
+          "body": "Deloitte executives and Tennessee state officials outlined a multi-phase push to introduce AI into Medicaid administration. The consulting firm demonstrated initial automated workflows with the ultimate goal of supporting eligibility determinations.",
+          "sources": [
+            {
+              "name": "KFF Health News",
+              "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/"
+            }
+          ],
+          "why": "Consulting firms are carving out massive advisory contracts by helping state agencies modernize and automate core public services."
+        },
+        {
+          "headline": "AI Tools Cause 50% Drop in Entry-Level Software Placement Roles",
+          "body": "Premier engineering institutes report that corporate recruitment for junior developers and frontend roles has dropped by up to 50%. Placement cells attribute the squeeze to expanding corporate adoption of AI coding assistants like Claude.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/news/indias-engineering-students-face-a-claude-created-problem-as-placements-suffer-11797314950347.html"
+            }
+          ],
+          "why": "As AI handles routine technical tasks, top employers are shifting early-career hiring standards toward system architecture and domain strategy."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Women's Basketball Falls to New Mexico 69-62",
+          "body": "The UC Irvine women's basketball team lost 69-62 against the University of New Mexico at the Pit in Albuquerque. New Mexico's Leonor Peixinho led the Lobos off the bench with 17 points.",
+          "sources": [
+            {
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/new-mexico-holds-on-to-edge-out-uc-irvine/3183946"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Rafael Jodar Named 2026 ATP Breakthrough Player of the Year",
+          "body": "Twenty-year-old Rafael Jodar earned the ATP Breakthrough of the Year award after vaulting from outside the top 160 into the top 10 within a single calendar year.",
+          "sources": [
+            {
+              "name": "Essentially Sports",
+              "url": "https://www.essentiallysports.com/tennis-news-what-makes-rafael-jodars-rise-remind-tennis-of-novak-djokovic/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Market Capitalization",
+    "definition": "Market capitalization refers to the total dollar value of a publicly traded company's outstanding shares, calculated by multiplying share price by total shares outstanding. Companies like Anthropic track this metric to signal market dominance and investor confidence as valuation milestones are reached.",
+    "sources": [
+      {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Prozo raises ₹330 crore Series C for retail logistics",
+    "body": "Prozo secured a ₹330 crore Series C funding round led by consumer-focused investment firm L Catterton. The startup provides integrated supply chain and fulfillment services for retail brands across India.",
+    "questions": [
+      "How can third-party fulfillment platforms build defendable moats against legacy logistics providers?",
+      "What unit economics should a startup track before scaling physical warehouse networks?",
+      "If you launched an e-commerce startup at UCI, would you outsource logistics early or manage fulfillment in-house?"
+    ],
+    "sources": [
+      {
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/markets/l-catterton-leads-330-crore-funding-round-in-logistics-startup-prozo/article71830956.ece"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Anthropic crossed a $2 trillion valuation following a 12.78% stock surge.",
+      "blurb": "The rally comes amid reports of a $17 billion Nvidia chip purchase to expand compute capacity."
+    },
+    {
+      "headline": "Nike stock fell 6.6% after Q2 earnings missed Wall Street expectations.",
+      "blurb": "A 32% drop in Greater China revenue dragged down overall sales figures."
+    },
+    {
+      "headline": "OpenAI researchers admitted they often cannot explain decisions made by their AI tools.",
+      "blurb": "The interpretability challenge persisted even on choices rated most critical by researchers."
+    },
+    {
+      "headline": "Deloitte outlined a framework to bring AI into Tennessee Medicaid eligibility operations.",
+      "blurb": "The effort highlights how major consulting firms are building public sector automation practices."
+    },
+    {
+      "headline": "Entry-level software engineering openings dropped by up to 50% at premier campuses.",
+      "blurb": "Placement offices point to widespread corporate adoption of AI coding tools as the primary driver."
+    }
+  ],
+  "emailQuestion": "If you launched an e-commerce startup at UCI, would you outsource logistics early or manage fulfillment in-house?"
+}
