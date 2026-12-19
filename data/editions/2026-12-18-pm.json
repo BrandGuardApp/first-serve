@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-18-pm",
+  "slot": "evening",
+  "date": "2026-12-18",
+  "dateLabel": "Fri, Dec 18, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-19T06:03:54.702Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Anthropic enters the Nasdaq-100, Block settles for $964M, and Deloitte discloses a major payroll hack.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 18",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,301",
+        "change": "+1.46%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888",
+        "change": "+1.92%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "49,575",
+        "change": "+1.23%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.98%",
+        "change": "+1 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,678",
+        "change": "−1.52%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Anthropic Set to Join the Nasdaq-100",
+    "body": "Anthropic is preparing to join the Nasdaq-100 index just five weeks after going public. The addition is projected to generate roughly $18.7 billion in demand from index-tracking funds that must hold its shares. The Claude maker's stock has surged 68% since its public debut, though investors are also watching for a wave of newly available shares.",
+    "sources": [
+      {
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
+      }
+    ],
+    "why": "When a company joins a major benchmark, passive index funds are forced to purchase the stock regardless of valuation. Understanding these mechanical capital flows will help you analyze institutional trading in your finance courses.",
+    "kicker": "Markets + AI",
+    "figures": [
+      {
+        "value": "$18.7B",
+        "label": "projected index fund buying demand"
+      },
+      {
+        "value": "68%",
+        "label": "stock gain since public debut"
+      },
+      {
+        "value": "5 weeks",
+        "label": "time from IPO to index entry"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Block Settles With DOJ for $964 Million Over Cash App Lapses",
+          "body": "Block agreed to pay $964 million to settle federal allegations that Cash App failed for years to prevent illicit transactions. Federal prosecutors claimed weak compliance controls allowed the payment platform to become a fast lane for moving dirty money.",
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339"
+            }
+          ],
+          "why": "Fintech firms often favor frictionless user onboarding over strict compliance during growth phases. For your future business and consulting projects, this shows how regulatory risk can erase massive amounts of capital."
+        },
+        {
+          "headline": "Beyond Meat Founder Resigns as CEO Amid Layoffs",
+          "body": "Ethan Brown, who founded Beyond Meat in 2009, has stepped down as chief executive. The company also announced plans to cut about 7% of its global workforce to lower operating expenses.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/18/business/beyond-meat-founder-ethan-brown-resigns-as-ceo/"
+            }
+          ],
+          "why": "Watching consumer brands restructure after peak hype offers real lessons in unit economics and product-market fit."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Google Launches Gemini Helium to Trim Coding Costs",
+          "body": "Google released Gemini Helium, a lightweight AI model that promises to reduce the cost of select coding tasks by 20% to 30%. The model replaces Gemini 4 Hydrogen, which arrived just one month ago.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+            }
+          ],
+          "why": "Rapid model iteration keeps driving inference costs down. That makes building and testing automated software prototypes far more affordable for student startups."
+        },
+        {
+          "headline": "Microsoft Calls for Urgent Upgrades to Global Encryption",
+          "body": "Microsoft warned that rapid advances in artificial intelligence could soon crack current data encryption standards. The firm stated that waiting more than a year to roll out stronger security protocols poses serious data exposure risks.",
+          "sources": [
+            {
+              "name": "ABC (Australian Broadcasting Corporation)",
+              "url": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
+            }
+          ],
+          "why": "Enterprise cybersecurity spending will rise quickly as companies shield proprietary systems, creating high demand for tech consulting practices."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte Discloses Payroll Breach Affecting Nearly 390,000 People",
+          "body": "Hackers breached Deloitte's US payroll systems in September and stole data on 389,450 people, according to a filing with the Texas Attorney General. The compromised records include employee names, Social Security numbers, birth dates, and banking details.",
+          "sources": [
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people"
+            },
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/world-news/us-news/deloitte-reveals-nearly-390-000-employees-sensitive-payroll-information-exposed-in-major-hack-101797602435379.html"
+            },
+            {
+              "name": "Newsweek",
+              "url": "https://www.newsweek.com/deloitte-america-largest-accounting-firm-hit-major-hack-employee-payroll-12839467"
+            }
+          ],
+          "why": "As you explore consulting firms, notice how critical internal data management is for brand trust. Firms that counsel corporate boards on risk face intense scrutiny when their own internal systems fail."
+        },
+        {
+          "headline": "Bain Data Center Operator Drops US Tenant Over Trade Rules",
+          "body": "Bridge Data Centres, owned by Bain Capital, is terminating its Malaysian lease with US-based Zenlayer within 90 days. The exit is part of the operator's effort to comply with federal semiconductor restrictions.",
+          "sources": [
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/bridge-data-centres-zenlayer-megaspeed-malaysia-bloomberg"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/18/after-dropping-megaspeed-data-centre-in-malaysia-cuts-another-tenant"
+            }
+          ],
+          "why": "Private equity managers must navigate cross-border trade policy across their physical infrastructure assets. It illustrates how geopolitical friction reshapes commercial leasing deals."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Study Finds Weight Loss Relies on Provider Trust Over Drugs Alone",
+          "body": "New research from UC Irvine shows that long-term weight loss depends on patient engagement, lifestyle changes, and trust in healthcare providers rather than medication by itself.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Matteo Berrettini Withdraws From Australian Open Due to Elbow Injury",
+          "body": "Italian Matteo Berrettini has pulled out of next month's Australian Open as he continues to recover from an elbow injury. This marks the second consecutive season the 30-year-old will miss the Melbourne tournament.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/18/tennis-italy039s-berrettini-withdraws-from-australian-open"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Index Inclusion",
+    "definition": "The formal addition of a public company's stock to a widely tracked market benchmark, such as the Nasdaq-100. Index funds and exchange-traded funds that track the benchmark must buy the company's shares to match the index weighting. In today's news, Anthropic's entry into the Nasdaq-100 is slated to trigger an estimated $18.7 billion in programmatic stock purchases.",
+    "sources": [
+      {
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Ellipsis Health raised $70M to bring AI into healthcare workflows",
+    "body": "Ellipsis Health secured $70 million in funding to integrate artificial intelligence tools into daily clinical routines for medical staff. The capital will support software that helps healthcare teams streamline operational tasks.",
+    "questions": [
+      "What daily campus tasks at Merage consume hours of administrative time that AI software could simplify?",
+      "How can early-stage software founders build enough trust to sell tools into highly regulated fields like healthcare?",
+      "What advantages do specialized AI applications have when competing against general-purpose models like Claude or Gemini?"
+    ],
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Anthropic is set to join the Nasdaq-100 index.",
+      "blurb": "The move is expected to spark roughly $18.7 billion in automated purchases by index funds just five weeks after the startup went public."
+    },
+    {
+      "headline": "Block agreed to a $964 million DOJ settlement over Cash App.",
+      "blurb": "Federal prosecutors claimed the money transfer service failed to police illicit transactions on its platform for years."
+    },
+    {
+      "headline": "Google released Gemini Helium to reduce developer coding costs.",
+      "blurb": "The lightweight AI model promises 20% to 30% cost savings on coding tasks, replacing Gemini 4 Hydrogen after one month."
+    },
+    {
+      "headline": "Deloitte reported a payroll breach that exposed data on nearly 390,000 people.",
+      "blurb": "A Texas filing revealed hackers accessed names, Social Security numbers, and bank details from the firm's US systems."
+    },
+    {
+      "headline": "Beyond Meat founder Ethan Brown stepped down as CEO.",
+      "blurb": "The plant-based food company will also cut about 7% of its workforce as it tries to reduce corporate costs."
+    }
+  ],
+  "emailQuestion": "What daily campus tasks at Merage consume hours of administrative time that AI software could simplify?"
+}
