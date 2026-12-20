@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-20-am",
+  "slot": "morning",
+  "date": "2026-12-20",
+  "dateLabel": "Sun, Dec 20, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-20T16:04:54.739Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "AI hiring slowdowns, NY vetoes dynamic pricing ban, and McKinsey breaks down airline profits.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 18",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,301",
+        "change": "+1.46%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888",
+        "change": "+1.92%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "49,575",
+        "change": "+1.23%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.98%",
+        "change": "+1 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,678",
+        "change": "−1.52%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "AI Automation Cuts Entry-Level White-Collar Hiring",
+    "body": "Artificial intelligence is quietly reducing entry-level corporate and tech job openings worldwide. Campus recruitment at some universities has dropped by up to 50 percent as firms automate entry-level coding and data tasks.",
+    "sources": [
+      {
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/business/up-to-50-fewer-campus-jobs-how-ai-is-quietly-closing-its-entry-level-door-12487065"
+      },
+      {
+        "name": "News24",
+        "url": "https://www.news24.com/business/economy/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20261219/"
+      }
+    ],
+    "why": "As a business student planning your career, focusing on problem-solving, client communication, and leveraging AI tools will matter far more than basic technical execution.",
+    "kicker": "Careers + AI",
+    "figures": [
+      {
+        "value": "50%",
+        "label": "drop in campus recruitment at select schools"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "New York Governor Vetoes Ban on Algorithmic Pricing",
+          "body": "Governor Kathy Hochul announced she will veto a New York state bill that aimed to restrict companies from setting personalized prices using customer data and shopping history.",
+          "sources": [
+            {
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+            }
+          ],
+          "why": "Understanding personalized pricing models gives you insight into corporate revenue optimization strategies studied in your business classes."
+        },
+        {
+          "headline": "Tech Stocks Fall as Investors Question AI Returns",
+          "body": "Nvidia shares have dropped over 24 percent in 2026 amid broader market concerns that massive AI capital expenditures are outstripping actual earnings.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html"
+            }
+          ],
+          "why": "Tracking how Wall Street evaluates capital spending against short-term revenue helps build your foundation in valuation and market analysis."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Apple Develops On-Device Siri AI Agents",
+          "body": "Apple job listings show the company is working on next-generation Siri AI agents designed to execute tasks directly on user devices for its global customer base.",
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/"
+            }
+          ],
+          "why": "On-device processing shifts hardware requirements and opens opportunities for edge-computing consumer applications."
+        },
+        {
+          "headline": "Anthropic AI Model Generates 270 Biological Hypotheses",
+          "body": "Anthropic published 270 AI-generated hypotheses that challenge existing biological concepts, although scientists note physical lab testing remains necessary.",
+          "sources": [
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/health_science/article/sysjgq4b7g"
+            }
+          ],
+          "why": "Seeing AI move into hypothesis creation demonstrates how deep-tech tools can shorten early research cycles for health and science startups."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Highlights Thin Airline Margins per Passenger",
+          "body": "A report from McKinsey reveals airlines earn barely more than the price of a cup of coffee per passenger, depending on premium cabin bookings to drive over half of their revenue.",
+          "sources": [
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/you-pay-thousands-for-a-flight-airlines-barely-make-the-price-of-a-coffee-mckinsey-14107721.html"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/airlines-make-barely-more-than-a-cup-of-coffee-per-passenger-as-premium-travel-reshapes-profits-mckinsey/articleshow/136888503.cms"
+            }
+          ],
+          "why": "This management consulting case study illustrates real-world unit economics, margin pressures, and price discrimination strategies."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Study Finds Weight Loss Requires Lifestyle Support Beyond Meds",
+          "body": "Research from UC Irvine shows that successful long-term weight management depends heavily on patient engagement and lifestyle adjustments alongside prescription drugs.",
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Stan Wawrinka Retires From Tennis After 24-Year Career",
+          "body": "Three-time Grand Slam champion Stan Wawrinka retired at age 41, celebrating his final event in Geneva alongside Roger Federer and Andy Murray.",
+          "sources": [
+            {
+              "name": "The Japan Times ",
+              "url": "https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/sport/tennis/switzerlands-stan-wawrinka-bids-farewell-to-tennis-with-one-last-backhand"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Surveillance Pricing",
+    "definition": "Surveillance pricing, also known as algorithmic pricing, is the practice of using a consumer's personal data, location, and purchase history to set individualized prices for goods or services. Regulators actively debate whether adjusting prices dynamically based on user profiles is unfair to consumers.",
+    "sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Solara Raises Growth Funding for Clean Energy Tech",
+    "body": "Clean energy startup Solara raised Rs 250 crore in growth capital to expand its operations. Key venture investors backed the round to accelerate technology deployment.",
+    "questions": [
+      "How can hardware startups balance heavy upfront capital demands with early cash flow?",
+      "What operational metrics matter most when pitching growth-stage investors?",
+      "How can student founders build connections with venture firms while still on campus?"
+    ],
+    "sources": [
+      {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/funding/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-december-20-14107508.html"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "AI automation cuts entry-level white-collar hiring.",
+      "blurb": "Campus recruitment at some universities dropped by up to 50 percent as firms automate basic technical tasks."
+    },
+    {
+      "headline": "New York's governor vetoes a ban on dynamic surveillance pricing.",
+      "blurb": "Kathy Hochul blocked state legislation that would have stopped companies from charging users different prices based on personal data."
+    },
+    {
+      "headline": "Nvidia drops 24% as markets question AI investment returns.",
+      "blurb": "Investors are expressing caution as tech infrastructure spending outpaces revenue growth."
+    },
+    {
+      "headline": "McKinsey report reveals thin airline margins per passenger.",
+      "blurb": "Airlines make little more than the cost of a coffee per seat, relying on premium cabins for over half of total revenue."
+    },
+    {
+      "headline": "Stan Wawrinka ends his 24-year tennis career in Geneva.",
+      "blurb": "The three-time Grand Slam champion stepped away at age 41 alongside Roger Federer and Andy Murray."
+    }
+  ],
+  "emailQuestion": "How can hardware startups balance heavy upfront capital demands with early cash flow?"
+}
