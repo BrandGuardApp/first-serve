@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-19-pm",
+  "slot": "evening",
+  "date": "2026-12-19",
+  "dateLabel": "Sat, Dec 19, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-20T04:41:32.078Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Deloitte's major payroll hack, SpaceX millionaires in LA, and an Anteater win at the Bren.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 18",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,301",
+        "change": "+1.46%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888",
+        "change": "+1.92%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "49,575",
+        "change": "+1.23%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.98%",
+        "change": "+1 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,678",
+        "change": "−1.52%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Deloitte Data Breach Exposes Payroll Records of Nearly 390,000 Employees",
+    "body": "Hackers breached Deloitte's US payroll systems in September, compromising sensitive personnel data across the firm. A December 15 regulatory filing with the Texas Attorney General confirmed that 389,450 people had their Social Security numbers, banking details, and birth dates accessed. Deloitte reported that it has found no evidence that the stolen data was misused or published online.",
+    "sources": [
+      {
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people"
+      },
+      {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/deloitte-reveals-nearly-390-000-employees-sensitive-payroll-information-exposed-in-major-hack-101797602435379.html"
+      },
+      {
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/deloitte-america-largest-accounting-firm-hit-major-hack-employee-payroll-12839467"
+      }
+    ],
+    "why": "As you target management consulting firms, this incident highlights the operational vulnerabilities inside elite partnerships and shows why data privacy and risk advisory are becoming urgent boardroom priorities.",
+    "kicker": "Consulting + Cybersecurity",
+    "figures": [
+      {
+        "value": "389,450",
+        "label": "US payroll records exposed"
+      },
+      {
+        "value": "37,296",
+        "label": "affected Texas employees"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "SpaceX IPO Windfall Drives Bidding Wars in Coastal Los Angeles",
+          "body": "Following SpaceX's June initial public offering, newly wealthy employees are fueling luxury home bidding wars across Los Angeles County's South Bay. High-end coastal beach enclaves are seeing sharp price spikes even as the broader regional housing market slows down.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/19/us-news/rich-spacex-employees-are-reshaping-las-coastal-home-market/"
+            }
+          ],
+          "why": "Understanding how tech liquidity events channel capital into local real estate will help you analyze wealth creation and asset cycles right here in Southern California."
+        },
+        {
+          "headline": "Micron Earnings Head-Scratcher Flashes Warnings Over Memory Prices",
+          "body": "Micron reported financial results that left Wall Street puzzled, as spot memory prices began signaling weaker underlying demand. Memory chip stocks slid after Micron warned of softer demand trends, reminding investors of past semiconductor boom-and-bust cycles.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html"
+            },
+            {
+              "name": "Seeking Alpha",
+              "url": "https://seekingalpha.com/article/4979199-the-1-minute-market-report-december-19-2026"
+            }
+          ],
+          "why": "When evaluating technology equities in your finance coursework, tracking component pricing often reveals market inflections well before headline earnings reports do."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic Moves to Bar Claude From Training Future AI Models",
+          "body": "Anthropic will restrict its Claude models from conducting specific AI research activities, including large language model pre-training. The firm cited concerns that autonomous systems could speed up the creation of more capable models beyond human oversight.",
+          "sources": [
+            {
+              "name": "Analytics India Magazine",
+              "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models"
+            }
+          ],
+          "why": "If you advise tech clients or build software startups, tracking where foundational AI providers place self-imposed guardrails clarifies where upcoming regulatory and compliance standards will land."
+        },
+        {
+          "headline": "Bionic Arm Lets Amputee Feel Touch in Clinical Trial",
+          "body": "In a University of Utah clinical trial, 33-year-old Avi Davidson became the first person to take home a nerve-connected LUKE Arm prosthesis. The experimental device restored physical sensation, allowing him to feel his wife's hand for the first time since his injury 17 years ago.",
+          "sources": [
+            {
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand"
+            }
+          ],
+          "why": "This shows how advanced neural interface research transitions from academic laboratories into commercially viable biomedical hardware."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Deloitte India Launches Nvidia-Powered Digital Twin Platform",
+          "body": "Deloitte India released an enterprise platform built with Nvidia digital twin technology to help companies design, test, and manage AI data centers. The tool targets infrastructure challenges as computing demands strain regional power and cooling capacity.",
+          "sources": [
+            {
+              "name": "Daily Excelsior",
+              "url": "https://www.dailyexcelsior.com/deloitte-india-launches-nvidia-powered-digital-twin-to-help-plan-operate-ai-data-centres/"
+            }
+          ],
+          "why": "Major consulting firms are moving beyond slide decks to co-develop technical software platforms with chip giants, creating hybrid strategy-and-engineering roles for business graduates."
+        },
+        {
+          "headline": "Tech and Consulting Heavyweights Lead Top Business School Placements",
+          "body": "Microsoft emerged as the top recruiter at IIM Mumbai, where top placement offers reached Rs 74.2 lakh and the class average hit Rs 33 lakh. Consulting firms Deloitte, PwC, and Accenture also recruited heavily across the graduating cohort.",
+          "sources": [
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/mumbai/iim-mumbai-records-742-lakh-highest-placement-package-as-microsoft-emerges-top-recruiter-average-salary-at-33-lakh"
+            }
+          ],
+          "why": "Even as broad campus hiring moderates, top-tier consulting and technology firms continue to pay high premiums for specialized analytical talent."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Men's Basketball Topples New Mexico 88-79 at Bren Events Center",
+          "body": "Tama Isaac scored 16 points with three 3-pointers to lead UC Irvine past New Mexico on Friday night. The Anteaters improved to 8-3 on the season and protected their home court to move to 7-0 in Irvine.",
+          "sources": [
+            {
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/emptying-the-notebook-lobos-in-for-long-season-if-this-is-who-they-are-away-from-the-pit/3184007"
+            },
+            {
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/lobos-again-lack-energy-focus-on-road-fall-to-0-3-away-from-the-pit/3183987"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-16-to-guide-uc-irvine-to-88-79-victory-over-new-mexico/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Sinner and Keys Pull Out of 2027 Australian Open",
+          "body": "World No. 2 Jannik Sinner, Madison Keys, and Matteo Berrettini have withdrawn from the 2027 Australian Open roughly a month before tournament play begins. Five players in total have pulled out of the season's opening Grand Slam event.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/australian-open-2027-full-list-of-withdrawals-and-replacements-as-sinner-keys-pull-out-article-156699224"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Liquidity Event",
+    "definition": "An event that enables private company founders, investors, and early employees to convert equity into cash or publicly tradeable stock, usually via an IPO or acquisition. As demonstrated by SpaceX's listing, these events create sudden personal fortunes that ripple out into local asset markets like commercial and residential real estate.",
+    "sources": [
+      {
+        "name": "New York Post",
+        "url": "https://nypost.com/2026/12/19/us-news/rich-spacex-employees-are-reshaping-las-coastal-home-market/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Solara secured Rs 250 crore in fresh growth capital",
+    "body": "Solara raised Rs 250 crore in a growth capital round announced in this week's venture funding pipeline. The company took on new backing during an active week of dealmaking across clean energy, space, and artificial intelligence startups.",
+    "questions": [
+      "What operational metrics would you review before allocating growth-stage capital to a scaling company?",
+      "How should early-stage founders balance local angel backing against larger institutional growth rounds?",
+      "Which startup resources at UC Irvine could help you stress-test a business model before pitching investors?"
+    ],
+    "sources": [
+      {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/funding/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-december-20-14107508.html"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Deloitte payroll breach exposes records of nearly 390,000 employees.",
+      "blurb": "A state filing revealed that hackers accessed Social Security numbers and bank details during a September cyberattack."
+    },
+    {
+      "headline": "SpaceX's IPO windfall is driving up coastal Los Angeles home prices.",
+      "blurb": "Newly minted employee millionaires are triggering bidding wars across South Bay beach enclaves."
+    },
+    {
+      "headline": "Anthropic restricts Claude from conducting advanced AI pre-training research.",
+      "blurb": "The company instituted safeguards to stop autonomous systems from training more capable models without human supervision."
+    },
+    {
+      "headline": "UC Irvine Men's Basketball beats New Mexico 88-79 to stay perfect at home.",
+      "blurb": "Tama Isaac scored 16 points as the Anteaters improved to 8-3 overall and 7-0 at the Bren Events Center."
+    },
+    {
+      "headline": "Jannik Sinner and Madison Keys withdraw from the 2027 Australian Open.",
+      "blurb": "Five competitors have dropped out of the season's first Grand Slam a month before main draw action begins."
+    }
+  ],
+  "emailQuestion": "What operational metrics would you review before allocating growth-stage capital to a scaling company?"
+}
