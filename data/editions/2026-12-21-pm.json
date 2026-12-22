@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-21-pm",
+  "slot": "evening",
+  "date": "2026-12-21",
+  "dateLabel": "Mon, Dec 21, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-22T03:46:54.518Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Capital One buys Car.com for $993M, Anthropic slides on Nasdaq-100 debut, and pro tennis heads to LA.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 21",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,349",
+        "change": "+0.66%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,017",
+        "change": "+0.52%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "49,800",
+        "change": "+0.45%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.01%",
+        "change": "+3 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,637",
+        "change": "+0.03%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Capital One Bets $993 Million to Take Over Car Shopping",
+    "body": "Capital One agreed to buy online auto marketplace Car.com for roughly $993 million in cash. The credit card giant wants to control both the car shopping search and the auto loan financing in one place.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
+      }
+    ],
+    "why": "As you study corporate valuation at Merage, watch how traditional consumer lenders buy digital marketplaces to capture borrower demand directly at the point of sale.",
+    "kicker": "Fintech + M&A",
+    "figures": [
+      {
+        "value": "$993M",
+        "label": "all-cash purchase price"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Automakers Plan to Pass Tariff Costs to Car Buyers in 2027",
+          "body": "Car companies have largely absorbed President Trump's auto tariffs until now, shielding shoppers from higher sticker prices. That buffer ends heading into 2027, meaning retail vehicle prices will likely jump.",
+          "sources": [
+            {
+              "name": "Jalopnik",
+              "url": "https://www.jalopnik.com/2352327/car-prices-go-up-tariff-costs-2027/"
+            }
+          ],
+          "why": "This is a direct case study for your microeconomics classes on cost pass-through and how supply chain policy hits retail consumers."
+        },
+        {
+          "headline": "Trader Behind $300 Million Win Bets on S&P 500 Surging",
+          "body": "A trader who netted $300 million by timing the stock market bottom in March has built a massive position targeting a potential billion-dollar payout. The bet wagers that the S&P 500 will extend its rally into 2027.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
+            }
+          ],
+          "why": "Following large options flow shows you how top hedge funds and market whales position for continuation rather than trying to call market tops."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Alphabet Climbs as Gemini Helium Cuts Frontier Model Costs",
+          "body": "Alphabet shares rose 3.6% after benchmark tests showed its new Gemini Helium model matched Anthropic's Claude Opus 5.5 performance. The key differentiator is cost: Google is delivering that performance at about one-third of the price.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
+            }
+          ],
+          "why": "Rapid cost deflation for top-tier models means startups can build AI applications with far stronger unit economics and lower API bills."
+        },
+        {
+          "headline": "Anthropic Slides 10% on Its First Day in the Nasdaq-100",
+          "body": "Anthropic shares dropped 9.58% on Monday as the AI firm officially joined the Nasdaq-100 index during its annual reconstitution. The decline came despite massive gains since its debut, showing signs of profit taking.",
+          "sources": [
+            {
+              "name": "Finbold",
+              "url": "https://finbold.com/anthropics-nasdaq-100-debut-sends-ant-stock-crashing-10/"
+            },
+            {
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/markets/anthropic-shares-slump-nearly-10-on-their-first-day-in-nasdaq-100-12495666"
+            }
+          ],
+          "why": "Index rebalancing often triggers crowded run-ups followed by immediate selling once passive funds finish buying, a key market pattern to track."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Bain Pushes Banks to Prepare Early for Quantum Computing",
+          "body": "A new report from Bain & Company urges banks, insurers, and asset managers to invest early in quantum computing capabilities. Bain highlighted how quantum algorithms will redefine fraud prevention, digital asset security, and risk modeling.",
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/technology/quantum-computing-india-banks-bain-report-niti-aayog-20058377.htm"
+            }
+          ],
+          "why": "Strategy firms like Bain win major advisory mandates by helping legacy financial clients prepare for deep-tech shifts well before mainstream adoption."
+        },
+        {
+          "headline": "Deloitte India Deploys AI Data Center Digital Twin",
+          "body": "Deloitte India introduced a digital twin platform to optimize AI data center management, backed by a planned 100 crore rupee investment into AI labs, simulation software, and Nvidia GPU infrastructure.",
+          "sources": [
+            {
+              "name": "Analytics India Magazine",
+              "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment"
+            }
+          ],
+          "why": "Consulting firms are moving beyond slides into building proprietary simulation software, creating technical advisory roles for business graduates."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "World Tennis League Brings Team Tennis to Los Angeles",
+          "body": "The World Tennis League announced it will stage an event at Dignity Health Sports Park from February 28 to March 1. The exhibition tournament pairs top pros in a team format with entertainment.",
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/sports/world-tennis-league-to-open-new-chapter-in-los-angeles-from-february-28-to-march-1-20057736.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Sell the News",
+    "definition": "A market habit where investors buy a stock ahead of an anticipated positive event, such as earnings, product releases, or index additions, and then sell aggressively once the news becomes official to lock in profits. Anthropic experienced this on Monday, plunging nearly 10% the exact day it formally joined the Nasdaq-100.",
+    "sources": [
+      {
+        "name": "Finbold",
+        "url": "https://finbold.com/anthropics-nasdaq-100-debut-sends-ant-stock-crashing-10/"
+      },
+      {
+        "name": "NDTV Profit",
+        "url": "https://www.ndtvprofit.com/markets/anthropic-shares-slump-nearly-10-on-their-first-day-in-nasdaq-100-12495666"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Desert Ant Labs raised $23M to run AI models on your phone",
+    "body": "The Amsterdam startup develops specialized AI models and software that execute large language models locally on phones, laptops, and robots without sending requests to the cloud. European venture capital firms Plural and Relentless co-led the seed round.",
+    "questions": [
+      "What apps on your phone feel laggy or intrusive because they process your data in the cloud instead of locally?",
+      "If campus robotics and connected devices run offline, what new student services or security tools become viable?",
+      "How should an on-device AI startup price its software when it does not incur server and cloud GPU hosting expenses?"
+    ],
+    "sources": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Capital One acquires Car.com in $993 million cash buyout",
+      "blurb": "The consumer credit giant wants to bundle car discovery and auto loans into one platform."
+    },
+    {
+      "headline": "Anthropic drops 10% on its Nasdaq-100 debut",
+      "blurb": "A classic sell-the-news reaction hit the AI leader on its first official day in the benchmark index."
+    },
+    {
+      "headline": "Google's Gemini Helium matches top Claude performance at one-third cost",
+      "blurb": "Alphabet shares gained 3.6% after benchmarks proved high-end AI inference is getting significantly cheaper."
+    },
+    {
+      "headline": "Bain urges financial institutions to prepare for quantum computing",
+      "blurb": "Consultants warn banks to modernize risk management and fraud defenses before quantum disruption arrives."
+    },
+    {
+      "headline": "World Tennis League lands in Los Angeles this February",
+      "blurb": "The fast-paced team tennis series heads to Dignity Health Sports Park for a three-day stop."
+    }
+  ],
+  "emailQuestion": "What apps on your phone feel laggy or intrusive because they process your data in the cloud instead of locally?"
+}
