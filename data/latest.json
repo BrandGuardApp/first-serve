@@ -1,65 +1,77 @@
 {
-  "id": "2026-12-21-pm",
-  "slot": "evening",
-  "date": "2026-12-21",
-  "dateLabel": "Mon, Dec 21, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-22T03:46:54.518Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Capital One buys Car.com for $993M, Anthropic slides on Nasdaq-100 debut, and pro tennis heads to LA.",
-  "storyCount": 10,
-  "readMinutes": 3,
+  "id": "2026-12-22-am",
+  "slot": "morning",
+  "date": "2026-12-22",
+  "dateLabel": "Tue, Dec 22, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-22T19:06:25.867Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "SpaceX shares fund Trump Accounts, US tightens AI chip curbs, and UCI hoops wins six straight.",
+  "storyCount": 11,
+  "readMinutes": 4,
   "scoreboard": {
-    "asOf": "Close, Dec 21",
+    "asOf": "2:05 PM ET, Dec 22",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,349",
-        "change": "+0.66%",
-        "direction": "up"
+        "value": "7,312",
+        "change": "−0.51%",
+        "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "25,017",
-        "change": "+0.52%",
-        "direction": "up"
+        "value": "24,725",
+        "change": "−1.17%",
+        "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "49,800",
-        "change": "+0.45%",
-        "direction": "up"
+        "value": "49,735",
+        "change": "−0.13%",
+        "direction": "down"
       },
       {
         "name": "10-yr Treasury",
         "value": "5.01%",
-        "change": "+3 bp",
-        "direction": "up"
+        "change": "0 bp",
+        "direction": "flat"
       },
       {
         "name": "Gold",
-        "value": "$3,637",
-        "change": "+0.03%",
-        "direction": "up"
+        "value": "$3,605",
+        "change": "−0.84%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Capital One Bets $993 Million to Take Over Car Shopping",
-    "body": "Capital One agreed to buy online auto marketplace Car.com for roughly $993 million in cash. The credit card giant wants to control both the car shopping search and the auto loan financing in one place.",
+    "headline": "SpaceX deposits $300 in private shares into millions of Trump Accounts",
+    "body": "More than 9 million children under 18 received two shares of SpaceX, worth roughly $300, inside government-backed Trump Accounts. SpaceX donated one share per account and chief executive Elon Musk matched it with another, lifting total deposits in the program to $13 billion since July.",
     "sources": [
       {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
+        "name": "BBC",
+        "url": "https://www.bbc.com/news/articles/crlyy43184q7o"
+      },
+      {
+        "name": "USA Today",
+        "url": "https://www.usatoday.com/story/news/politics/2026/12/21/trump-accounts-announcement-eligibility-spacex-share/93329901007/"
       }
     ],
-    "why": "As you study corporate valuation at Merage, watch how traditional consumer lenders buy digital marketplaces to capture borrower demand directly at the point of sale.",
-    "kicker": "Fintech + M&A",
+    "why": "This is a rare look at how private startup equity can be distributed at national scale, offering a live case study in private market valuation and custodial investing.",
+    "kicker": "Startups + Policy",
     "figures": [
       {
-        "value": "$993M",
-        "label": "all-cash purchase price"
+        "value": "$13B",
+        "label": "total deposited since July"
+      },
+      {
+        "value": "9M+",
+        "label": "accounts funded"
+      },
+      {
+        "value": "$300",
+        "label": "combined value of two shares"
       }
     ]
   },
@@ -69,26 +81,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Automakers Plan to Pass Tariff Costs to Car Buyers in 2027",
-          "body": "Car companies have largely absorbed President Trump's auto tariffs until now, shielding shoppers from higher sticker prices. That buffer ends heading into 2027, meaning retail vehicle prices will likely jump.",
+          "headline": "Acko files draft IPO papers to raise up to Rs 3,000 crore",
+          "body": "Insurtech firm Acko Technology & Services filed its draft red herring prospectus for an initial public offering in India. The deal includes a fresh issue of Rs 1,250 crore and an offer for sale of up to 1.9 crore shares by early backers, including Amazon and Lightspeed.",
           "sources": [
             {
-              "name": "Jalopnik",
-              "url": "https://www.jalopnik.com/2352327/car-prices-go-up-tariff-costs-2027/"
+              "name": "The Financial Express",
+              "url": "https://www.financialexpress.com/market/ipo-news/acko-ipo-drhp-1250-cr-fresh-issue-1-9-cr-ofs-amazon-lightspeed-to-trim-stake/4416665/"
             }
           ],
-          "why": "This is a direct case study for your microeconomics classes on cost pass-through and how supply chain policy hits retail consumers."
+          "why": "Understanding the split between fresh growth capital and an offer for sale by early venture backers is a core skill for corporate finance and investment analysis."
         },
         {
-          "headline": "Trader Behind $300 Million Win Bets on S&P 500 Surging",
-          "body": "A trader who netted $300 million by timing the stock market bottom in March has built a massive position targeting a potential billion-dollar payout. The bet wagers that the S&P 500 will extend its rally into 2027.",
+          "headline": "10-year Treasury yield climbs past 5% as markets watch inflation data",
+          "body": "The benchmark 10-year U.S. Treasury yield settled above 5.008%, pressuring precious metals like gold and silver. Meanwhile, the Chicago Fed National Activity Index dropped to -0.15 in November, pointing to below-trend economic momentum ahead of Wednesday's core PCE inflation report.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
+              "name": "Kitco",
+              "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
             }
           ],
-          "why": "Following large options flow shows you how top hedge funds and market whales position for continuation rather than trying to call market tops."
+          "why": "Higher risk-free Treasury yields make borrowing pricier for companies and set the baseline discount rate you will use to value investments in Merage classes."
         }
       ]
     },
@@ -97,30 +109,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Alphabet Climbs as Gemini Helium Cuts Frontier Model Costs",
-          "body": "Alphabet shares rose 3.6% after benchmark tests showed its new Gemini Helium model matched Anthropic's Claude Opus 5.5 performance. The key differentiator is cost: Google is delivering that performance at about one-third of the price.",
+          "headline": "US House unanimously passes bill to tighten AI chip export controls",
+          "body": "Lawmakers approved legislation restricting foreign access to advanced semiconductor chips essential for artificial intelligence models, sending the measure to the president. The move drew immediate warnings from Beijing, which pledged countermeasures.",
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
-            }
-          ],
-          "why": "Rapid cost deflation for top-tier models means startups can build AI applications with far stronger unit economics and lower API bills."
-        },
-        {
-          "headline": "Anthropic Slides 10% on Its First Day in the Nasdaq-100",
-          "body": "Anthropic shares dropped 9.58% on Monday as the AI firm officially joined the Nasdaq-100 index during its annual reconstitution. The decline came despite massive gains since its debut, showing signs of profit taking.",
-          "sources": [
-            {
-              "name": "Finbold",
-              "url": "https://finbold.com/anthropics-nasdaq-100-debut-sends-ant-stock-crashing-10/"
+              "name": "ZeroHedge",
+              "url": "https://www.zerohedge.com/markets/chip-names-focus-after-us-house-passes-chip-export-curbs-china-warns-countermeasures"
             },
             {
-              "name": "NDTV Profit",
-              "url": "https://www.ndtvprofit.com/markets/anthropic-shares-slump-nearly-10-on-their-first-day-in-nasdaq-100-12495666"
+              "name": "TheJournal.ie",
+              "url": "https://www.thejournal.ie/us-chip-export-restrictions-7266562-Dec2026/"
             }
           ],
-          "why": "Index rebalancing often triggers crowded run-ups followed by immediate selling once passive funds finish buying, a key market pattern to track."
+          "why": "Geopolitical trade rules directly alter semiconductor supply chains, which is essential context if you want to advise enterprise tech clients."
+        },
+        {
+          "headline": "California cargo heists target $200 million in Nvidia AI chips",
+          "body": "Organized crime rings in California have stolen roughly $200 million worth of high-end Nvidia supercomputer chips and server parts intended for export. The coordinated thefts have exposed vulnerabilities across the domestic AI hardware distribution chain.",
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/technology/nvidia-chip-heist-worth-200-million-exposes-growing-weak-link-in-ai-supply-chain-20058759.htm"
+            }
+          ],
+          "why": "Hardware security and logistics resilience are quickly turning into urgent operational consulting assignments for data center operators."
         }
       ]
     },
@@ -129,26 +141,50 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Bain Pushes Banks to Prepare Early for Quantum Computing",
-          "body": "A new report from Bain & Company urges banks, insurers, and asset managers to invest early in quantum computing capabilities. Bain highlighted how quantum algorithms will redefine fraud prevention, digital asset security, and risk modeling.",
+          "headline": "McKinsey report finds human leadership outpaces pure automation in AI ROI",
+          "body": "A new McKinsey study shows companies generate far higher enterprise value when they redesign operating models around human judgment rather than simply cutting tasks through automation. The report highlights critical thinking and cross-functional decision-making as the primary drivers of workplace success.",
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://www.cnbctv18.com/technology/quantum-computing-india-banks-bain-report-niti-aayog-20058377.htm"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-led-business-transformation-to-drive-enterprise-value-make-human-leadership-critical-for-future-workforce-mckinsey/articleshow/136941974.cms"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/ai-reshapes-the-business-playbook-human-leadership-holds-the-key-to-future-success-mckinsey"
             }
           ],
-          "why": "Strategy firms like Bain win major advisory mandates by helping legacy financial clients prepare for deep-tech shifts well before mainstream adoption."
+          "why": "When preparing for consulting case interviews, focus on how human leadership directs AI workflows instead of assuming technology replaces human managers."
         },
         {
-          "headline": "Deloitte India Deploys AI Data Center Digital Twin",
-          "body": "Deloitte India introduced a digital twin platform to optimize AI data center management, backed by a planned 100 crore rupee investment into AI labs, simulation software, and Nvidia GPU infrastructure.",
+          "headline": "Junior tech recruitment drops up to 50% on college campuses",
+          "body": "University placement data reveals entry-level tech hiring has fallen by up to 50% as firms automate junior programming tasks. Graduating students also face smaller starting pay packages and longer employment lock-in agreements across multiple global markets.",
           "sources": [
             {
-              "name": "Analytics India Magazine",
-              "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html"
+            },
+            {
+              "name": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/business/up-to-50-fewer-campus-jobs-how-ai-is-quietly-closing-its-entry-level-door-12487065"
             }
           ],
-          "why": "Consulting firms are moving beyond slides into building proprietary simulation software, creating technical advisory roles for business graduates."
+          "why": "Relying purely on standard coding skills is no longer enough, making business acumen and client communication vital differentiators for early internships."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Anteaters rally past Hawaii 72-70 for sixth consecutive win",
+          "body": "Tama Isaac scored 19 points while shooting 5 of 6 from 3-point range to lead UC Irvine men's basketball to a second-half comeback victory over Hawaii in Honolulu.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-19-and-uc-irvine-rallies-to-beat-hawaii-72-70-for-6th-straight-victory/"
+            }
+          ]
         }
       ]
     },
@@ -157,12 +193,16 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "World Tennis League Brings Team Tennis to Los Angeles",
-          "body": "The World Tennis League announced it will stage an event at Dignity Health Sports Park from February 28 to March 1. The exhibition tournament pairs top pros in a team format with entertainment.",
+          "headline": "Rafael Nadal set to face Ben Shelton at Las Vegas MGM Slam",
+          "body": "Rafael Nadal will play his first competitive match since his 2024 retirement at the MGM Slam exhibition in Las Vegas on February 28, partnering Rafael Jodar against Americans Ben Shelton and Learner Tien.",
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://www.cnbctv18.com/sports/world-tennis-league-to-open-new-chapter-in-los-angeles-from-february-28-to-march-1-20057736.htm"
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/sports/rafael-nadal-to-make-competitive-tennis-return-after-retirement-face-ben-shelton-at-the-mgm-slam-2027-in-las-vegas"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/22/tennis-nadal-to-face-shelton-as-mgm-slam-announces-2027-field"
             }
           ]
         }
@@ -170,55 +210,51 @@
     }
   ],
   "term": {
-    "name": "Sell the News",
-    "definition": "A market habit where investors buy a stock ahead of an anticipated positive event, such as earnings, product releases, or index additions, and then sell aggressively once the news becomes official to lock in profits. Anthropic experienced this on Monday, plunging nearly 10% the exact day it formally joined the Nasdaq-100.",
+    "name": "Offer for Sale (OFS)",
+    "definition": "An Offer for Sale is a mechanism in an IPO where existing shareholders, such as venture capital funds or company founders, sell their existing equity to the public. Unlike a fresh issue of shares, an OFS does not inject new capital into the company balance sheet. The net cash proceeds flow directly to the investors who are selling their stakes.",
     "sources": [
       {
-        "name": "Finbold",
-        "url": "https://finbold.com/anthropics-nasdaq-100-debut-sends-ant-stock-crashing-10/"
-      },
-      {
-        "name": "NDTV Profit",
-        "url": "https://www.ndtvprofit.com/markets/anthropic-shares-slump-nearly-10-on-their-first-day-in-nasdaq-100-12495666"
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com/market/ipo-news/acko-ipo-drhp-1250-cr-fresh-issue-1-9-cr-ofs-amazon-lightspeed-to-trim-stake/4416665/"
       }
     ]
   },
   "serve": {
-    "headline": "Desert Ant Labs raised $23M to run AI models on your phone",
-    "body": "The Amsterdam startup develops specialized AI models and software that execute large language models locally on phones, laptops, and robots without sending requests to the cloud. European venture capital firms Plural and Relentless co-led the seed round.",
+    "headline": "ShopperAI raised $9M to help retail bots track shelf stock",
+    "body": "Israeli startup ShopperAI secured $9 million to map physical store shelves in real time so autonomous AI shopping agents know what inventory is present. The investment round was led by BRM with backing from grocery operators including Sapir Group, alongside an integration agreement with a Carrefour franchisee.",
     "questions": [
-      "What apps on your phone feel laggy or intrusive because they process your data in the cloud instead of locally?",
-      "If campus robotics and connected devices run offline, what new student services or security tools become viable?",
-      "How should an on-device AI startup price its software when it does not incur server and cloud GPU hosting expenses?"
+      "What is one campus grocery or dining problem at UCI where real-time inventory tracking would save students time?",
+      "Would brick-and-mortar grocery stores prefer paying a software subscription or sharing a cut of robot-assisted sales?",
+      "How can physical retailers prevent online AI bots from reserving popular items before in-person shoppers reach the aisle?"
     ],
     "sources": [
       {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/21/israeli-startup-shopperai-raises-9m-signs-carrefour-franchisee-deal-to-bring-ai-agents-to-physical-retail/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Capital One acquires Car.com in $993 million cash buyout",
-      "blurb": "The consumer credit giant wants to bundle car discovery and auto loans into one platform."
+      "headline": "SpaceX shares deposited into 9 million Trump Accounts",
+      "blurb": "Eligible kids received two private shares valued around $300 in total."
     },
     {
-      "headline": "Anthropic drops 10% on its Nasdaq-100 debut",
-      "blurb": "A classic sell-the-news reaction hit the AI leader on its first official day in the benchmark index."
+      "headline": "House passes strict AI chip export curbs",
+      "blurb": "The unanimous vote limits semiconductor sales to China and prompts retaliation warnings."
     },
     {
-      "headline": "Google's Gemini Helium matches top Claude performance at one-third cost",
-      "blurb": "Alphabet shares gained 3.6% after benchmarks proved high-end AI inference is getting significantly cheaper."
+      "headline": "McKinsey highlights human judgment over pure automation",
+      "blurb": "Firms redesigning operations around leadership create more enterprise value with AI."
     },
     {
-      "headline": "Bain urges financial institutions to prepare for quantum computing",
-      "blurb": "Consultants warn banks to modernize risk management and fraud defenses before quantum disruption arrives."
+      "headline": "Thieves target $200M in California Nvidia chips",
+      "blurb": "Organized cargo thefts reveal growing security gaps in the AI server supply chain."
     },
     {
-      "headline": "World Tennis League lands in Los Angeles this February",
-      "blurb": "The fast-paced team tennis series heads to Dignity Health Sports Park for a three-day stop."
+      "headline": "Anteaters extend win streak to six games",
+      "blurb": "Tama Isaac's 19 points propelled UC Irvine past Hawaii in a 72-70 comeback."
     }
   ],
-  "emailQuestion": "What apps on your phone feel laggy or intrusive because they process your data in the cloud instead of locally?"
+  "emailQuestion": "What is one campus grocery or dining problem at UCI where real-time inventory tracking would save students time?"
 }
