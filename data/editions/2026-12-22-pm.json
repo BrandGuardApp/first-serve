@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-22-pm",
+  "slot": "evening",
+  "date": "2026-12-22",
+  "dateLabel": "Tue, Dec 22, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-23T05:47:09.923Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "S&P downgrades Nvidia rating, Intel lands $22B China AI deal, and Serena returns for doubles.",
+  "storyCount": 11,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 22",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,318",
+        "change": "+0.23%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,746",
+        "change": "−1.08%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,781",
+        "change": "+0.42%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.01%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,607",
+        "change": "−0.02%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "S&P cuts Nvidia's credit rating over export compliance risks",
+    "body": "S&P Global Ratings lowered Nvidia's long-term credit rating by one notch from AA to AA- on Tuesday. The rating agency cited potential export-control violations and ongoing investigations as key downside risks, even though Nvidia's underlying cash flow and business fundamentals remain strong.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+      }
+    ],
+    "why": "Credit downgrades raise borrowing costs for corporations, which can directly change how aggressive tech firms can be with capital expenditures and strategic acquisitions.",
+    "kicker": "AI & Markets",
+    "figures": [
+      {
+        "value": "AA-",
+        "label": "New credit rating"
+      },
+      {
+        "value": "1 notch",
+        "label": "Rating downgrade"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Consumer confidence falls in sharpest monthly drop since 2020",
+          "body": "The Conference Board's consumer confidence index fell 10.2 points to 92.2 from November to December. US consumers reported growing concern over near-term income, business conditions, and job market opportunities.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html"
+            }
+          ],
+          "why": "Weaker consumer confidence often leads to reduced household spending, impacting corporate revenue projections you analyze in financial case studies."
+        },
+        {
+          "headline": "Citadel strategist warns Americans hold record stock exposure",
+          "body": "Scott Rubner of Citadel Securities reported that stocks now make up 49 percent of American household assets, while cash reserves have reached their lowest point since the dot-com era. The heavy concentration leaves fewer available cash buyers to keep driving market gains.",
+          "sources": [
+            {
+              "name": "ZeroHedge",
+              "url": "https://www.zerohedge.com/markets/stocks-49-household-assets-cash-lowest-dot-com-peak-citadel-securities-rubner-asks-whos"
+            }
+          ],
+          "why": "When retail cash levels drop this low, stock market valuations become much more sensitive to sudden economic bad news."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Intel secures $22 billion in AI chip commitments from Chinese tech giants",
+          "body": "ByteDance, Alibaba, and Tencent have committed up to $22 billion to buy Intel's AI chips. The major orders come as tightening US trade rules disrupt Nvidia's shipments into China.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html"
+            }
+          ],
+          "why": "Tracking how government regulations shift market share between tech giants gives real-world context for competitive strategy classes."
+        },
+        {
+          "headline": "OpenAI opens new international office in Toronto",
+          "body": "OpenAI is expanding its international presence with a new office in Toronto. George Osborne, head of OpenAI for Countries, pointed to Canada's deep talent pool as the primary driver for the move.",
+          "sources": [
+            {
+              "name": "CBC.ca",
+              "url": "https://www.cbc.ca/news/canada/toronto/openai-toronto-office-new-9.7471845"
+            }
+          ],
+          "why": "Following where major AI labs establish hubs highlights where future tech recruiting and startup ecosystems are expanding."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Bain report shows 53 percent of consumers reject AI-generated media",
+          "body": "A study from management consulting firm Bain & Company reveals that 53 percent of audiences are actively pushing back against generic AI content. The report emphasizes that authentic human storytelling still wins over younger demographics.",
+          "sources": [
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/"
+            }
+          ],
+          "why": "Consultants regularly advise media clients on consumer preferences, making audience trust in AI content a major topic for future project teams."
+        },
+        {
+          "headline": "Deloitte survey shows 81% of firms want AI for tax compliance",
+          "body": "A Deloitte survey shows that corporate finance departments are quickly making AI the standard for tax work. 81 percent of surveyed firms want AI-driven validation, while 76 percent seek automated error detection.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/deloitte-india-survey-finds-ai-becoming-standard-for-tax-compliance/tldr"
+            }
+          ],
+          "why": "If you pursue management or accounting consulting, client engagements will increasingly focus on automating compliance workflows."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball tops New Mexico 88-79 at home",
+          "body": "The Anteaters defeated the UNM Lobos 88-79 at the Bren Events Center, taking advantage of strong defense and rim protection to keep New Mexico winless on the road.",
+          "sources": [
+            {
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/emptying-the-notebook-lobos-in-for-long-season-if-this-is-who-they-are-away-from-the-pit/3184007"
+            },
+            {
+              "name": "Albuquerque Journal",
+              "url": "https://www.abqjournal.com/sports/lobos-again-lack-energy-focus-on-road-fall-to-0-3-away-from-the-pit/3183987"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Serena Williams commits to doubles at 2027 Australian Open",
+          "body": "Serena Williams will team up with reigning Wimbledon champion Linda Noskova for doubles at the 2027 Australian Open, expanding her tournament schedule following her mid-2026 return to the tour.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/sports/serena-williams-set-for-australian-open-return/story"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Credit Rating",
+    "definition": "A credit rating measures a company's financial reliability and likelihood of defaulting on debt, issued by agencies like S&P. A lower rating can push up borrowing costs for a company, as seen with Nvidia's downgrade following export compliance investigations.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Quantivly raised $7.5M to optimize hospital radiology scanners",
+    "body": "Quantivly, an AI radiology startup spun out of Boston Children's Hospital, raised $7.5 million in funding. The company builds workflow coordination software that helps hospitals run more scans on existing equipment without buying expensive new machines.",
+    "questions": [
+      "How can data analytics help campus services run at full capacity without buying new hardware?",
+      "What pricing model would you use when selling operational efficiency software to large institutions?",
+      "How can healthcare startups prove ROI quickly to conservative buying boards?"
+    ],
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/22/quantivly-raises-7-5m-to-help-hospitals-scan-more-patients-without-buying-new-equipment/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "S&P cuts Nvidia's credit rating over export compliance risks.",
+      "blurb": "The agency cited ongoing federal investigations and trade rules despite Nvidia's strong cash flow."
+    },
+    {
+      "headline": "Intel wins $22 billion in AI chip commitments in China.",
+      "blurb": "ByteDance, Alibaba, and Tencent are buying Intel hardware as US controls hit Nvidia shipments."
+    },
+    {
+      "headline": "Consumer confidence experiences sharpest drop since 2020.",
+      "blurb": "The Conference Board index fell 10.2 points as Americans grew cautious on jobs and short-term income."
+    },
+    {
+      "headline": "Bain survey finds 53 percent of consumers reject AI content.",
+      "blurb": "Consultants report that human-driven storytelling still outperforms automated media for younger audiences."
+    },
+    {
+      "headline": "UC Irvine men's basketball beats New Mexico 88-79.",
+      "blurb": "The Anteaters used strong rim defense to defeat the Lobos at the Bren Events Center."
+    }
+  ],
+  "emailQuestion": "How can data analytics help campus services run at full capacity without buying new hardware?"
+}
