@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-24-am",
+  "slot": "morning",
+  "date": "2026-12-24",
+  "dateLabel": "Thu, Dec 24, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-24T15:36:44.197Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "SpaceX places massive Nvidia order, McKinsey reins in AI costs, and Trump weighs chip bill veto.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "10:36 AM ET, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,432",
+        "change": "+0.73%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,236",
+        "change": "+0.83%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,500",
+        "change": "+0.78%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.02%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,660",
+        "change": "+1.13%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "SpaceX Reportedly Places $250 Billion Chip Order With Nvidia",
+    "body": "SpaceX has reportedly lined up a planned $250 billion chip order with Nvidia for delivery in 2027. The purchase would make Elon Musk's rocket and satellite company Nvidia's largest single customer. The massive deal comes as Nvidia navigates stricter federal export controls on shipments to China.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html"
+      }
+    ],
+    "why": "When you evaluate tech companies in finance, keep an eye on how much revenue hinges on a single buyer versus a diversified base.",
+    "kicker": "Hardware + Aerospace",
+    "figures": [
+      {
+        "value": "$250B",
+        "label": "SpaceX order value"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Trump Signals Potential Veto of AI Chip Export Control Bill",
+          "body": "President Donald Trump indicated he may block the Export Controls Modernization Act of 2026 despite its unanimous passage in Congress. He warned that strict chip export restrictions could rattle equity markets and ignite a trade war with China.",
+          "sources": [
+            {
+              "name": "Baltimore News",
+              "url": "https://foxbaltimore.com/news/nation-world/chip-export-restrictions-could-trigger-trade-war-and-rattle-stocks-trump-warns-congress-president"
+            },
+            {
+              "name": "scanx.trade",
+              "url": "https://scanx.trade/stock-market-news/global/sen-kennedy-urges-return-commerce-secretary-lutnick-nvidia-chip/59364465"
+            }
+          ],
+          "why": "Semiconductor policy dictates global supply chains. If you track tech equities, regulatory risk can move valuations just as fast as earnings."
+        },
+        {
+          "headline": "Michael Burry Takes Broadcom Position After Selling Nvidia",
+          "body": "Investor Michael Burry disclosed a new position in Broadcom stock and long-term call options shortly after closing his Nvidia stake. Burry argued that Broadcom is poised to benefit as artificial intelligence shifts toward smaller, localized models.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-michael-burry-215138875.html"
+            }
+          ],
+          "why": "This is a clean case study in thesis rotation: moving capital from the dominant infrastructure supplier to the next layer of the hardware cycle."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Sam Altman Urges Creation of Federal AI Regulatory Agency",
+          "body": "OpenAI chief executive Sam Altman publicly called on the U.S. government to establish a dedicated agency to oversee high-end artificial intelligence systems. Altman noted that leading models now surpass human intelligence in certain domains and said OpenAI has slowed some development for safety reasons.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/tech/models-are-now-smarter-than-people-in-some-important-ways-sam-altman-calls-for-urgent-us-federal-ai-regulator"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/ai/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-agency-to-regulate-superintelligence-11798082794044.html"
+            }
+          ],
+          "why": "Federal oversight will shape product roadmaps and enterprise compliance costs across every tech startup you look at."
+        },
+        {
+          "headline": "Microsoft Report Finds Hackers Launching AI Cyberattacks for $30",
+          "body": "A Microsoft security investigation revealed that cybercriminals are coordinating automated attacks against financial institutions using teams of AI agents. The study showed that hackers can run multi-target operations with minimal human input for as little as $30.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-usd-30-microsoft/"
+            },
+            {
+              "name": "Firstpost",
+              "url": "https://www.firstpost.com/tech/how-are-hackers-using-ai-agents-microsoft-reveals-behind-the-prompts-of-a-cyberattack-14068713.html"
+            }
+          ],
+          "why": "Cybersecurity overhead will increasingly weigh on margins for corporate clients, making security audits a staple of tech consulting projects."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Tells Consultants to Dial Back AI Tool Spending",
+          "body": "McKinsey leadership is directing its consultants to curb unnecessary use of external AI platforms following a sharp run-up in tech overhead. Chief Financial Officer Yuval Atsmon and global technology head Kate Smaje have begun contacting heavy internal users directly to rein in costs.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/mckinsey-urges-consultants-to-curb-ai-use-as-costs-soar/tldr"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/mckinsey-cfo-yuval-atsmon-and-global-tech-head-kate-smaje-are-calling-some-employees-to-ask-how-many-/articleshow/137000987.cms"
+            }
+          ],
+          "why": "Even top strategy firms are facing margin pressure from enterprise software bills. Expect consulting interviews to emphasize disciplined tech ROI."
+        },
+        {
+          "headline": "Over Half of Gen Z Rejects AI-Generated Content, Bain Reports",
+          "body": "A study by Bain & Company found that 53% of Americans aged 18 to 24 now actively avoid AI-generated content, up from 43% in 2025. The data indicates growing consumer resistance toward synthetic media among younger demographics.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/young-americans-reject-ai-generated-content-survey-3811201"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/"
+            }
+          ],
+          "why": "Consumer startups cannot simply automate branding or outreach. Authentic human messaging is becoming a competitive advantage."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Olympic Gold Medalist John Peers Announces Post-Australian Open Retirement",
+          "body": "Australian doubles specialist John Peers will end his professional playing career after the upcoming Australian Open. The 38-year-old won men's doubles gold at the 2024 Paris Olympics and holds four Grand Slam doubles titles.",
+          "sources": [
+            {
+              "name": "NDTV Sports",
+              "url": "https://sports.ndtv.com/tennis/paris-olympics-doubles-gold-medalist-john-peers-to-retire-from-tennis-after-australian-open-12506412"
+            },
+            {
+              "name": "PerthNow",
+              "url": "https://www.perthnow.com.au/sport/tennis/hell-of-a-ride-aussie-olympic-tennis-champ-to-retire-c-23337511"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Customer Concentration",
+    "definition": "Customer concentration measures how much of a company's total revenue comes from a small group of buyers. If a firm relies on one customer for a large percentage of sales, any contract change or spending cut creates severe downside risk. Nvidia faces this dynamic with its reported $250 billion commitment from SpaceX.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Foundry Robotics Secures $19M for AI-Driven Industrial Production",
+    "body": "Foundry Robotics closed a $19 million round led by Khosla Ventures in its first operating year. The startup blends computer vision and automation to build parts for defense and heavy infrastructure contractors.",
+    "questions": [
+      "What hardware bottlenecks on campus could you automate using computer vision?",
+      "How does a first-year founder convince defense contractors to trust an untested supplier?",
+      "Why would venture firms like Khosla back physical manufacturing over pure software apps?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/foundry-robotics-raises-19-million-in-its-1st-year/tldr"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "SpaceX lines up a $250 billion chip deal with Nvidia.",
+      "blurb": "The planned 2027 order would make Elon Musk's space venture Nvidia's top commercial client."
+    },
+    {
+      "headline": "Trump signals he may veto the congressional chip export bill.",
+      "blurb": "The president warned that stricter trade curbs could spark market drops and friction with China."
+    },
+    {
+      "headline": "McKinsey cracks down on surging consultant AI expenses.",
+      "blurb": "Senior partners are calling staff directly to cut careless software usage and protect margins."
+    },
+    {
+      "headline": "Sam Altman calls for a federal agency to oversee smarter-than-human AI.",
+      "blurb": "OpenAI says it slowed internal releases to address public safety and systemic risk."
+    },
+    {
+      "headline": "Bain survey reveals 53% of Gen Z now rejects AI content.",
+      "blurb": "Skepticism toward synthetic media jumped 10 percentage points year over year."
+    }
+  ],
+  "emailQuestion": "What hardware bottlenecks on campus could you automate using computer vision?"
+}
