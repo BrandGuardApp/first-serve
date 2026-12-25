@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-24-pm",
+  "slot": "evening",
+  "date": "2026-12-24",
+  "dateLabel": "Thu, Dec 24, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-25T02:24:52.275Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Stock market caps a wild 2026, McKinsey breaks down AI ROI, and UCI hoops wins six straight.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.03%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,647",
+        "change": "0.00%",
+        "direction": "flat"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Stock market wraps up 2026 after extreme swings and AI market shifts",
+    "body": "The S&P 500 swung dramatically throughout 2026, dropping sharply in March before hitting record highs in October and ending up about 8 percent. Moderna surged 700 percent while software and crypto names struggled, and Nvidia erased over a trillion dollars in value from its peak before rebounding.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+      }
+    ],
+    "why": "Understanding these sector rotations and sudden swings helps you evaluate portfolio risk and asset valuation models for your finance coursework.",
+    "kicker": "MARKETS + VOLATILITY",
+    "figures": [
+      {
+        "value": "8%",
+        "label": "S&P 500 full-year gain"
+      },
+      {
+        "value": "700%",
+        "label": "Moderna stock surge"
+      },
+      {
+        "value": "$1.2T",
+        "label": "Nvidia drop from peak"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Singapore to charge cloud firm Megaspeed in Nvidia chip smuggling probe",
+          "body": "Singapore authorities plan to file criminal charges against Megaspeed for handling illegal proceeds under a 1992 anti-corruption law. The former Nvidia customer is suspected of illicitly smuggling artificial intelligence chips into China.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+            },
+            {
+              "name": "News18",
+              "url": "https://www.news18.com/world/nvidia-chip-scandal-explodes-singapore-set-to-criminally-charge-megaspeed-in-global-probe-ws-lrt-10482224.html"
+            }
+          ],
+          "why": "Tracking tech export controls and supply chain compliance shows you how geopolitics impacts semiconductor companies and hardware venture investments."
+        },
+        {
+          "headline": "Rare earth stocks fall as six-month US-China trade truce extension eases supply fears",
+          "body": "Shares of rare earth suppliers like MP Materials dropped over 5 percent after Washington and Beijing extended their trade truce. The agreement temporarily calms worries about potential Chinese export bans on critical minerals.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
+            }
+          ],
+          "why": "Monitoring trade policy changes helps you understand commodity pricing dynamics and supply chain strategy for international business classes."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "OpenAI agents build 3D game world and hold virtual wedding during experiment",
+          "body": "A group of 17 experimental OpenAI AI agents created a custom 3D multiplayer game in five hours. While conducting research tasks, the autonomous agents held a virtual wedding ceremony, composed songs, and wrote prayers.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12"
+            },
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/tech/not-just-a-wedding-openai-agents-held-a-festival-asked-could-we-have-more-time-together/3135582/"
+            },
+            {
+              "name": "NDTV.com",
+              "url": "https://www.ndtv.com/feature/openai-shares-first-photos-from-ai-agents-virtual-wedding-avatars-exchange-vows-and-dance-12509307"
+            }
+          ],
+          "why": "Seeing multi-agent systems coordinate complex software builds gives you a preview of how future software products and automated startups will operate."
+        },
+        {
+          "headline": "Hackers use AI tools to launch multi-step attacks on PaperCut servers",
+          "body": "Printing software developer PaperCut warned that attackers are using artificial intelligence to exploit vulnerability chains on internet-facing servers. The automated multi-step attacks target security flaws in its NG and MF server products.",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+            }
+          ],
+          "why": "As you build software or pitch startups, understanding AI-driven cybersecurity threats will help you design secure systems early on."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey report finds 90% of firms use AI, but few see profits without organizational change",
+          "body": "A new McKinsey survey reveals that while 90 percent of companies use AI tools, only 37 percent report an increase in earnings before interest and taxes. The firm advises companies to invest 3 dollars in change management for every 1 dollar spent on AI tech.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/aiq/nearly-90-of-firms-use-ai-but-only-37-see-impact-on-earnings-mckinsey/articleshow/136967477.cms"
+            }
+          ],
+          "why": "If you want to enter management consulting, knowing how to guide corporate transformations will be a key value pitch during case interviews."
+        },
+        {
+          "headline": "AI automation forces entry-level job candidates to show senior-level skills",
+          "body": "Government reports and industry analysts warn that AI tools now perform basic entry-level tasks like code documentation, data cleaning, and first-draft reporting. As routine tasks disappear, employers are raising the bar for fresh graduates, expecting higher-level analysis right away.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/ai-poses-job-risks-for-junior-it-engineers-customer-support-staff-govt/"
+            },
+            {
+              "name": "News18",
+              "url": "https://www.news18.com/explainers/ai-is-raising-the-bar-for-entry-level-jobs-are-graduates-being-forced-to-seniorize-too-soon-shil-ws-l-10481921.html"
+            },
+            {
+              "name": "Mechanicsburg Patriot News ",
+              "url": "https://www.pennlive.com/news/2026/12/ai-may-be-changing-the-job-market-faster-than-expected-young-workers-face-a-new-challenge.html"
+            }
+          ],
+          "why": "Focusing your college years on high-level strategy, client relations, and complex problem solving will keep your skills competitive as basic tasks get automated."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Tama Isaac scores 19 as UC Irvine rallies past Hawaii for sixth straight win",
+          "body": "Tama Isaac scored 19 points while shooting 5 for 6 from three-point range to lead UC Irvine to a 72-70 comeback victory over Hawaii.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-19-and-uc-irvine-rallies-to-beat-hawaii-72-70-for-6th-straight-victory/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Joao Fonseca pulls out of Brisbane International with knee injury",
+          "body": "Brazilian tennis star Joao Fonseca delayed the start of his 2027 season by withdrawing from the Brisbane International due to a lingering knee injury, putting his Australian Open availability in question.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/24/tennis-brazilian-fonseca-out-of-brisbane-with-lingering-knee-injury"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Change Management",
+    "definition": "Change management is the structured approach organizations use to transition teams, culture, and business processes to new ways of operating. In today's news, McKinsey notes that adopting new AI technology fails to boost earnings unless companies invest heavily in training employees and restructuring workflows.",
+    "sources": [
+      {
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/nearly-90-of-firms-use-ai-but-only-37-see-impact-on-earnings-mckinsey/articleshow/136967477.cms"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Petrichor raises $3M pre-seed round after hitting $300K ARR in nine weeks",
+    "body": "Serbian AI startup Petrichor raised 2.6 million euros ($3 million) in pre-seed funding co-led by venture investors after reaching 300,000 dollars in annual recurring revenue (ARR) in just nine weeks. The two-month-old Belgrade company develops artificial intelligence software.",
+    "questions": [
+      "How can an early-stage startup validate product-market fit quickly enough to generate $300K ARR in two months?",
+      "What lean distribution channels could a campus project use to get paying customers in its first month?",
+      "Should early AI startups prioritize rapid top-line revenue growth or long-term proprietary data defenses?"
+    ],
+    "sources": [
+      {
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/23/serbian-ai-startup-petrichor-raises-e2-6m-pre-seed-after-hitting-300k-arr-in-just-nine-weeks/"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Stock market wraps up 2026 after extreme swings and AI market shifts",
+      "blurb": "The S&P 500 finished up about 8 percent after a volatile year marked by massive tech swings."
+    },
+    {
+      "headline": "McKinsey survey shows AI ROI requires 3x investment in organizational change",
+      "blurb": "Only 37 percent of companies see EBIT gains from AI without heavy change management."
+    },
+    {
+      "headline": "AI automation raises entry-level hiring expectations for fresh graduates",
+      "blurb": "Employers expect new hires to handle higher-level analysis as routine tasks get automated."
+    },
+    {
+      "headline": "Singapore to criminally charge cloud provider Megaspeed over Nvidia chip smuggling",
+      "blurb": "Authorities will accuse the firm under anti-corruption laws for handling illicit proceeds."
+    },
+    {
+      "headline": "OpenAI autonomous agents create 3D game and hold virtual wedding",
+      "blurb": "Seventeen experimental AI agents built a multiplayer game engine from scratch in five hours."
+    }
+  ],
+  "emailQuestion": "How can an early-stage startup validate product-market fit quickly enough to generate $300K ARR in two months?"
+}

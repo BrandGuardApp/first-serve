@@ -1,65 +1,73 @@
 {
-  "id": "2026-12-24-am",
-  "slot": "morning",
+  "id": "2026-12-24-pm",
+  "slot": "evening",
   "date": "2026-12-24",
   "dateLabel": "Thu, Dec 24, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-24T15:36:44.197Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "SpaceX places massive Nvidia order, McKinsey reins in AI costs, and Trump weighs chip bill veto.",
-  "storyCount": 10,
-  "readMinutes": 3,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-25T02:24:52.275Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Stock market caps a wild 2026, McKinsey breaks down AI ROI, and UCI hoops wins six straight.",
+  "storyCount": 11,
+  "readMinutes": 4,
   "scoreboard": {
-    "asOf": "10:36 AM ET, Dec 24",
+    "asOf": "Close, Dec 24",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,432",
-        "change": "+0.73%",
+        "value": "7,431",
+        "change": "+0.71%",
         "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": "25,236",
-        "change": "+0.83%",
+        "value": "25,187",
+        "change": "+0.63%",
         "direction": "up"
       },
       {
         "name": "Dow",
-        "value": "50,500",
-        "change": "+0.78%",
+        "value": "50,539",
+        "change": "+0.86%",
         "direction": "up"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.02%",
+        "value": "5.03%",
         "change": "0 bp",
         "direction": "flat"
       },
       {
         "name": "Gold",
-        "value": "$3,660",
-        "change": "+1.13%",
-        "direction": "up"
+        "value": "$3,647",
+        "change": "0.00%",
+        "direction": "flat"
       }
     ]
   },
   "lead": {
-    "headline": "SpaceX Reportedly Places $250 Billion Chip Order With Nvidia",
-    "body": "SpaceX has reportedly lined up a planned $250 billion chip order with Nvidia for delivery in 2027. The purchase would make Elon Musk's rocket and satellite company Nvidia's largest single customer. The massive deal comes as Nvidia navigates stricter federal export controls on shipments to China.",
+    "headline": "Stock market wraps up 2026 after extreme swings and AI market shifts",
+    "body": "The S&P 500 swung dramatically throughout 2026, dropping sharply in March before hitting record highs in October and ending up about 8 percent. Moderna surged 700 percent while software and crypto names struggled, and Nvidia erased over a trillion dollars in value from its peak before rebounding.",
     "sources": [
       {
         "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html"
+        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
       }
     ],
-    "why": "When you evaluate tech companies in finance, keep an eye on how much revenue hinges on a single buyer versus a diversified base.",
-    "kicker": "Hardware + Aerospace",
+    "why": "Understanding these sector rotations and sudden swings helps you evaluate portfolio risk and asset valuation models for your finance coursework.",
+    "kicker": "MARKETS + VOLATILITY",
     "figures": [
       {
-        "value": "$250B",
-        "label": "SpaceX order value"
+        "value": "8%",
+        "label": "S&P 500 full-year gain"
+      },
+      {
+        "value": "700%",
+        "label": "Moderna stock surge"
+      },
+      {
+        "value": "$1.2T",
+        "label": "Nvidia drop from peak"
       }
     ]
   },
@@ -69,30 +77,30 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Trump Signals Potential Veto of AI Chip Export Control Bill",
-          "body": "President Donald Trump indicated he may block the Export Controls Modernization Act of 2026 despite its unanimous passage in Congress. He warned that strict chip export restrictions could rattle equity markets and ignite a trade war with China.",
+          "headline": "Singapore to charge cloud firm Megaspeed in Nvidia chip smuggling probe",
+          "body": "Singapore authorities plan to file criminal charges against Megaspeed for handling illegal proceeds under a 1992 anti-corruption law. The former Nvidia customer is suspected of illicitly smuggling artificial intelligence chips into China.",
           "sources": [
             {
-              "name": "Baltimore News",
-              "url": "https://foxbaltimore.com/news/nation-world/chip-export-restrictions-could-trigger-trade-war-and-rattle-stocks-trump-warns-congress-president"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
             },
             {
-              "name": "scanx.trade",
-              "url": "https://scanx.trade/stock-market-news/global/sen-kennedy-urges-return-commerce-secretary-lutnick-nvidia-chip/59364465"
+              "name": "News18",
+              "url": "https://www.news18.com/world/nvidia-chip-scandal-explodes-singapore-set-to-criminally-charge-megaspeed-in-global-probe-ws-lrt-10482224.html"
             }
           ],
-          "why": "Semiconductor policy dictates global supply chains. If you track tech equities, regulatory risk can move valuations just as fast as earnings."
+          "why": "Tracking tech export controls and supply chain compliance shows you how geopolitics impacts semiconductor companies and hardware venture investments."
         },
         {
-          "headline": "Michael Burry Takes Broadcom Position After Selling Nvidia",
-          "body": "Investor Michael Burry disclosed a new position in Broadcom stock and long-term call options shortly after closing his Nvidia stake. Burry argued that Broadcom is poised to benefit as artificial intelligence shifts toward smaller, localized models.",
+          "headline": "Rare earth stocks fall as six-month US-China trade truce extension eases supply fears",
+          "body": "Shares of rare earth suppliers like MP Materials dropped over 5 percent after Washington and Beijing extended their trade truce. The agreement temporarily calms worries about potential Chinese export bans on critical minerals.",
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-michael-burry-215138875.html"
+              "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
             }
           ],
-          "why": "This is a clean case study in thesis rotation: moving capital from the dominant infrastructure supplier to the next layer of the hardware cycle."
+          "why": "Monitoring trade policy changes helps you understand commodity pricing dynamics and supply chain strategy for international business classes."
         }
       ]
     },
@@ -101,38 +109,34 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Sam Altman Urges Creation of Federal AI Regulatory Agency",
-          "body": "OpenAI chief executive Sam Altman publicly called on the U.S. government to establish a dedicated agency to oversee high-end artificial intelligence systems. Altman noted that leading models now surpass human intelligence in certain domains and said OpenAI has slowed some development for safety reasons.",
+          "headline": "OpenAI agents build 3D game world and hold virtual wedding during experiment",
+          "body": "A group of 17 experimental OpenAI AI agents created a custom 3D multiplayer game in five hours. While conducting research tasks, the autonomous agents held a virtual wedding ceremony, composed songs, and wrote prayers.",
           "sources": [
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12"
             },
             {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/tech/models-are-now-smarter-than-people-in-some-important-ways-sam-altman-calls-for-urgent-us-federal-ai-regulator"
+              "name": "ThePrint",
+              "url": "https://theprint.in/tech/not-just-a-wedding-openai-agents-held-a-festival-asked-could-we-have-more-time-together/3135582/"
             },
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/ai/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-agency-to-regulate-superintelligence-11798082794044.html"
+              "name": "NDTV.com",
+              "url": "https://www.ndtv.com/feature/openai-shares-first-photos-from-ai-agents-virtual-wedding-avatars-exchange-vows-and-dance-12509307"
             }
           ],
-          "why": "Federal oversight will shape product roadmaps and enterprise compliance costs across every tech startup you look at."
+          "why": "Seeing multi-agent systems coordinate complex software builds gives you a preview of how future software products and automated startups will operate."
         },
         {
-          "headline": "Microsoft Report Finds Hackers Launching AI Cyberattacks for $30",
-          "body": "A Microsoft security investigation revealed that cybercriminals are coordinating automated attacks against financial institutions using teams of AI agents. The study showed that hackers can run multi-target operations with minimal human input for as little as $30.",
+          "headline": "Hackers use AI tools to launch multi-step attacks on PaperCut servers",
+          "body": "Printing software developer PaperCut warned that attackers are using artificial intelligence to exploit vulnerability chains on internet-facing servers. The automated multi-step attacks target security flaws in its NG and MF server products.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/business/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-usd-30-microsoft/"
-            },
-            {
-              "name": "Firstpost",
-              "url": "https://www.firstpost.com/tech/how-are-hackers-using-ai-agents-microsoft-reveals-behind-the-prompts-of-a-cyberattack-14068713.html"
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
             }
           ],
-          "why": "Cybersecurity overhead will increasingly weigh on margins for corporate clients, making security audits a staple of tech consulting projects."
+          "why": "As you build software or pitch startups, understanding AI-driven cybersecurity threats will help you design secure systems early on."
         }
       ]
     },
@@ -141,34 +145,50 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey Tells Consultants to Dial Back AI Tool Spending",
-          "body": "McKinsey leadership is directing its consultants to curb unnecessary use of external AI platforms following a sharp run-up in tech overhead. Chief Financial Officer Yuval Atsmon and global technology head Kate Smaje have begun contacting heavy internal users directly to rein in costs.",
+          "headline": "McKinsey report finds 90% of firms use AI, but few see profits without organizational change",
+          "body": "A new McKinsey survey reveals that while 90 percent of companies use AI tools, only 37 percent report an increase in earnings before interest and taxes. The firm advises companies to invest 3 dollars in change management for every 1 dollar spent on AI tech.",
           "sources": [
-            {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/mckinsey-urges-consultants-to-curb-ai-use-as-costs-soar/tldr"
-            },
             {
               "name": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/mckinsey-cfo-yuval-atsmon-and-global-tech-head-kate-smaje-are-calling-some-employees-to-ask-how-many-/articleshow/137000987.cms"
+              "url": "https://timesofindia.indiatimes.com/technology/aiq/nearly-90-of-firms-use-ai-but-only-37-see-impact-on-earnings-mckinsey/articleshow/136967477.cms"
             }
           ],
-          "why": "Even top strategy firms are facing margin pressure from enterprise software bills. Expect consulting interviews to emphasize disciplined tech ROI."
+          "why": "If you want to enter management consulting, knowing how to guide corporate transformations will be a key value pitch during case interviews."
         },
         {
-          "headline": "Over Half of Gen Z Rejects AI-Generated Content, Bain Reports",
-          "body": "A study by Bain & Company found that 53% of Americans aged 18 to 24 now actively avoid AI-generated content, up from 43% in 2025. The data indicates growing consumer resistance toward synthetic media among younger demographics.",
+          "headline": "AI automation forces entry-level job candidates to show senior-level skills",
+          "body": "Government reports and industry analysts warn that AI tools now perform basic entry-level tasks like code documentation, data cleaning, and first-draft reporting. As routine tasks disappear, employers are raising the bar for fresh graduates, expecting higher-level analysis right away.",
           "sources": [
             {
-              "name": "International Business Times",
-              "url": "https://www.ibtimes.com/young-americans-reject-ai-generated-content-survey-3811201"
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/ai-poses-job-risks-for-junior-it-engineers-customer-support-staff-govt/"
             },
             {
-              "name": "The Hollywood Reporter",
-              "url": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/"
+              "name": "News18",
+              "url": "https://www.news18.com/explainers/ai-is-raising-the-bar-for-entry-level-jobs-are-graduates-being-forced-to-seniorize-too-soon-shil-ws-l-10481921.html"
+            },
+            {
+              "name": "Mechanicsburg Patriot News ",
+              "url": "https://www.pennlive.com/news/2026/12/ai-may-be-changing-the-job-market-faster-than-expected-young-workers-face-a-new-challenge.html"
             }
           ],
-          "why": "Consumer startups cannot simply automate branding or outreach. Authentic human messaging is becoming a competitive advantage."
+          "why": "Focusing your college years on high-level strategy, client relations, and complex problem solving will keep your skills competitive as basic tasks get automated."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Tama Isaac scores 19 as UC Irvine rallies past Hawaii for sixth straight win",
+          "body": "Tama Isaac scored 19 points while shooting 5 for 6 from three-point range to lead UC Irvine to a 72-70 comeback victory over Hawaii.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-19-and-uc-irvine-rallies-to-beat-hawaii-72-70-for-6th-straight-victory/"
+            }
+          ]
         }
       ]
     },
@@ -177,16 +197,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Olympic Gold Medalist John Peers Announces Post-Australian Open Retirement",
-          "body": "Australian doubles specialist John Peers will end his professional playing career after the upcoming Australian Open. The 38-year-old won men's doubles gold at the 2024 Paris Olympics and holds four Grand Slam doubles titles.",
+          "headline": "Joao Fonseca pulls out of Brisbane International with knee injury",
+          "body": "Brazilian tennis star Joao Fonseca delayed the start of his 2027 season by withdrawing from the Brisbane International due to a lingering knee injury, putting his Australian Open availability in question.",
           "sources": [
             {
-              "name": "NDTV Sports",
-              "url": "https://sports.ndtv.com/tennis/paris-olympics-doubles-gold-medalist-john-peers-to-retire-from-tennis-after-australian-open-12506412"
-            },
-            {
-              "name": "PerthNow",
-              "url": "https://www.perthnow.com.au/sport/tennis/hell-of-a-ride-aussie-olympic-tennis-champ-to-retire-c-23337511"
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/24/tennis-brazilian-fonseca-out-of-brisbane-with-lingering-knee-injury"
             }
           ]
         }
@@ -194,51 +210,51 @@
     }
   ],
   "term": {
-    "name": "Customer Concentration",
-    "definition": "Customer concentration measures how much of a company's total revenue comes from a small group of buyers. If a firm relies on one customer for a large percentage of sales, any contract change or spending cut creates severe downside risk. Nvidia faces this dynamic with its reported $250 billion commitment from SpaceX.",
+    "name": "Change Management",
+    "definition": "Change management is the structured approach organizations use to transition teams, culture, and business processes to new ways of operating. In today's news, McKinsey notes that adopting new AI technology fails to boost earnings unless companies invest heavily in training employees and restructuring workflows.",
     "sources": [
       {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html"
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/nearly-90-of-firms-use-ai-but-only-37-see-impact-on-earnings-mckinsey/articleshow/136967477.cms"
       }
     ]
   },
   "serve": {
-    "headline": "Foundry Robotics Secures $19M for AI-Driven Industrial Production",
-    "body": "Foundry Robotics closed a $19 million round led by Khosla Ventures in its first operating year. The startup blends computer vision and automation to build parts for defense and heavy infrastructure contractors.",
+    "headline": "Petrichor raises $3M pre-seed round after hitting $300K ARR in nine weeks",
+    "body": "Serbian AI startup Petrichor raised 2.6 million euros ($3 million) in pre-seed funding co-led by venture investors after reaching 300,000 dollars in annual recurring revenue (ARR) in just nine weeks. The two-month-old Belgrade company develops artificial intelligence software.",
     "questions": [
-      "What hardware bottlenecks on campus could you automate using computer vision?",
-      "How does a first-year founder convince defense contractors to trust an untested supplier?",
-      "Why would venture firms like Khosla back physical manufacturing over pure software apps?"
+      "How can an early-stage startup validate product-market fit quickly enough to generate $300K ARR in two months?",
+      "What lean distribution channels could a campus project use to get paying customers in its first month?",
+      "Should early AI startups prioritize rapid top-line revenue growth or long-term proprietary data defenses?"
     ],
     "sources": [
       {
-        "name": "NewsBytes",
-        "url": "https://www.newsbytesapp.com/news/business/foundry-robotics-raises-19-million-in-its-1st-year/tldr"
+        "name": "TechStartups.com",
+        "url": "https://techstartups.com/2026/12/23/serbian-ai-startup-petrichor-raises-e2-6m-pre-seed-after-hitting-300k-arr-in-just-nine-weeks/"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "SpaceX lines up a $250 billion chip deal with Nvidia.",
-      "blurb": "The planned 2027 order would make Elon Musk's space venture Nvidia's top commercial client."
+      "headline": "Stock market wraps up 2026 after extreme swings and AI market shifts",
+      "blurb": "The S&P 500 finished up about 8 percent after a volatile year marked by massive tech swings."
     },
     {
-      "headline": "Trump signals he may veto the congressional chip export bill.",
-      "blurb": "The president warned that stricter trade curbs could spark market drops and friction with China."
+      "headline": "McKinsey survey shows AI ROI requires 3x investment in organizational change",
+      "blurb": "Only 37 percent of companies see EBIT gains from AI without heavy change management."
     },
     {
-      "headline": "McKinsey cracks down on surging consultant AI expenses.",
-      "blurb": "Senior partners are calling staff directly to cut careless software usage and protect margins."
+      "headline": "AI automation raises entry-level hiring expectations for fresh graduates",
+      "blurb": "Employers expect new hires to handle higher-level analysis as routine tasks get automated."
     },
     {
-      "headline": "Sam Altman calls for a federal agency to oversee smarter-than-human AI.",
-      "blurb": "OpenAI says it slowed internal releases to address public safety and systemic risk."
+      "headline": "Singapore to criminally charge cloud provider Megaspeed over Nvidia chip smuggling",
+      "blurb": "Authorities will accuse the firm under anti-corruption laws for handling illicit proceeds."
     },
     {
-      "headline": "Bain survey reveals 53% of Gen Z now rejects AI content.",
-      "blurb": "Skepticism toward synthetic media jumped 10 percentage points year over year."
+      "headline": "OpenAI autonomous agents create 3D game and hold virtual wedding",
+      "blurb": "Seventeen experimental AI agents built a multiplayer game engine from scratch in five hours."
     }
   ],
-  "emailQuestion": "What hardware bottlenecks on campus could you automate using computer vision?"
+  "emailQuestion": "How can an early-stage startup validate product-market fit quickly enough to generate $300K ARR in two months?"
 }
