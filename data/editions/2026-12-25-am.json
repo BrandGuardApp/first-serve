@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-25-am",
+  "slot": "morning",
+  "date": "2026-12-25",
+  "dateLabel": "Fri, Dec 25, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-25T17:36:27.658Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Anthropic hits $2.1T valuation, McKinsey reins in AI spend, and Jack Draper skips the Australian Open.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.03%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,647",
+        "change": "0.00%",
+        "direction": "flat"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Anthropic hits $2.1 trillion valuation, briefly passing SpaceX",
+    "body": "Anthropic's valuation reached $2.1 trillion after its stock price jumped 119% from November lows. The surge was driven by its fast-tracked inclusion in the Nasdaq-100 index, which forced index-tracking funds to buy up shares.",
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/anthropic-valuation-reaches-21t-briefly-tops-spacex-in-trading/tldr"
+      }
+    ],
+    "why": "As a business student interested in tech investing, this shows how index inclusions can spark massive fund inflows into high-growth AI companies.",
+    "kicker": "AI & MARKETS",
+    "figures": [
+      {
+        "value": "$2.1T",
+        "label": "Peak valuation"
+      },
+      {
+        "value": "119%",
+        "label": "Stock price surge since Nov"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Straive files for Rs 3,000 crore IPO in India",
+          "body": "Singapore-based AI and data analytics firm Straive has filed for an initial public offering worth up to Rs 3,000 crore in India. The company is backed by private equity firm EQT and serves corporate clients across 37 countries.",
+          "sources": [
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/ipo/after-fractal-analytics-singapore-s-straive-files-for-rs-3-000-crore-ipo-in-india-14111311.html"
+            }
+          ],
+          "why": "Private equity firms like EQT are increasingly using Indian public markets to exit enterprise tech investments, offering a window into global deal flow."
+        },
+        {
+          "headline": "Jamie Dimon warns a 10% credit card rate cap will cut off credit",
+          "body": "JPMorgan Chase CEO Jamie Dimon stated that capping credit card interest rates at 10% would force banks to cancel cards for millions of lower-income borrowers. He warned those consumers would end up turning to payday lenders instead.",
+          "sources": [
+            {
+              "name": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/24/a-lot-of-cards-are-canceled-jamie-dimon-says-of-a-10-credit-card-rate-cap-heres-the-math-for-a-68-year-old-who-pays-in-full-and-her-son-who-carries-a-balance/"
+            }
+          ],
+          "why": "Understanding how regulatory caps alter consumer risk profiles helps you analyze bank profitability in your finance classes."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic co-founder pledges stock to 20 million US kids",
+          "body": "Anthropic co-founder Tom Brown and his wife pledged to donate one share of Anthropic stock to every eligible American child born between 2022 and 2026. The gift will be distributed through government-backed savings accounts for up to 20 million children.",
+          "sources": [
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/business/story/anthropic-shares-children-tom-brown-trump-accounts-eligibility-3068595-2026-12-25"
+            }
+          ],
+          "why": "Novel equity distribution models show how founders can use private wealth to fund long-term social impact initiatives."
+        },
+        {
+          "headline": "Microsoft releases free tool to run AI locally on PCs",
+          "body": "Microsoft launched a free tool that lets users run AI models directly on their personal computers without an internet connection. The app keeps prompt data on the device rather than sending queries to cloud servers.",
+          "sources": [
+            {
+              "name": "MakeUseOf",
+              "url": "https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/"
+            }
+          ],
+          "why": "Running models locally slashes cloud API costs, which is a major expense for founders building tech startups."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey leaders ask consultants to curb rising AI costs",
+          "body": "McKinsey CFO Yuval Atsmon and global tech head Kate Smaje are directly contacting heavy AI users after firm-wide AI consumption rose 30-fold. Senior leaders are asking consultants to stop spending mindlessly on AI queries and tokens.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/mckinsey-urges-consultants-to-curb-ai-use-as-costs-soar/tldr"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/mckinsey-cfo-yuval-atsmon-and-global-tech-head-kate-smaje-are-calling-some-employees-to-ask-how-many-/articleshow/137000987.cms"
+            }
+          ],
+          "why": "If you pursue management consulting, managing operational tech budgets and proving ROI on AI tools will be a key expectation."
+        },
+        {
+          "headline": "Bain survey finds young adults increasingly rejecting AI content",
+          "body": "A new survey by Bain & Company shows that 53% of Americans aged 18 to 24 now refuse to engage with AI-generated content, up from 43% last year. The shift highlights growing skepticism among young consumers toward automated media.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/young-americans-reject-ai-generated-content-survey-3811201"
+            }
+          ],
+          "why": "When building a startup or advising consumer brands, targeting Gen Z requires authentic, human-led messaging over cheap AI copy."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Jack Draper pulls out of the Australian Open",
+          "body": "British tennis player Jack Draper announced he will skip the upcoming Australian Open as he continues to recover from long-term injuries. Draper plans to restart his 2027 season in Europe next month instead.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/25/tennis-draper-to-miss-australian-open-as-he-works-his-way-back-from-injury"
+            },
+            {
+              "name": "Daily Express",
+              "url": "https://www.express.co.uk/sport/tennis/2276946/jack-draper-australian-open-tennis"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Interest Rate Cap",
+    "definition": "An interest rate cap is a legal ceiling on the maximum interest rate a lender can charge on loans or credit cards. Regulators set caps to protect borrowers, but lenders often respond by tightening credit standards and canceling accounts for higher-risk customers.",
+    "sources": [
+      {
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/24/a-lot-of-cards-are-canceled-jamie-dimon-says-of-a-10-credit-card-rate-cap-heres-the-math-for-a-68-year-old-who-pays-in-full-and-her-son-who-carries-a-balance/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Bounce raised $27 million for electric two-wheeler expansion",
+    "body": "Electric two-wheeler startup Bounce raised $27 million in equity funding led by European investment firm Sofina. Royal Enfield maker Eicher Motors also joined the round with a $5.1 million (₹43 crore) strategic investment.",
+    "questions": [
+      "How can electric mobility startups partner with traditional vehicle makers without losing control of their product direction?",
+      "What unit economics make two-wheeler rentals profitable in high-density urban areas like campus communities?",
+      "If you were launching a campus EV fleet at UCI, would you focus on student subscriptions or hourly rentals?"
+    ],
+    "sources": [
+      {
+        "name": "Livemint",
+        "url": "https://www.livemint.com/companies/news/royal-enfield-maker-eicher-motors-invests-43-crore-in-bounce-as-ev-startup-raises-225-crore-what-the-deal-means-11798113314181.html"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Anthropic hits $2.1 trillion valuation after 119% stock surge.",
+      "blurb": "The AI company briefly passed SpaceX in trading as index-tracking funds rushed to buy shares."
+    },
+    {
+      "headline": "McKinsey leaders step in to curb consultants' surging AI spending.",
+      "blurb": "The firm's CFO is calling heavy users directly after internal AI consumption jumped 30-fold."
+    },
+    {
+      "headline": "Bain survey shows 53% of Gen Z now rejects AI-generated content.",
+      "blurb": "Young adults are turning away from automated media, putting pressure on digital brand strategies."
+    },
+    {
+      "headline": "Jamie Dimon warns a 10% credit card rate cap will force mass cancellations.",
+      "blurb": "JPMorgan's CEO says strict APR limits will push lower-income borrowers toward payday lenders."
+    },
+    {
+      "headline": "Electric scooter startup Bounce raises $27 million from Sofina and Eicher.",
+      "blurb": "Royal Enfield's parent company joined the funding round to gain exposure to commercial EV rentals."
+    }
+  ],
+  "emailQuestion": "How can electric mobility startups partner with traditional vehicle makers without losing control of their product direction?"
+}
