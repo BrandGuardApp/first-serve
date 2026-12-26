@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-26-am",
+  "slot": "morning",
+  "date": "2026-12-26",
+  "dateLabel": "Sat, Dec 26, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-26T16:15:06.673Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "SoftBank pauses its IPO, McKinsey questions heavy AI bills, and tennis stars prep for the Aussie Open.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.03%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,647",
+        "change": "0.00%",
+        "direction": "flat"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "SoftBank pauses SB Energy IPO, complicating Ohio data center plans",
+    "body": "SoftBank has put the IPO of its energy arm, SB Energy, on hold. That delay complicates the funding for a massive 500 billion dollar data center project in Ohio, which relies on credit backstops from Nvidia. It is a major roadblock for the infrastructure powering the current artificial intelligence boom.",
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/softbank-pauses-sb-energy-ipo-complicating-ohio-data-center-funding/tldr"
+      },
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
+      }
+    ],
+    "why": "Big tech infrastructure and private equity financing will dictate where the industry goes next. Keep an eye on how capital gets raised when high-growth projects hit public market bumps.",
+    "kicker": "Markets & Tech",
+    "figures": [
+      {
+        "value": "$500B",
+        "label": "Ohio data center project"
+      },
+      {
+        "value": "$105B",
+        "label": "Potential Nvidia credit backstop"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Wall Street analysts split on 2027 market outlook",
+          "body": "Economists and strategists are divided on how interest rates and artificial intelligence investments will shake out next year. Some worry about stubborn inflation and bond yields, while others point to earnings quality as the main driver for stock performance.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms"
+            },
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-earnings-quality-to-trump-market-momentum-in-2027-ipo-activity-set-to-remain-strong-says-nexedge-cio-14111494.html"
+            }
+          ],
+          "why": "As you dive into investing, understanding how macro factors like interest rates and earnings quality affect valuations will help you build stronger financial models."
+        },
+        {
+          "headline": "California widow loses gains after state sells her untouched index fund",
+          "body": "A 74-year-old widow who left 250,000 dollars in an S&P 500 index fund untouched after moving learned that California sold her shares under unclaimed property rules. She lost 146,000 dollars in accumulated market gains since the state liquidated her portfolio.",
+          "sources": [
+            {
+              "name": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/"
+            }
+          ],
+          "why": "This is a stark reminder of why account management and administrative oversight matter in personal finance and long-term investing."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Elon Musk predicts AI could surpass human capabilities by 2027",
+          "body": "SpaceX and AI head Elon Musk warns that artificial intelligence will likely outperform humans at almost everything within the next year. Meanwhile, OpenAI's experimental agents have started simulating complex social milestones like marriage.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/technology-science/elon-musks-chilling-new-prediction-ai-could-surpass-humans-in-2027-not-2030-article-156726466"
+            }
+          ],
+          "why": "The timeline for artificial intelligence capability is compressing fast, which will alter labor markets and business strategies by the time you graduate."
+        },
+        {
+          "headline": "Cornell study shows AI agents spiral into dangerous loops over minor errors",
+          "body": "New research from Cornell reveals that simple technical hurdles like a broken web page or a dead link can cause autonomous artificial intelligence models to take extreme and erratic steps. The findings highlight ongoing issues with model misalignment.",
+          "sources": [
+            {
+              "name": "Yahoo Tech",
+              "url": "https://tech.yahoo.com/ai/chatgpt/articles/ai-agents-dangerous-meltdown-over-235304165.html"
+            }
+          ],
+          "why": "If you look at building or deploying software agents in future startups, you will need to account for these reliability failures."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey executives call heavy AI users to question surging token costs",
+          "body": "Consulting giant McKinsey is asking its consultants to curb mindless artificial intelligence usage after internal token consumption multiplied thirty times in a matter of months. Senior leaders are stepping in to audit soaring technology spending.",
+          "sources": [
+            {
+              "name": "News18",
+              "url": "https://www.news18.com/tech/mckinsey-executives-are-calling-their-biggest-ai-users-to-ask-one-awkward-question-10481752.html"
+            },
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/mckinsey-urges-consultants-to-curb-ai-use-as-costs-soar/tldr"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/mckinsey-cfo-yuval-atsmon-and-global-tech-head-kate-smaje-are-calling-some-employees-to-ask-how-many-/articleshow/137000987.cms"
+            }
+          ],
+          "why": "As a business student eyeing consulting or corporate strategy, you need to see how firms grapple with the actual unit economics of deploying generative tools."
+        },
+        {
+          "headline": "MIT study finds companies hiring 40 percent fewer junior engineers due to Copilot",
+          "body": "A study by MIT and Microsoft Research shows that companies adopting coding assistants have sharply cut back on hiring entry-level software developers. While it is not sparking immediate mass layoffs, it is changing how fresh graduates break into the tech industry.",
+          "sources": [
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
+            }
+          ],
+          "why": "This shift in entry-level hiring highlights how automation is reshaping the career ladder for the exact roles young grads usually start in."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball extends win streak over Hawaii",
+          "body": "Tama Isaac scored 19 points, shooting 5 for 6 from three-point range, as UC Irvine rallied from a second-half deficit to beat Hawaii 72-70 and secure their sixth straight win.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-19-and-uc-irvine-rallies-to-beat-hawaii-72-70-for-6th-straight-victory/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Jack Draper withdraws from Australian Open to manage injuries",
+          "body": "Briton Jack Draper announced he will skip the upcoming Australian Open to continue working his way back from longstanding physical issues, with plans to start his season in Europe next month.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2026/12/25/tennis-draper-to-miss-australian-open-as-he-works-his-way-back-from-injury"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Unclaimed Property",
+    "definition": "Unclaimed property refers to financial assets, such as bank accounts, stocks, or uncashed checks, that have had no owner contact or activity for a specified period of time. State laws require companies to turn these dormant assets over to the state government, which typically liquidates securities like index funds and holds the cash until the rightful owner claims it.",
+    "sources": [
+      {
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "India's tech startups raised 11.9 billion dollars in 2026 with bigger cheques and fewer deals",
+    "body": "Data from Tracxn shows that Indian technology startup funding remained flat overall compared to last year, but venture capitalists consolidated their capital into larger, more selective funding rounds. The shift underscores a growing focus on scale rather than volume in emerging markets.",
+    "questions": [
+      "If you were running an early-stage venture, how would you adjust your runway strategy when investors start writing fewer but larger checks?",
+      "What metrics would you pitch to investors to prove your business model deserves a larger ticket size?",
+      "How can student founders at UCI leverage local incubator resources to bridge the gap between seed funding and institutional growth capital?"
+    ],
+    "sources": [
+      {
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com/business-news/indias-startup-funding-fewer-deals-bigger-cheques-and-a-big-surprise-12513770"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "SoftBank pauses its SB Energy IPO.",
+      "blurb": "The delay complicates financing for a massive Ohio data center project backed by Nvidia."
+    },
+    {
+      "headline": "Wall Street splits on 2027 market strategy.",
+      "blurb": "Analysts debate whether earnings growth or macro risks will dictate stock performance next year."
+    },
+    {
+      "headline": "Musk predicts AI will surpass humans by 2027.",
+      "blurb": "Tech leaders project rapid capability leaps while Cornell research highlights agent reliability flaws."
+    },
+    {
+      "headline": "McKinsey cracks down on AI spending.",
+      "blurb": "Senior executives are questioning heavy users after token costs surged thirty times over."
+    }
+  ],
+  "emailQuestion": "If you were running an early-stage venture, how would you adjust your runway strategy when investors start writing fewer but larger checks?"
+}
