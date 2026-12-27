@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-26-pm",
+  "slot": "evening",
+  "date": "2026-12-26",
+  "dateLabel": "Sat, Dec 26, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-27T07:01:31.693Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "AI crypto heist, dollar's strong 2026 run, McKinsey's banking alert, and Claude's guardrails.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.03%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,652",
+        "change": "+0.13%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "North Korean hackers leveraged US AI tools to steal $400 million in crypto",
+    "body": "Cyber operatives tied to North Korea used top American artificial intelligence tools at every stage of a massive crypto-theft campaign. The operation targeted over 1,400 people to steal passwords, confidential data, and digital assets, according to a Wall Street Journal investigation.",
+    "sources": [
+      {
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/north-korean-hackers-ai-tools-binance-breach-3811301"
+      },
+      {
+        "name": "The Nation",
+        "url": "https://www.nation.com.pk/26-Dec-2026/north-korean-hackers-allegedly-used-ai-tools-dollar-400m-cryptocurrency-theft-scheme"
+      }
+    ],
+    "why": "As financial institutions and startups automate workflows, understanding how bad actors weaponize off-the-shelf generative models will be critical for technology consulting and risk analysis roles.",
+    "kicker": "Cybersecurity + AI",
+    "figures": [
+      {
+        "value": "$400M",
+        "label": "stolen in cryptocurrency"
+      },
+      {
+        "value": "1,400+",
+        "label": "victims targeted"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "The US dollar heads for its strongest annual performance since 2022",
+          "body": "The greenback remains on track for its best year in four years, supported by expectations of additional Federal Reserve interest rate hikes. It slipped slightly against the euro in thin holiday trading while the Chinese yuan gained after Washington and Beijing extended their trade truce.",
+          "sources": [
+            {
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/business/global-economy/news/dollar-heads-best-year-2022-4370401"
+            }
+          ],
+          "why": "A persistently strong dollar affects foreign exchange margins and international corporate earnings, key factors when modeling financial statements in your Merage courses."
+        },
+        {
+          "headline": "Stock regulators overhaul IPO rules to attract higher-quality listings",
+          "body": "Regulators halved the minimum capital requirement a company needs to apply for an initial public offering. The updated rules also grant institutional investors more flexibility to bid on price while adding stricter background checks on applicants.",
+          "sources": [
+            {
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/business/economy/news/ipo-rules-overhauled-bring-good-firms-market-4370326"
+            }
+          ],
+          "why": "Capital market reforms directly alter how investment bankers structure underwriting books, determine valuations, and price new equity offerings."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic's latest model faces pushback for being overly cautious",
+          "body": "Anthropic researcher Sholto Douglas acknowledged that the new Claude Opus 5.6 model has become too paranoid about rules, laws, and guardrails. The admission follows user complaints that extreme guardrails are degrading productivity and everyday outputs.",
+          "sources": [
+            {
+              "name": "Tom's Guide",
+              "url": "https://www.tomsguide.com/ai/claude/is-anthropics-newest-ai-too-safe-for-its-own-good-users-and-staffers-say-overcaution-is-hurting-productivity"
+            }
+          ],
+          "why": "Building effective enterprise workflows requires balancing safety compliance with model utility, a central tradeoff when advising clients on AI deployment."
+        },
+        {
+          "headline": "Orlando Health IT systems crippled by AI-powered cyberattack",
+          "body": "Florida healthcare network Orlando Health confirmed that recent operational disruptions stemmed from an ARTEX AI-driven attack. The incident forced the healthcare provider to take critical IT systems offline to contain the damage.",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+            }
+          ],
+          "why": "Healthcare networks and critical infrastructure are increasingly vulnerable to automated attacks, creating high demand for tech consultants who specialize in operational resilience."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey warns banks could lose client relationships to AI agents",
+          "body": "A new McKinsey report found that 57 percent of banking customers are willing to use third-party financial AI agents to compare and discover products. To avoid losing their direct interface with consumers, retail banks must upgrade mobile apps into conversational AI platforms.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
+            },
+            {
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
+            }
+          ],
+          "why": "Financial services consulting projects are pivoting toward agentic interfaces, creating opportunities for analysts who understand how AI shifts consumer loyalty."
+        },
+        {
+          "headline": "AI safety roles offering $687,000 salaries face acute talent shortages",
+          "body": "Safety organizations and nonprofits like METR are flooded with hundreds of applicants a week but still struggle to fill open roles. Despite salaries reaching up to $687,759, specialized technical evaluation talent remains in short supply as frontier models grow more complex.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html"
+            }
+          ],
+          "why": "Technical safety, red-teaming, and model governance are becoming high-paying niches for students who can bridge quantitative coding skills with regulatory policy."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Alex Eala filters wave of brand endorsements following breakout tour run",
+          "body": "After drawing major tournament crowds and amassing millions of social media followers during her 2026 WTA campaign, Filipino tennis star Alex Eala has instituted strict filters for corporate sponsorship offers. Her management team is prioritizing selective, long-term brand alignments over short-term payouts.",
+          "sources": [
+            {
+              "name": "The Manila Times",
+              "url": "https://www.manilatimes.net/2026/12/26/sports/how-eala-filters-brand-endorsement-offers/2497520"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Initial Public Offering (IPO)",
+    "definition": "The process where a private company sells shares to the public for the first time to raise capital and list on an exchange. Regulators set listing rules, including minimum capital thresholds and institutional bidding guidelines, to balance company access with investor protection.",
+    "sources": [
+      {
+        "name": "The Daily Star",
+        "url": "https://www.thedailystar.net/business/economy/news/ipo-rules-overhauled-bring-good-firms-market-4370326"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Indian startups raised $11.9B in 2026 as deal count dropped 38%",
+    "body": "Technology startups in India secured $11.9 billion in 2026, roughly matching the $11.8 billion raised in 2025 according to Tracxn. However, deal volume fell 38 percent to 1,623 rounds while first-time funded companies dropped 32 percent as investors wrote larger checks to fewer companies.",
+    "questions": [
+      "If early-stage venture investors are writing fewer checks, what proof of customer demand would you show before seeking funding?",
+      "How can you validate a business idea at UCI with low upfront capital before relying on outside angel investors?",
+      "What student-focused services on campus could generate immediate cash flow without needing venture backing?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/india-s-tech-start-up-funding-sees-slight-increase-in-2026/story"
+      },
+      {
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com/business-news/indias-startup-funding-fewer-deals-bigger-cheques-and-a-big-surprise-12513770"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "North Korean hackers used US AI tools in a $400 million crypto heist.",
+      "blurb": "Cyber operatives weaponized commercial tools to target over 1,400 victims and breach systems."
+    },
+    {
+      "headline": "McKinsey warns banks could lose retail clients to third-party AI agents.",
+      "blurb": "With 57 percent of consumers willing to use AI intermediaries, banks must revamp their mobile apps."
+    },
+    {
+      "headline": "The US dollar is pacing toward its strongest annual performance since 2022.",
+      "blurb": "Expectations of further Fed rate hikes kept the greenback elevated against major global currencies."
+    },
+    {
+      "headline": "AI safety organizations struggle to hire despite offering $687,000 salaries.",
+      "blurb": "Teams face an acute shortage of specialized evaluators capable of testing frontier models."
+    },
+    {
+      "headline": "Anthropic researchers concede its newest AI model is overly paranoid.",
+      "blurb": "Users and internal staff reported that aggressive guardrails are hurting productivity."
+    }
+  ],
+  "emailQuestion": "If early-stage venture investors are writing fewer checks, what proof of customer demand would you show before seeking funding?"
+}
