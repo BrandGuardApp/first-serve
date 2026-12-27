@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-27-am",
+  "slot": "morning",
+  "date": "2026-12-27",
+  "dateLabel": "Sun, Dec 27, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-27T14:25:56.649Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "AI tools cut junior dev hiring by 40%, Nvidia targets 69% upside, and UCI hoops wins six straight.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.03%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,652",
+        "change": "+0.13%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "MIT Study Finds AI Tools Cut Junior Tech Hiring by 40%",
+    "body": "A new study by researchers from MIT and Microsoft Research reveals that tech companies adopting GitHub Copilot reduced entry-level developer hiring by 40 percent. The research indicates that AI tools are shrinking traditional entry-level tasks without causing mass layoffs. Companies are instead raising expectations for new hires, requiring fresh grads to handle higher-level work immediately.",
+    "sources": [
+      {
+        "name": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
+      }
+    ],
+    "why": "As you prepare for business and consulting internships, expect recruiters to look for candidates who can manage AI tools rather than do basic analysis on day one.",
+    "kicker": "Careers + AI",
+    "figures": [
+      {
+        "value": "40%",
+        "label": "drop in junior dev hiring"
+      },
+      {
+        "value": "MIT & Microsoft",
+        "label": "study researchers"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Wall Street Sees 69% Upside for Nvidia Despite 2026 Stock Dip",
+          "body": "Nvidia stock has dropped 27 percent in 2026 due to AI valuation concerns and leadership controversies. Despite the decline, Wall Street analysts remain bullish and project up to 69 percent upside for the chip maker.",
+          "sources": [
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html"
+            }
+          ],
+          "why": "It shows how market sentiment can depress strong tech stocks short term, giving you a real example of valuation disconnects for finance classes."
+        },
+        {
+          "headline": "Vanguard Tech ETF Directs 56.9% of Capital into Seven Tech Stocks",
+          "body": "A major Vanguard tech ETF currently holds 56.9 percent of its total portfolio in the Magnificent Seven technology stocks. That concentrated strategy has allowed the fund to consistently outperform the broader S&P 500 index since its launch in 2007.",
+          "sources": [
+            {
+              "name": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+            }
+          ],
+          "why": "This is a clean case study in portfolio concentration if you are learning how index funds structure their holdings."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "SK Hynix Starts Mass Production of Next-Gen AI Memory Early",
+          "body": "South Korean chipmaker SK Hynix began mass-producing its next-generation high-bandwidth memory, HBM4E, ahead of schedule. The company is racing against rival Samsung to supply essential memory components for AI hardware accelerators.",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+            }
+          ],
+          "why": "Tracking memory supply chains helps you evaluate which hardware suppliers stand to benefit most during the AI buildout."
+        },
+        {
+          "headline": "Google Uses AI to Reduce City Traffic Light Delays",
+          "body": "Google is applying artificial intelligence to adjust traffic light timing in cities through Project Green Light. By analyzing driving trends from Google Maps, the system reduces wait times at red lights and cuts fuel consumption.",
+          "sources": [
+            {
+              "name": "KABC-TV",
+              "url": "https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/"
+            }
+          ],
+          "why": "This demonstrates how tech giants monetize passive user data into real-world efficiency solutions for municipal clients."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Highlights Corporate Shift to Offshore AI Centers",
+          "body": "Global capability centers for energy firms in India are moving past basic back-office support into artificial intelligence and high-value engineering. A McKinsey compendium notes these units now handle remote operations and technical projects directly.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/oil-and-gas-gccs-in-india-moving-beyond-back-office-work-to-high-value-engineering-and-ai-report/"
+            }
+          ],
+          "why": "If you are considering corporate strategy or consulting, it highlights how major firms shift complex analytical roles to global talent hubs."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "Tama Isaac Leads UC Irvine Men's Basketball Past Hawaii 72-70",
+          "body": "Tama Isaac scored 19 points to help UC Irvine overcome a second-half deficit and beat Hawaii 72-70. Isaac made 5 of 6 three-pointers, bringing the Anteaters their sixth consecutive victory.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-19-and-uc-irvine-rallies-to-beat-hawaii-72-70-for-6th-straight-victory/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Aryna Sabalenka Offers Prize Money Share After Miami Open Win",
+          "body": "Aryna Sabalenka defeated Jessica Pegula in the Miami Open final and offered to share her trophy and prize money with her opponent. Sabalenka stated she felt guilty about defeating her tour rival again.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/im-so-sorry-aryna-sabalenka-offers-to-give-away-prize-money-after-winning-miami-open-article-156727219"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Portfolio Concentration",
+    "definition": "Portfolio concentration occurs when an investment fund allocates a high percentage of its total capital into a small cluster of assets. As seen with Vanguard placing 56.9 percent of an ETF into just seven tech stocks, heavy concentration can maximize returns when top assets perform well, but it leaves the portfolio vulnerable if those specific companies slump.",
+    "sources": [
+      {
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Indian Tech Startups Raise $11.9B as Investors Shift to Bigger Deals",
+    "body": "Technology startups in India secured $11.9 billion in 2026, roughly matching the $11.8 billion raised in 2025. Data from Tracxn shows total funding rounds fell 38 percent to 1,623, as venture capital funds concentrated larger investments into fewer companies.",
+    "questions": [
+      "How would you adjust your startup pitch when venture investors are cutting total deal count by 38 percent?",
+      "What metrics does a college founder need to demonstrate to win capital in a concentrated funding market?",
+      "Can expanding into emerging markets give a student-led startup an advantage with international VC firms?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/india-s-tech-start-up-funding-sees-slight-increase-in-2026/story"
+      },
+      {
+        "name": "NDTV.com",
+        "url": "https://www.ndtv.com/business-news/indias-startup-funding-fewer-deals-bigger-cheques-and-a-big-surprise-12513770"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "AI tools cut entry-level developer hiring by 40 percent in new study.",
+      "blurb": "Research from MIT and Microsoft shows tech firms expect higher technical skills from day one."
+    },
+    {
+      "headline": "Wall Street projects 69 percent upside for Nvidia despite a 2026 stock dip.",
+      "blurb": "Analysts remain bullish on the chipmaker even after a 27 percent drop this year."
+    },
+    {
+      "headline": "SK Hynix starts mass production of HBM4E memory chips ahead of schedule.",
+      "blurb": "The South Korean manufacturer is pushing to supply next-generation AI accelerators."
+    },
+    {
+      "headline": "McKinsey report shows offshore corporate centers taking on advanced AI work.",
+      "blurb": "Energy firms in India are expanding global centers beyond traditional back-office operations."
+    },
+    {
+      "headline": "Tama Isaac scores 19 points as UC Irvine rallies past Hawaii 72-70.",
+      "blurb": "The Anteaters extended their winning streak to six games on Sunday night."
+    }
+  ],
+  "emailQuestion": "How would you adjust your startup pitch when venture investors are cutting total deal count by 38 percent?"
+}
