@@ -1,0 +1,220 @@
+{
+  "id": "2026-12-27-pm",
+  "slot": "evening",
+  "date": "2026-12-27",
+  "dateLabel": "Sun, Dec 27, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-28T05:56:11.495Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Anthropic's $1.5T IPO, McKinsey cuts internal AI bills, and OC luxury real estate hits new records.",
+  "storyCount": 10,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 24",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,431",
+        "change": "+0.71%",
+        "direction": "up"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187",
+        "change": "+0.63%",
+        "direction": "up"
+      },
+      {
+        "name": "Dow",
+        "value": "50,539",
+        "change": "+0.86%",
+        "direction": "up"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.03%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,621",
+        "change": "−0.72%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Anthropic Hits Public Markets at $1.5 Trillion as Safety Questions Linger",
+    "body": "Anthropic completed a record-breaking $1.5 trillion initial public offering. At the same time, 43-year-old chief executive Dario Amodei warned that top industry leaders still do not fully understand how artificial intelligence systems operate internally. The company behind Claude faces growing scrutiny over model safety even as public demand pushes valuations to historic highs.",
+    "sources": [
+      {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/anthropics-record-breaking-1-5-trillion-ipo-puts-ceo-dario-amodeis-warning-on-ai-risks-in-spotlight-101798392076686.html"
+      }
+    ],
+    "why": "As you study corporate finance, tracking how markets price software companies will help you evaluate tech equities and understand investor appetite for frontier model labs.",
+    "kicker": "Tech + Public Markets",
+    "figures": [
+      {
+        "value": "$1.5T",
+        "label": "IPO valuation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Orange County Coast Posts Record Year in Luxury Real Estate",
+          "body": "Orange County recorded its highest home sale ever this past summer with a $110 million deal in Laguna Beach. The local coastal market logged 138 sales above $10 million in 2026, helped by buyers moving away from Los Angeles County taxes.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/27/real-estate/orange-county-luxury-home-market-shatters-records-with-110m-sale-and-138-multimillion-dollar-deals/"
+            }
+          ],
+          "why": "Understanding local real estate dynamics right down the road from Merage gives you clear insight into high-net-worth capital flows across Southern California."
+        },
+        {
+          "headline": "Disney Drops Health Coverage for Working Spouses",
+          "body": "Walt Disney Co. will stop providing health coverage to spouses of its 200,000 U.S. workers if those partners can get insured through their own jobs. The media giant is overhauling benefits packages to rein in operating overhead heading into the new year.",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/"
+            }
+          ],
+          "why": "Corporate cost restructuring often starts with employee benefits, a common area you will analyze during strategy and human capital consulting engagements."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Tougher AI Chip Export Controls Set to Become Law Without Trump",
+          "body": "A federal package restricting exports of advanced computing chips will take effect on Jan. 1 after President Donald Trump said he will not sign the legislation. Congress passed the bill unanimously after investigators recovered Nvidia components from foreign military drones.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/opinion/et-editorial/ai-proliferation-like-arms-hard-to-contain/articleshow/137087888.cms"
+            },
+            {
+              "name": "PBS News",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            }
+          ],
+          "why": "Trade regulations directly alter the total addressable market for semiconductor giants, which dictates revenue forecasts you build in valuation projects."
+        },
+        {
+          "headline": "S&P Cuts Nvidia Credit Rating to AA- on Regulatory Scrutiny",
+          "body": "S&P Global Ratings downgraded Nvidia's long-term issuer credit rating by one notch to AA- with a negative outlook on Dec. 22. The rating agency pointed to ongoing inquiries into possible export violations and tightening government oversight.",
+          "sources": [
+            {
+              "name": "Natural News",
+              "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
+            }
+          ],
+          "why": "Credit downgrades raise a company's borrowing costs and show how geopolitical risk can hit even the most profitable tech balance sheets."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey CFO Calls Top AI Users to Curtail Firm Costs",
+          "body": "McKinsey finance chief Yuval Atsmon and tech leader Kate Smaje have begun contacting the top 1% of the firm's AI users to request they dial back usage. The management consultancy saw its internal spending on AI models multiply sixfold through September.",
+          "sources": [
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+            }
+          ],
+          "why": "Even elite consultancies have to manage unit economics on software tools, so learning how to use AI efficiently will make you a smarter analyst."
+        },
+        {
+          "headline": "McKinsey Warns AI Adoption Fails Without Workflow Redesign",
+          "body": "A new McKinsey report warns that companies merely handing out AI tools without restructuring teams and daily processes will fail to see real productivity gains in 2027. The authors expect the gap between operational leaders and laggards to widen quickly.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+            }
+          ],
+          "why": "This is standard consulting playbook material: clients pay advisory teams to fix human workflows and organizational charts, not just buy software licenses."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Rafael Nadal to Partner Rafael Jodar in Las Vegas Exhibition",
+          "body": "Twenty-two-time Grand Slam champion Rafael Nadal will team up with Spanish newcomer Rafael Jodar at The MGM Slam exhibition in Las Vegas. The duo will take on American number one Ben Shelton in the February showcase.",
+          "sources": [
+            {
+              "name": "Yardbarker",
+              "url": "https://www.yardbarker.com/soccer/articles/no_carlos_alcaraz_this_time_rafael_nadal_joins_forces_with_another_spanish_sensation_in_las_vegas/s1_17460_44764185"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Credit Rating Downgrade",
+    "definition": "A credit rating downgrade occurs when an independent agency, such as S&P Global, lowers its formal assessment of a borrower's ability to repay debt. A lower rating signals higher default risk and typically forces a company to pay higher interest rates when issuing new bonds. S&P recently cut Nvidia from AA to AA- after export control reviews created new operating risks.",
+    "sources": [
+      {
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Raphe mPhibr becomes India's first defence-tech unicorn",
+    "body": "Raphe mPhibr reached a billion-dollar valuation in 2026 on the back of rising military demand and domestic drone procurement contracts. The hardware company designs and manufactures unmanned aerial systems to supply national defense needs.",
+    "questions": [
+      "What campus resources at UCI could help an engineering team prototype commercial drones?",
+      "How should a founder weigh high-margin defense contracts against slower enterprise software cycles?",
+      "What regulatory hurdles would a student hardware startup face when selling to public agencies?"
+    ],
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Anthropic debuts at a $1.5 trillion valuation as leadership flags internal safety risks.",
+      "blurb": "CEO Dario Amodei noted that researchers still do not fully grasp how deep models operate."
+    },
+    {
+      "headline": "McKinsey's CFO is phoning junior staff to rein in soaring internal AI bills.",
+      "blurb": "The firm saw its model expenses jump sixfold before leaders intervened with heavy users."
+    },
+    {
+      "headline": "Orange County coastal real estate broke records with 138 sales topping $10 million.",
+      "blurb": "Laguna Beach posted the region's largest transaction ever at $110 million."
+    },
+    {
+      "headline": "New export control restrictions on advanced AI chips will take effect on New Year's Day.",
+      "blurb": "The package becomes law without the president's signature following unanimous votes in Congress."
+    },
+    {
+      "headline": "Rafael Nadal is scheduled to play an exhibition in Las Vegas alongside Rafael Jodar.",
+      "blurb": "The Spanish pair will face off against top-ranked American Ben Shelton."
+    }
+  ],
+  "emailQuestion": "What campus resources at UCI could help an engineering team prototype commercial drones?"
+}

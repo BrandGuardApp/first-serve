@@ -1,15 +1,15 @@
 {
-  "id": "2026-12-27-am",
-  "slot": "morning",
+  "id": "2026-12-27-pm",
+  "slot": "evening",
   "date": "2026-12-27",
   "dateLabel": "Sun, Dec 27, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-27T14:25:56.649Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "AI tools cut junior dev hiring by 40%, Nvidia targets 69% upside, and UCI hoops wins six straight.",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-28T05:56:11.495Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Anthropic's $1.5T IPO, McKinsey cuts internal AI bills, and OC luxury real estate hits new records.",
   "storyCount": 10,
-  "readMinutes": 3,
+  "readMinutes": 4,
   "scoreboard": {
     "asOf": "Close, Dec 24",
     "rows": [
@@ -39,31 +39,27 @@
       },
       {
         "name": "Gold",
-        "value": "$3,652",
-        "change": "+0.13%",
-        "direction": "up"
+        "value": "$3,621",
+        "change": "−0.72%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "MIT Study Finds AI Tools Cut Junior Tech Hiring by 40%",
-    "body": "A new study by researchers from MIT and Microsoft Research reveals that tech companies adopting GitHub Copilot reduced entry-level developer hiring by 40 percent. The research indicates that AI tools are shrinking traditional entry-level tasks without causing mass layoffs. Companies are instead raising expectations for new hires, requiring fresh grads to handle higher-level work immediately.",
+    "headline": "Anthropic Hits Public Markets at $1.5 Trillion as Safety Questions Linger",
+    "body": "Anthropic completed a record-breaking $1.5 trillion initial public offering. At the same time, 43-year-old chief executive Dario Amodei warned that top industry leaders still do not fully understand how artificial intelligence systems operate internally. The company behind Claude faces growing scrutiny over model safety even as public demand pushes valuations to historic highs.",
     "sources": [
       {
-        "name": "India Today",
-        "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/anthropics-record-breaking-1-5-trillion-ipo-puts-ceo-dario-amodeis-warning-on-ai-risks-in-spotlight-101798392076686.html"
       }
     ],
-    "why": "As you prepare for business and consulting internships, expect recruiters to look for candidates who can manage AI tools rather than do basic analysis on day one.",
-    "kicker": "Careers + AI",
+    "why": "As you study corporate finance, tracking how markets price software companies will help you evaluate tech equities and understand investor appetite for frontier model labs.",
+    "kicker": "Tech + Public Markets",
     "figures": [
       {
-        "value": "40%",
-        "label": "drop in junior dev hiring"
-      },
-      {
-        "value": "MIT & Microsoft",
-        "label": "study researchers"
+        "value": "$1.5T",
+        "label": "IPO valuation"
       }
     ]
   },
@@ -73,26 +69,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Wall Street Sees 69% Upside for Nvidia Despite 2026 Stock Dip",
-          "body": "Nvidia stock has dropped 27 percent in 2026 due to AI valuation concerns and leadership controversies. Despite the decline, Wall Street analysts remain bullish and project up to 69 percent upside for the chip maker.",
+          "headline": "Orange County Coast Posts Record Year in Luxury Real Estate",
+          "body": "Orange County recorded its highest home sale ever this past summer with a $110 million deal in Laguna Beach. The local coastal market logged 138 sales above $10 million in 2026, helped by buyers moving away from Los Angeles County taxes.",
           "sources": [
             {
-              "name": "Livemint",
-              "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html"
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/27/real-estate/orange-county-luxury-home-market-shatters-records-with-110m-sale-and-138-multimillion-dollar-deals/"
             }
           ],
-          "why": "It shows how market sentiment can depress strong tech stocks short term, giving you a real example of valuation disconnects for finance classes."
+          "why": "Understanding local real estate dynamics right down the road from Merage gives you clear insight into high-net-worth capital flows across Southern California."
         },
         {
-          "headline": "Vanguard Tech ETF Directs 56.9% of Capital into Seven Tech Stocks",
-          "body": "A major Vanguard tech ETF currently holds 56.9 percent of its total portfolio in the Magnificent Seven technology stocks. That concentrated strategy has allowed the fund to consistently outperform the broader S&P 500 index since its launch in 2007.",
+          "headline": "Disney Drops Health Coverage for Working Spouses",
+          "body": "Walt Disney Co. will stop providing health coverage to spouses of its 200,000 U.S. workers if those partners can get insured through their own jobs. The media giant is overhauling benefits packages to rein in operating overhead heading into the new year.",
           "sources": [
             {
-              "name": "The Motley Fool",
-              "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/"
             }
           ],
-          "why": "This is a clean case study in portfolio concentration if you are learning how index funds structure their holdings."
+          "why": "Corporate cost restructuring often starts with employee benefits, a common area you will analyze during strategy and human capital consulting engagements."
         }
       ]
     },
@@ -101,26 +97,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "SK Hynix Starts Mass Production of Next-Gen AI Memory Early",
-          "body": "South Korean chipmaker SK Hynix began mass-producing its next-generation high-bandwidth memory, HBM4E, ahead of schedule. The company is racing against rival Samsung to supply essential memory components for AI hardware accelerators.",
+          "headline": "Tougher AI Chip Export Controls Set to Become Law Without Trump",
+          "body": "A federal package restricting exports of advanced computing chips will take effect on Jan. 1 after President Donald Trump said he will not sign the legislation. Congress passed the bill unanimously after investigators recovered Nvidia components from foreign military drones.",
           "sources": [
             {
-              "name": "Bloomberg",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/opinion/et-editorial/ai-proliferation-like-arms-hard-to-contain/articleshow/137087888.cms"
+            },
+            {
+              "name": "PBS News",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
             }
           ],
-          "why": "Tracking memory supply chains helps you evaluate which hardware suppliers stand to benefit most during the AI buildout."
+          "why": "Trade regulations directly alter the total addressable market for semiconductor giants, which dictates revenue forecasts you build in valuation projects."
         },
         {
-          "headline": "Google Uses AI to Reduce City Traffic Light Delays",
-          "body": "Google is applying artificial intelligence to adjust traffic light timing in cities through Project Green Light. By analyzing driving trends from Google Maps, the system reduces wait times at red lights and cuts fuel consumption.",
+          "headline": "S&P Cuts Nvidia Credit Rating to AA- on Regulatory Scrutiny",
+          "body": "S&P Global Ratings downgraded Nvidia's long-term issuer credit rating by one notch to AA- with a negative outlook on Dec. 22. The rating agency pointed to ongoing inquiries into possible export violations and tightening government oversight.",
           "sources": [
             {
-              "name": "KABC-TV",
-              "url": "https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/"
+              "name": "Natural News",
+              "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
             }
           ],
-          "why": "This demonstrates how tech giants monetize passive user data into real-world efficiency solutions for municipal clients."
+          "why": "Credit downgrades raise a company's borrowing costs and show how geopolitical risk can hit even the most profitable tech balance sheets."
         }
       ]
     },
@@ -129,31 +129,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey Highlights Corporate Shift to Offshore AI Centers",
-          "body": "Global capability centers for energy firms in India are moving past basic back-office support into artificial intelligence and high-value engineering. A McKinsey compendium notes these units now handle remote operations and technical projects directly.",
+          "headline": "McKinsey CFO Calls Top AI Users to Curtail Firm Costs",
+          "body": "McKinsey finance chief Yuval Atsmon and tech leader Kate Smaje have begun contacting the top 1% of the firm's AI users to request they dial back usage. The management consultancy saw its internal spending on AI models multiply sixfold through September.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/business/oil-and-gas-gccs-in-india-moving-beyond-back-office-work-to-high-value-engineering-and-ai-report/"
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
             }
           ],
-          "why": "If you are considering corporate strategy or consulting, it highlights how major firms shift complex analytical roles to global talent hubs."
-        }
-      ]
-    },
-    {
-      "key": "uci",
-      "title": "UC Irvine",
-      "stories": [
+          "why": "Even elite consultancies have to manage unit economics on software tools, so learning how to use AI efficiently will make you a smarter analyst."
+        },
         {
-          "headline": "Tama Isaac Leads UC Irvine Men's Basketball Past Hawaii 72-70",
-          "body": "Tama Isaac scored 19 points to help UC Irvine overcome a second-half deficit and beat Hawaii 72-70. Isaac made 5 of 6 three-pointers, bringing the Anteaters their sixth consecutive victory.",
+          "headline": "McKinsey Warns AI Adoption Fails Without Workflow Redesign",
+          "body": "A new McKinsey report warns that companies merely handing out AI tools without restructuring teams and daily processes will fail to see real productivity gains in 2027. The authors expect the gap between operational leaders and laggards to widen quickly.",
           "sources": [
             {
-              "name": "WTOP",
-              "url": "https://wtop.com/college-sports/2026/12/tama-isaac-scores-19-and-uc-irvine-rallies-to-beat-hawaii-72-70-for-6th-straight-victory/"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
             }
-          ]
+          ],
+          "why": "This is standard consulting playbook material: clients pay advisory teams to fix human workflows and organizational charts, not just buy software licenses."
         }
       ]
     },
@@ -162,12 +157,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Aryna Sabalenka Offers Prize Money Share After Miami Open Win",
-          "body": "Aryna Sabalenka defeated Jessica Pegula in the Miami Open final and offered to share her trophy and prize money with her opponent. Sabalenka stated she felt guilty about defeating her tour rival again.",
+          "headline": "Rafael Nadal to Partner Rafael Jodar in Las Vegas Exhibition",
+          "body": "Twenty-two-time Grand Slam champion Rafael Nadal will team up with Spanish newcomer Rafael Jodar at The MGM Slam exhibition in Las Vegas. The duo will take on American number one Ben Shelton in the February showcase.",
           "sources": [
             {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/sports/tennis/im-so-sorry-aryna-sabalenka-offers-to-give-away-prize-money-after-winning-miami-open-article-156727219"
+              "name": "Yardbarker",
+              "url": "https://www.yardbarker.com/soccer/articles/no_carlos_alcaraz_this_time_rafael_nadal_joins_forces_with_another_spanish_sensation_in_las_vegas/s1_17460_44764185"
             }
           ]
         }
@@ -175,55 +170,51 @@
     }
   ],
   "term": {
-    "name": "Portfolio Concentration",
-    "definition": "Portfolio concentration occurs when an investment fund allocates a high percentage of its total capital into a small cluster of assets. As seen with Vanguard placing 56.9 percent of an ETF into just seven tech stocks, heavy concentration can maximize returns when top assets perform well, but it leaves the portfolio vulnerable if those specific companies slump.",
+    "name": "Credit Rating Downgrade",
+    "definition": "A credit rating downgrade occurs when an independent agency, such as S&P Global, lowers its formal assessment of a borrower's ability to repay debt. A lower rating signals higher default risk and typically forces a company to pay higher interest rates when issuing new bonds. S&P recently cut Nvidia from AA to AA- after export control reviews created new operating risks.",
     "sources": [
       {
-        "name": "The Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+        "name": "Natural News",
+        "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
       }
     ]
   },
   "serve": {
-    "headline": "Indian Tech Startups Raise $11.9B as Investors Shift to Bigger Deals",
-    "body": "Technology startups in India secured $11.9 billion in 2026, roughly matching the $11.8 billion raised in 2025. Data from Tracxn shows total funding rounds fell 38 percent to 1,623, as venture capital funds concentrated larger investments into fewer companies.",
+    "headline": "Raphe mPhibr becomes India's first defence-tech unicorn",
+    "body": "Raphe mPhibr reached a billion-dollar valuation in 2026 on the back of rising military demand and domestic drone procurement contracts. The hardware company designs and manufactures unmanned aerial systems to supply national defense needs.",
     "questions": [
-      "How would you adjust your startup pitch when venture investors are cutting total deal count by 38 percent?",
-      "What metrics does a college founder need to demonstrate to win capital in a concentrated funding market?",
-      "Can expanding into emerging markets give a student-led startup an advantage with international VC firms?"
+      "What campus resources at UCI could help an engineering team prototype commercial drones?",
+      "How should a founder weigh high-margin defense contracts against slower enterprise software cycles?",
+      "What regulatory hurdles would a student hardware startup face when selling to public agencies?"
     ],
     "sources": [
       {
-        "name": "NewsBytes",
-        "url": "https://www.newsbytesapp.com/news/business/india-s-tech-start-up-funding-sees-slight-increase-in-2026/story"
-      },
-      {
-        "name": "NDTV.com",
-        "url": "https://www.ndtv.com/business-news/indias-startup-funding-fewer-deals-bigger-cheques-and-a-big-surprise-12513770"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "AI tools cut entry-level developer hiring by 40 percent in new study.",
-      "blurb": "Research from MIT and Microsoft shows tech firms expect higher technical skills from day one."
+      "headline": "Anthropic debuts at a $1.5 trillion valuation as leadership flags internal safety risks.",
+      "blurb": "CEO Dario Amodei noted that researchers still do not fully grasp how deep models operate."
     },
     {
-      "headline": "Wall Street projects 69 percent upside for Nvidia despite a 2026 stock dip.",
-      "blurb": "Analysts remain bullish on the chipmaker even after a 27 percent drop this year."
+      "headline": "McKinsey's CFO is phoning junior staff to rein in soaring internal AI bills.",
+      "blurb": "The firm saw its model expenses jump sixfold before leaders intervened with heavy users."
     },
     {
-      "headline": "SK Hynix starts mass production of HBM4E memory chips ahead of schedule.",
-      "blurb": "The South Korean manufacturer is pushing to supply next-generation AI accelerators."
+      "headline": "Orange County coastal real estate broke records with 138 sales topping $10 million.",
+      "blurb": "Laguna Beach posted the region's largest transaction ever at $110 million."
     },
     {
-      "headline": "McKinsey report shows offshore corporate centers taking on advanced AI work.",
-      "blurb": "Energy firms in India are expanding global centers beyond traditional back-office operations."
+      "headline": "New export control restrictions on advanced AI chips will take effect on New Year's Day.",
+      "blurb": "The package becomes law without the president's signature following unanimous votes in Congress."
     },
     {
-      "headline": "Tama Isaac scores 19 points as UC Irvine rallies past Hawaii 72-70.",
-      "blurb": "The Anteaters extended their winning streak to six games on Sunday night."
+      "headline": "Rafael Nadal is scheduled to play an exhibition in Las Vegas alongside Rafael Jodar.",
+      "blurb": "The Spanish pair will face off against top-ranked American Ben Shelton."
     }
   ],
-  "emailQuestion": "How would you adjust your startup pitch when venture investors are cutting total deal count by 38 percent?"
+  "emailQuestion": "What campus resources at UCI could help an engineering team prototype commercial drones?"
 }
