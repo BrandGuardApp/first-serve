@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-28-am",
+  "slot": "morning",
+  "date": "2026-12-28",
+  "dateLabel": "Mon, Dec 28, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-28T16:13:28.270Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "BYD leads global EV sales, Singapore pursues Nvidia chip case, and AI reshapes entry hiring.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "11:12 AM ET, Dec 28",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,391",
+        "change": "−0.54%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,948",
+        "change": "−0.95%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,431",
+        "change": "−0.21%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.02%",
+        "change": "−1 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,610",
+        "change": "−1.00%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "BYD Outpaces Tesla Globally While U.S. Tariffs Keep Cars Out",
+    "body": "Chinese automaker BYD sold 4.6 million vehicles worldwide last year, cementing its position as the top EV producer ahead of Tesla. Despite offering models with rapid charging and a base price of $10,000, U.S. tariffs and congressional restrictions keep BYD out of the American market.",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/"
+      }
+    ],
+    "why": "Understanding how trade barriers protect domestic firms while foreign competitors scale globally is directly relevant to your international business and market strategy courses.",
+    "kicker": "GLOBAL TRADE + AUTOMOTIVE",
+    "figures": [
+      {
+        "value": "4.6M",
+        "label": "Vehicles sold worldwide in 2025"
+      },
+      {
+        "value": "$10,000",
+        "label": "Starting price of entry EV model"
+      },
+      {
+        "value": "10x",
+        "label": "Sales growth over five years"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Trump Calls Federal Reserve the Top Danger to the U.S. Economy",
+          "body": "President Donald Trump labeled the Federal Reserve the country's most dangerous enemy on Truth Social while repeating calls for interest rate cuts.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+            }
+          ],
+          "why": "Central bank independence directly impacts interest rates, corporate borrowing, and asset valuations that you analyze in finance classes."
+        },
+        {
+          "headline": "Singapore Charges Cloud Firm Over $161 Million Nvidia Chip Transfer",
+          "body": "Singapore prosecutors charged Megaspeed International with conspiring to illegally transfer 576 servers containing Nvidia chips worth over $161 million. The firm imported $4.6 billion in Nvidia hardware before being blacklisted by the U.S. government.",
+          "sources": [
+            {
+              "name": "Lokmat Times",
+              "url": "https://www.lokmattimes.com/business/singapore-charges-megaspeed-over-alleged-usd-1618-million-nvidia-server-transfer-a001-w01/"
+            },
+            {
+              "name": "NewsBreak",
+              "url": "https://www.newsbreak.com/fox-business-1600402/5094560055834-singapore-charges-megaspeed-with-conspiring-to-illegally-transfer-161m-in-servers-with-nvidia-chips"
+            },
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/megaspeed-granted-until-february-to-process-criminal-charges-14112174.html"
+            }
+          ],
+          "why": "Sanctions enforcement and tech supply chain risks are critical factors when evaluating chip makers and hardware exporters."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Study Shows Copilot Adoption Cuts Entry Developer Hiring by 40 Percent",
+          "body": "Research from MIT and Microsoft Research reveals that tech companies using GitHub Copilot reduced hiring for entry-level software engineers by 40 percent. The study suggests AI tools shrink early-career tech pipelines without immediate layoffs.",
+          "sources": [
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
+            }
+          ],
+          "why": "As AI tools take over routine coding and entry tasks, your edge will come from higher-level strategy, problem-solving, and project management."
+        },
+        {
+          "headline": "Vim Security Flaw Allows Unwanted Code Execution",
+          "body": "Security researchers warned of a vulnerability in terminal Vim on Unix-like systems. Opening a crafted text file with modelines enabled allows attackers to execute operating system commands.",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+            }
+          ],
+          "why": "Identifying security risks in legacy software tools helps you evaluate software risk when consulting for enterprise clients."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Big Four Consultancies Forecast Growth Driven by AI and India Expansion",
+          "body": "Deloitte, PwC, KPMG, and EY reported that their Indian practices outpaced global network growth in FY26. Growth was driven by global capability centers, AI services, and an upcoming audit rotation cycle.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-ride-indias-growth-wave-as-ai-disruption-global-integration-and-audit-rotation-set-up-a-pivotal-2027/articleshow/137089252.cms"
+            }
+          ],
+          "why": "Consulting firms are expanding regional technology hubs, signaling where future internships and client mandates will be concentrated."
+        },
+        {
+          "headline": "McKinsey Warns Banks Face Threat From Independent AI Agents",
+          "body": "A McKinsey report highlights that 57 percent of retail banking clients are willing to use third-party AI financial agents. The firm warns banks must convert mobile apps into conversational interfaces to keep direct customer relationships.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
+            },
+            {
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
+            }
+          ],
+          "why": "Digital transformation projects at major institutions focus heavily on preventing third-party tech platforms from taking over client relationships."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Elena Rybakina Works to Rebuild Fitness After US Open Victory",
+          "body": "Elena Rybakina revealed she lost significant muscle mass and physical fitness following her US Open title win, prompting a focused strength training program ahead of the 2027 season.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/elena-rybakina-reveals-shock-physical-decline-after-us-open-win-lost-a-lot-of-muscle-mass-article-156730082"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Disintermediation",
+    "definition": "The process of removing an intermediary or middleman from a transaction or customer relationship. In financial technology, disintermediation occurs when independent AI platforms interact directly with consumers, bypassing traditional bank apps and services.",
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
+      },
+      {
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Raphe mPhibr becomes India's first defense-tech unicorn",
+    "body": "Indian defense startup Raphe mPhibr reached unicorn status in 2026 amid rising military demand and drone procurement. The sector saw increased momentum as startups capitalized on government contracts and military modernization.",
+    "questions": [
+      "How can hardware startups build defensible moats when relying heavily on government procurement cycles?",
+      "What dual-use commercial applications could drone defense startups explore to reduce regulatory dependency?",
+      "If you were launching a campus delivery drone service at UCI, how would you manage high upfront hardware costs?"
+    ],
+    "sources": [
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "BYD dominates global EV sales while U.S. tariffs keep cars locked out.",
+      "blurb": "The Chinese automaker sold 4.6 million vehicles in 2025 despite trade barriers."
+    },
+    {
+      "headline": "Singapore charges cloud firm over $161 million Nvidia server transfer.",
+      "blurb": "Megaspeed faces illicit transfer charges after importing billions in U.S. hardware."
+    },
+    {
+      "headline": "AI code tools reduce entry-level developer hiring by 40 percent.",
+      "blurb": "An MIT study shows GitHub Copilot adoption is shrinking tech's junior talent pipeline."
+    },
+    {
+      "headline": "Big Four accounting firms project growth through AI and regional capability centers.",
+      "blurb": "Consulting growth in India outpaced global networks as corporate demand shifts to AI integration."
+    },
+    {
+      "headline": "McKinsey warns banks could lose customer relationships to AI financial agents.",
+      "blurb": "With 57% of users open to third-party agents, banks must redesign their digital interfaces."
+    }
+  ],
+  "emailQuestion": "How can hardware startups build defensible moats when relying heavily on government procurement cycles?"
+}

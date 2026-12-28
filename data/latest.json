@@ -1,65 +1,77 @@
 {
-  "id": "2026-12-27-pm",
-  "slot": "evening",
-  "date": "2026-12-27",
-  "dateLabel": "Sun, Dec 27, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-28T05:56:11.495Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Anthropic's $1.5T IPO, McKinsey cuts internal AI bills, and OC luxury real estate hits new records.",
+  "id": "2026-12-28-am",
+  "slot": "morning",
+  "date": "2026-12-28",
+  "dateLabel": "Mon, Dec 28, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-28T16:13:28.270Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "BYD leads global EV sales, Singapore pursues Nvidia chip case, and AI reshapes entry hiring.",
   "storyCount": 10,
-  "readMinutes": 4,
+  "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 24",
+    "asOf": "11:12 AM ET, Dec 28",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,431",
-        "change": "+0.71%",
-        "direction": "up"
+        "value": "7,391",
+        "change": "−0.54%",
+        "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "25,187",
-        "change": "+0.63%",
-        "direction": "up"
+        "value": "24,948",
+        "change": "−0.95%",
+        "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "50,539",
-        "change": "+0.86%",
-        "direction": "up"
+        "value": "50,431",
+        "change": "−0.21%",
+        "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.03%",
-        "change": "0 bp",
-        "direction": "flat"
+        "value": "5.02%",
+        "change": "−1 bp",
+        "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,621",
-        "change": "−0.72%",
+        "value": "$3,610",
+        "change": "−1.00%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Anthropic Hits Public Markets at $1.5 Trillion as Safety Questions Linger",
-    "body": "Anthropic completed a record-breaking $1.5 trillion initial public offering. At the same time, 43-year-old chief executive Dario Amodei warned that top industry leaders still do not fully understand how artificial intelligence systems operate internally. The company behind Claude faces growing scrutiny over model safety even as public demand pushes valuations to historic highs.",
+    "headline": "BYD Outpaces Tesla Globally While U.S. Tariffs Keep Cars Out",
+    "body": "Chinese automaker BYD sold 4.6 million vehicles worldwide last year, cementing its position as the top EV producer ahead of Tesla. Despite offering models with rapid charging and a base price of $10,000, U.S. tariffs and congressional restrictions keep BYD out of the American market.",
     "sources": [
       {
-        "name": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/us-news/anthropics-record-breaking-1-5-trillion-ipo-puts-ceo-dario-amodeis-warning-on-ai-risks-in-spotlight-101798392076686.html"
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/"
       }
     ],
-    "why": "As you study corporate finance, tracking how markets price software companies will help you evaluate tech equities and understand investor appetite for frontier model labs.",
-    "kicker": "Tech + Public Markets",
+    "why": "Understanding how trade barriers protect domestic firms while foreign competitors scale globally is directly relevant to your international business and market strategy courses.",
+    "kicker": "GLOBAL TRADE + AUTOMOTIVE",
     "figures": [
       {
-        "value": "$1.5T",
-        "label": "IPO valuation"
+        "value": "4.6M",
+        "label": "Vehicles sold worldwide in 2025"
+      },
+      {
+        "value": "$10,000",
+        "label": "Starting price of entry EV model"
+      },
+      {
+        "value": "10x",
+        "label": "Sales growth over five years"
       }
     ]
   },
@@ -69,26 +81,34 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Orange County Coast Posts Record Year in Luxury Real Estate",
-          "body": "Orange County recorded its highest home sale ever this past summer with a $110 million deal in Laguna Beach. The local coastal market logged 138 sales above $10 million in 2026, helped by buyers moving away from Los Angeles County taxes.",
+          "headline": "Trump Calls Federal Reserve the Top Danger to the U.S. Economy",
+          "body": "President Donald Trump labeled the Federal Reserve the country's most dangerous enemy on Truth Social while repeating calls for interest rate cuts.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/27/real-estate/orange-county-luxury-home-market-shatters-records-with-110m-sale-and-138-multimillion-dollar-deals/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
             }
           ],
-          "why": "Understanding local real estate dynamics right down the road from Merage gives you clear insight into high-net-worth capital flows across Southern California."
+          "why": "Central bank independence directly impacts interest rates, corporate borrowing, and asset valuations that you analyze in finance classes."
         },
         {
-          "headline": "Disney Drops Health Coverage for Working Spouses",
-          "body": "Walt Disney Co. will stop providing health coverage to spouses of its 200,000 U.S. workers if those partners can get insured through their own jobs. The media giant is overhauling benefits packages to rein in operating overhead heading into the new year.",
+          "headline": "Singapore Charges Cloud Firm Over $161 Million Nvidia Chip Transfer",
+          "body": "Singapore prosecutors charged Megaspeed International with conspiring to illegally transfer 576 servers containing Nvidia chips worth over $161 million. The firm imported $4.6 billion in Nvidia hardware before being blacklisted by the U.S. government.",
           "sources": [
             {
-              "name": "New York Post",
-              "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/"
+              "name": "Lokmat Times",
+              "url": "https://www.lokmattimes.com/business/singapore-charges-megaspeed-over-alleged-usd-1618-million-nvidia-server-transfer-a001-w01/"
+            },
+            {
+              "name": "NewsBreak",
+              "url": "https://www.newsbreak.com/fox-business-1600402/5094560055834-singapore-charges-megaspeed-with-conspiring-to-illegally-transfer-161m-in-servers-with-nvidia-chips"
+            },
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/megaspeed-granted-until-february-to-process-criminal-charges-14112174.html"
             }
           ],
-          "why": "Corporate cost restructuring often starts with employee benefits, a common area you will analyze during strategy and human capital consulting engagements."
+          "why": "Sanctions enforcement and tech supply chain risks are critical factors when evaluating chip makers and hardware exporters."
         }
       ]
     },
@@ -97,30 +117,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Tougher AI Chip Export Controls Set to Become Law Without Trump",
-          "body": "A federal package restricting exports of advanced computing chips will take effect on Jan. 1 after President Donald Trump said he will not sign the legislation. Congress passed the bill unanimously after investigators recovered Nvidia components from foreign military drones.",
+          "headline": "Study Shows Copilot Adoption Cuts Entry Developer Hiring by 40 Percent",
+          "body": "Research from MIT and Microsoft Research reveals that tech companies using GitHub Copilot reduced hiring for entry-level software engineers by 40 percent. The study suggests AI tools shrink early-career tech pipelines without immediate layoffs.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/opinion/et-editorial/ai-proliferation-like-arms-hard-to-contain/articleshow/137087888.cms"
-            },
-            {
-              "name": "PBS News",
-              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
             }
           ],
-          "why": "Trade regulations directly alter the total addressable market for semiconductor giants, which dictates revenue forecasts you build in valuation projects."
+          "why": "As AI tools take over routine coding and entry tasks, your edge will come from higher-level strategy, problem-solving, and project management."
         },
         {
-          "headline": "S&P Cuts Nvidia Credit Rating to AA- on Regulatory Scrutiny",
-          "body": "S&P Global Ratings downgraded Nvidia's long-term issuer credit rating by one notch to AA- with a negative outlook on Dec. 22. The rating agency pointed to ongoing inquiries into possible export violations and tightening government oversight.",
+          "headline": "Vim Security Flaw Allows Unwanted Code Execution",
+          "body": "Security researchers warned of a vulnerability in terminal Vim on Unix-like systems. Opening a crafted text file with modelines enabled allows attackers to execute operating system commands.",
           "sources": [
             {
-              "name": "Natural News",
-              "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
             }
           ],
-          "why": "Credit downgrades raise a company's borrowing costs and show how geopolitical risk can hit even the most profitable tech balance sheets."
+          "why": "Identifying security risks in legacy software tools helps you evaluate software risk when consulting for enterprise clients."
         }
       ]
     },
@@ -129,26 +145,30 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey CFO Calls Top AI Users to Curtail Firm Costs",
-          "body": "McKinsey finance chief Yuval Atsmon and tech leader Kate Smaje have begun contacting the top 1% of the firm's AI users to request they dial back usage. The management consultancy saw its internal spending on AI models multiply sixfold through September.",
-          "sources": [
-            {
-              "name": "TNW",
-              "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
-            }
-          ],
-          "why": "Even elite consultancies have to manage unit economics on software tools, so learning how to use AI efficiently will make you a smarter analyst."
-        },
-        {
-          "headline": "McKinsey Warns AI Adoption Fails Without Workflow Redesign",
-          "body": "A new McKinsey report warns that companies merely handing out AI tools without restructuring teams and daily processes will fail to see real productivity gains in 2027. The authors expect the gap between operational leaders and laggards to widen quickly.",
+          "headline": "Big Four Consultancies Forecast Growth Driven by AI and India Expansion",
+          "body": "Deloitte, PwC, KPMG, and EY reported that their Indian practices outpaced global network growth in FY26. Growth was driven by global capability centers, AI services, and an upcoming audit rotation cycle.",
           "sources": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-ride-indias-growth-wave-as-ai-disruption-global-integration-and-audit-rotation-set-up-a-pivotal-2027/articleshow/137089252.cms"
             }
           ],
-          "why": "This is standard consulting playbook material: clients pay advisory teams to fix human workflows and organizational charts, not just buy software licenses."
+          "why": "Consulting firms are expanding regional technology hubs, signaling where future internships and client mandates will be concentrated."
+        },
+        {
+          "headline": "McKinsey Warns Banks Face Threat From Independent AI Agents",
+          "body": "A McKinsey report highlights that 57 percent of retail banking clients are willing to use third-party AI financial agents. The firm warns banks must convert mobile apps into conversational interfaces to keep direct customer relationships.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
+            },
+            {
+              "name": "The Hindu Business Line",
+              "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
+            }
+          ],
+          "why": "Digital transformation projects at major institutions focus heavily on preventing third-party tech platforms from taking over client relationships."
         }
       ]
     },
@@ -157,12 +177,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Rafael Nadal to Partner Rafael Jodar in Las Vegas Exhibition",
-          "body": "Twenty-two-time Grand Slam champion Rafael Nadal will team up with Spanish newcomer Rafael Jodar at The MGM Slam exhibition in Las Vegas. The duo will take on American number one Ben Shelton in the February showcase.",
+          "headline": "Elena Rybakina Works to Rebuild Fitness After US Open Victory",
+          "body": "Elena Rybakina revealed she lost significant muscle mass and physical fitness following her US Open title win, prompting a focused strength training program ahead of the 2027 season.",
           "sources": [
             {
-              "name": "Yardbarker",
-              "url": "https://www.yardbarker.com/soccer/articles/no_carlos_alcaraz_this_time_rafael_nadal_joins_forces_with_another_spanish_sensation_in_las_vegas/s1_17460_44764185"
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/elena-rybakina-reveals-shock-physical-decline-after-us-open-win-lost-a-lot-of-muscle-mass-article-156730082"
             }
           ]
         }
@@ -170,22 +190,26 @@
     }
   ],
   "term": {
-    "name": "Credit Rating Downgrade",
-    "definition": "A credit rating downgrade occurs when an independent agency, such as S&P Global, lowers its formal assessment of a borrower's ability to repay debt. A lower rating signals higher default risk and typically forces a company to pay higher interest rates when issuing new bonds. S&P recently cut Nvidia from AA to AA- after export control reviews created new operating risks.",
+    "name": "Disintermediation",
+    "definition": "The process of removing an intermediary or middleman from a transaction or customer relationship. In financial technology, disintermediation occurs when independent AI platforms interact directly with consumers, bypassing traditional bank apps and services.",
     "sources": [
       {
-        "name": "Natural News",
-        "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
+      },
+      {
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
       }
     ]
   },
   "serve": {
-    "headline": "Raphe mPhibr becomes India's first defence-tech unicorn",
-    "body": "Raphe mPhibr reached a billion-dollar valuation in 2026 on the back of rising military demand and domestic drone procurement contracts. The hardware company designs and manufactures unmanned aerial systems to supply national defense needs.",
+    "headline": "Raphe mPhibr becomes India's first defense-tech unicorn",
+    "body": "Indian defense startup Raphe mPhibr reached unicorn status in 2026 amid rising military demand and drone procurement. The sector saw increased momentum as startups capitalized on government contracts and military modernization.",
     "questions": [
-      "What campus resources at UCI could help an engineering team prototype commercial drones?",
-      "How should a founder weigh high-margin defense contracts against slower enterprise software cycles?",
-      "What regulatory hurdles would a student hardware startup face when selling to public agencies?"
+      "How can hardware startups build defensible moats when relying heavily on government procurement cycles?",
+      "What dual-use commercial applications could drone defense startups explore to reduce regulatory dependency?",
+      "If you were launching a campus delivery drone service at UCI, how would you manage high upfront hardware costs?"
     ],
     "sources": [
       {
@@ -196,25 +220,25 @@
   },
   "emailItems": [
     {
-      "headline": "Anthropic debuts at a $1.5 trillion valuation as leadership flags internal safety risks.",
-      "blurb": "CEO Dario Amodei noted that researchers still do not fully grasp how deep models operate."
+      "headline": "BYD dominates global EV sales while U.S. tariffs keep cars locked out.",
+      "blurb": "The Chinese automaker sold 4.6 million vehicles in 2025 despite trade barriers."
     },
     {
-      "headline": "McKinsey's CFO is phoning junior staff to rein in soaring internal AI bills.",
-      "blurb": "The firm saw its model expenses jump sixfold before leaders intervened with heavy users."
+      "headline": "Singapore charges cloud firm over $161 million Nvidia server transfer.",
+      "blurb": "Megaspeed faces illicit transfer charges after importing billions in U.S. hardware."
     },
     {
-      "headline": "Orange County coastal real estate broke records with 138 sales topping $10 million.",
-      "blurb": "Laguna Beach posted the region's largest transaction ever at $110 million."
+      "headline": "AI code tools reduce entry-level developer hiring by 40 percent.",
+      "blurb": "An MIT study shows GitHub Copilot adoption is shrinking tech's junior talent pipeline."
     },
     {
-      "headline": "New export control restrictions on advanced AI chips will take effect on New Year's Day.",
-      "blurb": "The package becomes law without the president's signature following unanimous votes in Congress."
+      "headline": "Big Four accounting firms project growth through AI and regional capability centers.",
+      "blurb": "Consulting growth in India outpaced global networks as corporate demand shifts to AI integration."
     },
     {
-      "headline": "Rafael Nadal is scheduled to play an exhibition in Las Vegas alongside Rafael Jodar.",
-      "blurb": "The Spanish pair will face off against top-ranked American Ben Shelton."
+      "headline": "McKinsey warns banks could lose customer relationships to AI financial agents.",
+      "blurb": "With 57% of users open to third-party agents, banks must redesign their digital interfaces."
     }
   ],
-  "emailQuestion": "What campus resources at UCI could help an engineering team prototype commercial drones?"
+  "emailQuestion": "How can hardware startups build defensible moats when relying heavily on government procurement cycles?"
 }
