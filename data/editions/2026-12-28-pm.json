@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-28-pm",
+  "slot": "evening",
+  "date": "2026-12-28",
+  "dateLabel": "Mon, Dec 28, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-29T08:02:59.116Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Wall Street dips on chip curbs and a US strike on Cuba, while AI safety faces legal scrutiny.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 28",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,419",
+        "change": "−0.16%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,091",
+        "change": "−0.38%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,482",
+        "change": "−0.11%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.04%",
+        "change": "+1 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,630",
+        "change": "+0.76%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Wall Street Dips on Chip Curbs and U.S. Strikes on Cuba",
+    "body": "U.S. stocks pulled back as new legislation restricting microchip sales to China weighed on the tech sector. At the same time, U.S. military strikes on Cuba's drone and missile programs heightened geopolitical uncertainties and rattled investor risk appetite.",
+    "sources": [
+      {
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com/article/international/4026402-us-stocks-wall-street-dips-as-china-chip-curbs-cuba-attack-dampen-risk-appetite"
+      },
+      {
+        "name": "News18",
+        "url": "https://www.news18.com/agency-feeds/us-stocks-fall-following-american-strikes-on-cuba-pullback-in-big-tech-stocks-10486850.html"
+      }
+    ],
+    "why": "As an investor and finance student, you need to watch how quickly geopolitical events and sudden regulatory crackdowns on chips can ripple through major indexes and tech valuations.",
+    "kicker": "Markets and Geopolitics",
+    "figures": [
+      {
+        "value": "-0.16%",
+        "label": "S&P 500 drop"
+      },
+      {
+        "value": "-0.38%",
+        "label": "Nasdaq drop"
+      },
+      {
+        "value": "5.04%",
+        "label": "10-year Treasury yield"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "AMC Records Holiday Revenue Highs",
+          "body": "AMC Theatres reported new all-time domestic and global revenue records across Christmas Eve, Christmas Day, and the day after Christmas, drawing over 6.2 million admissions during the holiday frame.",
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/"
+            }
+          ],
+          "why": "It is a solid consumer demand data point for entertainment and retail stocks, showing that experiential spending remains resilient during key holiday windows."
+        },
+        {
+          "headline": "Betting Activity Surges Before Cuba Strikes",
+          "body": "Scores of newly created accounts on Polymarket made well-timed and lucrative bets ahead of the U.S. military strikes on Cuba, with one account created less than two hours before the attack.",
+          "sources": [
+            {
+              "name": "HuffPost",
+              "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00"
+            }
+          ],
+          "why": "This is a wild case study in prediction markets, insider information, and decentralized betting platforms that you will likely discuss in your finance classes."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Researchers File Declarations Highlighting AI Safety Conflicts",
+          "body": "Seven former researchers filed declarations alleging that major AI companies weakened safeguards, ignored internal safety concerns, and rushed deployments. Meanwhile, four states sued to require strict reviews before new AI models are developed or released.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/articleshow/137121298.cms"
+            }
+          ],
+          "why": "If you want to start or invest in AI companies, regulatory hurdles and internal safety disputes will be major operational risks you have to navigate."
+        },
+        {
+          "headline": "Users Spot Device Checks in Claude Desktop",
+          "body": "Developers uncovered software inside Anthropic's Claude Desktop app capable of counting keystrokes, checking antivirus programs, and looking up administrator names. Anthropic called the feature a test and switched it off.",
+          "sources": [
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+            }
+          ],
+          "why": "Data privacy and user trust are massive liabilities for software startups. One hidden feature or invasive telemetry test can trigger a severe public backlash."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Warns of AI Productivity Gaps",
+          "body": "McKinsey reported that simply deploying AI tools is proving insufficient to deliver meaningful productivity gains, warning that companies must redesign workflows and workforce structures around artificial intelligence.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+            }
+          ],
+          "why": "For your future consulting interviews, remember that clients are struggling to turn basic software adoption into actual bottom-line efficiency."
+        },
+        {
+          "headline": "India's Deeptech Funding Hits $3.1 Billion",
+          "body": "India's deeptech startups raised a record $3.1 billion in 2026, marking a 38 percent year-on-year growth. Robotics and industrial automation are expected to drive the next wave of investment as physical AI gains traction.",
+          "sources": [
+            {
+              "name": "Lokmat Times",
+              "url": "https://www.lokmattimes.com/technology/indias-deeptech-funding-reaches-31-billion-in-2026-physical-ai-set-to-drive-future-growth-a001-w02/"
+            }
+          ],
+          "why": "This highlights expanding venture capital opportunities outside of standard software, especially in hardware-heavy emerging markets."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Zheng Qinwen Prioritizes Health for 2027 Season",
+          "body": "China's tennis star Zheng Qinwen stated that staying healthy is her absolute top priority as she prepares for her season debut at the Brisbane International ahead of the Australian Open.",
+          "sources": [
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/sports/qinwen-zheng-says-priority-for-new-season-is-health/story"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Prediction Market",
+    "definition": "A speculative market where participants buy and trade contracts based on the outcome of future events, such as elections or geopolitical conflicts. Prices reflect the collective probability assigned by users to a specific event happening, much like what was seen with recent bets placed ahead of the Cuba strikes.",
+    "sources": [
+      {
+        "name": "HuffPost",
+        "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "UNMANND Raised $5M in Seed Funding to Deploy FURY Interceptor",
+    "body": "Bengaluru-based defense tech startup UNMANND raised $5 million in a seed funding round led by Accel and Speciale Invest. The company builds autonomous counter-drone interceptors and plans to use the capital to move its FURY aerial system from proof of concept to customer deployment.",
+    "questions": [
+      "How would you price and pitch a hardware-heavy defense tech product to risk-averse government buyers?",
+      "What are the main margin and supply chain hurdles when scaling an autonomous hardware startup from prototype to deployment?",
+      "How does taking early venture capital from institutional firms like Accel change a founder's control over product direction?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
+      },
+      {
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Wall Street Dips on Chip Curbs and U.S. Strikes on Cuba",
+      "blurb": "New microchip restrictions and military strikes weighed on major indexes."
+    },
+    {
+      "headline": "AMC Records Holiday Revenue Highs",
+      "blurb": "The theater chain reported all-time holiday revenue records over Christmas weekend."
+    },
+    {
+      "headline": "Betting Activity Surges Before Cuba Strikes",
+      "blurb": "Newly created prediction market accounts placed well-timed bets ahead of the military attack."
+    },
+    {
+      "headline": "Researchers File Declarations Highlighting AI Safety Conflicts",
+      "blurb": "Former researchers alleged internal safety safeguards were weakened at major AI labs."
+    },
+    {
+      "headline": "Users Spot Device Checks in Claude Desktop",
+      "blurb": "Anthropic turned off a testing feature that monitored keystrokes and antivirus status."
+    }
+  ],
+  "emailQuestion": "How would you price and pitch a hardware-heavy defense tech product to risk-averse government buyers?"
+}

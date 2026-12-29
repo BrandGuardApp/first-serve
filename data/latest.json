@@ -1,77 +1,77 @@
 {
-  "id": "2026-12-28-am",
-  "slot": "morning",
+  "id": "2026-12-28-pm",
+  "slot": "evening",
   "date": "2026-12-28",
   "dateLabel": "Mon, Dec 28, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-28T16:13:28.270Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "BYD leads global EV sales, Singapore pursues Nvidia chip case, and AI reshapes entry hiring.",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-29T08:02:59.116Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Wall Street dips on chip curbs and a US strike on Cuba, while AI safety faces legal scrutiny.",
   "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "11:12 AM ET, Dec 28",
+    "asOf": "Close, Dec 28",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,391",
-        "change": "−0.54%",
+        "value": "7,419",
+        "change": "−0.16%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "24,948",
-        "change": "−0.95%",
+        "value": "25,091",
+        "change": "−0.38%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "50,431",
-        "change": "−0.21%",
+        "value": "50,482",
+        "change": "−0.11%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.02%",
-        "change": "−1 bp",
-        "direction": "down"
+        "value": "5.04%",
+        "change": "+1 bp",
+        "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,610",
-        "change": "−1.00%",
-        "direction": "down"
+        "value": "$3,630",
+        "change": "+0.76%",
+        "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "BYD Outpaces Tesla Globally While U.S. Tariffs Keep Cars Out",
-    "body": "Chinese automaker BYD sold 4.6 million vehicles worldwide last year, cementing its position as the top EV producer ahead of Tesla. Despite offering models with rapid charging and a base price of $10,000, U.S. tariffs and congressional restrictions keep BYD out of the American market.",
+    "headline": "Wall Street Dips on Chip Curbs and U.S. Strikes on Cuba",
+    "body": "U.S. stocks pulled back as new legislation restricting microchip sales to China weighed on the tech sector. At the same time, U.S. military strikes on Cuba's drone and missile programs heightened geopolitical uncertainties and rattled investor risk appetite.",
     "sources": [
       {
-        "name": "CBS News",
-        "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/"
+        "name": "Devdiscourse",
+        "url": "https://www.devdiscourse.com/article/international/4026402-us-stocks-wall-street-dips-as-china-chip-curbs-cuba-attack-dampen-risk-appetite"
       },
       {
-        "name": "CBS News",
-        "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/"
+        "name": "News18",
+        "url": "https://www.news18.com/agency-feeds/us-stocks-fall-following-american-strikes-on-cuba-pullback-in-big-tech-stocks-10486850.html"
       }
     ],
-    "why": "Understanding how trade barriers protect domestic firms while foreign competitors scale globally is directly relevant to your international business and market strategy courses.",
-    "kicker": "GLOBAL TRADE + AUTOMOTIVE",
+    "why": "As an investor and finance student, you need to watch how quickly geopolitical events and sudden regulatory crackdowns on chips can ripple through major indexes and tech valuations.",
+    "kicker": "Markets and Geopolitics",
     "figures": [
       {
-        "value": "4.6M",
-        "label": "Vehicles sold worldwide in 2025"
+        "value": "-0.16%",
+        "label": "S&P 500 drop"
       },
       {
-        "value": "$10,000",
-        "label": "Starting price of entry EV model"
+        "value": "-0.38%",
+        "label": "Nasdaq drop"
       },
       {
-        "value": "10x",
-        "label": "Sales growth over five years"
+        "value": "5.04%",
+        "label": "10-year Treasury yield"
       }
     ]
   },
@@ -81,34 +81,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Trump Calls Federal Reserve the Top Danger to the U.S. Economy",
-          "body": "President Donald Trump labeled the Federal Reserve the country's most dangerous enemy on Truth Social while repeating calls for interest rate cuts.",
+          "headline": "AMC Records Holiday Revenue Highs",
+          "body": "AMC Theatres reported new all-time domestic and global revenue records across Christmas Eve, Christmas Day, and the day after Christmas, drawing over 6.2 million admissions during the holiday frame.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/"
             }
           ],
-          "why": "Central bank independence directly impacts interest rates, corporate borrowing, and asset valuations that you analyze in finance classes."
+          "why": "It is a solid consumer demand data point for entertainment and retail stocks, showing that experiential spending remains resilient during key holiday windows."
         },
         {
-          "headline": "Singapore Charges Cloud Firm Over $161 Million Nvidia Chip Transfer",
-          "body": "Singapore prosecutors charged Megaspeed International with conspiring to illegally transfer 576 servers containing Nvidia chips worth over $161 million. The firm imported $4.6 billion in Nvidia hardware before being blacklisted by the U.S. government.",
+          "headline": "Betting Activity Surges Before Cuba Strikes",
+          "body": "Scores of newly created accounts on Polymarket made well-timed and lucrative bets ahead of the U.S. military strikes on Cuba, with one account created less than two hours before the attack.",
           "sources": [
             {
-              "name": "Lokmat Times",
-              "url": "https://www.lokmattimes.com/business/singapore-charges-megaspeed-over-alleged-usd-1618-million-nvidia-server-transfer-a001-w01/"
-            },
-            {
-              "name": "NewsBreak",
-              "url": "https://www.newsbreak.com/fox-business-1600402/5094560055834-singapore-charges-megaspeed-with-conspiring-to-illegally-transfer-161m-in-servers-with-nvidia-chips"
-            },
-            {
-              "name": "Moneycontrol",
-              "url": "https://www.moneycontrol.com/news/business/megaspeed-granted-until-february-to-process-criminal-charges-14112174.html"
+              "name": "HuffPost",
+              "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00"
             }
           ],
-          "why": "Sanctions enforcement and tech supply chain risks are critical factors when evaluating chip makers and hardware exporters."
+          "why": "This is a wild case study in prediction markets, insider information, and decentralized betting platforms that you will likely discuss in your finance classes."
         }
       ]
     },
@@ -117,26 +109,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Study Shows Copilot Adoption Cuts Entry Developer Hiring by 40 Percent",
-          "body": "Research from MIT and Microsoft Research reveals that tech companies using GitHub Copilot reduced hiring for entry-level software engineers by 40 percent. The study suggests AI tools shrink early-career tech pipelines without immediate layoffs.",
+          "headline": "Researchers File Declarations Highlighting AI Safety Conflicts",
+          "body": "Seven former researchers filed declarations alleging that major AI companies weakened safeguards, ignored internal safety concerns, and rushed deployments. Meanwhile, four states sued to require strict reviews before new AI models are developed or released.",
           "sources": [
             {
-              "name": "India Today",
-              "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/articleshow/137121298.cms"
             }
           ],
-          "why": "As AI tools take over routine coding and entry tasks, your edge will come from higher-level strategy, problem-solving, and project management."
+          "why": "If you want to start or invest in AI companies, regulatory hurdles and internal safety disputes will be major operational risks you have to navigate."
         },
         {
-          "headline": "Vim Security Flaw Allows Unwanted Code Execution",
-          "body": "Security researchers warned of a vulnerability in terminal Vim on Unix-like systems. Opening a crafted text file with modelines enabled allows attackers to execute operating system commands.",
+          "headline": "Users Spot Device Checks in Claude Desktop",
+          "body": "Developers uncovered software inside Anthropic's Claude Desktop app capable of counting keystrokes, checking antivirus programs, and looking up administrator names. Anthropic called the feature a test and switched it off.",
           "sources": [
             {
-              "name": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+              "name": "Decrypt",
+              "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
             }
           ],
-          "why": "Identifying security risks in legacy software tools helps you evaluate software risk when consulting for enterprise clients."
+          "why": "Data privacy and user trust are massive liabilities for software startups. One hidden feature or invasive telemetry test can trigger a severe public backlash."
         }
       ]
     },
@@ -145,30 +137,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "Big Four Consultancies Forecast Growth Driven by AI and India Expansion",
-          "body": "Deloitte, PwC, KPMG, and EY reported that their Indian practices outpaced global network growth in FY26. Growth was driven by global capability centers, AI services, and an upcoming audit rotation cycle.",
+          "headline": "McKinsey Warns of AI Productivity Gaps",
+          "body": "McKinsey reported that simply deploying AI tools is proving insufficient to deliver meaningful productivity gains, warning that companies must redesign workflows and workforce structures around artificial intelligence.",
           "sources": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-ride-indias-growth-wave-as-ai-disruption-global-integration-and-audit-rotation-set-up-a-pivotal-2027/articleshow/137089252.cms"
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
             }
           ],
-          "why": "Consulting firms are expanding regional technology hubs, signaling where future internships and client mandates will be concentrated."
+          "why": "For your future consulting interviews, remember that clients are struggling to turn basic software adoption into actual bottom-line efficiency."
         },
         {
-          "headline": "McKinsey Warns Banks Face Threat From Independent AI Agents",
-          "body": "A McKinsey report highlights that 57 percent of retail banking clients are willing to use third-party AI financial agents. The firm warns banks must convert mobile apps into conversational interfaces to keep direct customer relationships.",
+          "headline": "India's Deeptech Funding Hits $3.1 Billion",
+          "body": "India's deeptech startups raised a record $3.1 billion in 2026, marking a 38 percent year-on-year growth. Robotics and industrial automation are expected to drive the next wave of investment as physical AI gains traction.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
-            },
-            {
-              "name": "The Hindu Business Line",
-              "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
+              "name": "Lokmat Times",
+              "url": "https://www.lokmattimes.com/technology/indias-deeptech-funding-reaches-31-billion-in-2026-physical-ai-set-to-drive-future-growth-a001-w02/"
             }
           ],
-          "why": "Digital transformation projects at major institutions focus heavily on preventing third-party tech platforms from taking over client relationships."
+          "why": "This highlights expanding venture capital opportunities outside of standard software, especially in hardware-heavy emerging markets."
         }
       ]
     },
@@ -177,12 +165,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Elena Rybakina Works to Rebuild Fitness After US Open Victory",
-          "body": "Elena Rybakina revealed she lost significant muscle mass and physical fitness following her US Open title win, prompting a focused strength training program ahead of the 2027 season.",
+          "headline": "Zheng Qinwen Prioritizes Health for 2027 Season",
+          "body": "China's tennis star Zheng Qinwen stated that staying healthy is her absolute top priority as she prepares for her season debut at the Brisbane International ahead of the Australian Open.",
           "sources": [
             {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/sports/tennis/elena-rybakina-reveals-shock-physical-decline-after-us-open-win-lost-a-lot-of-muscle-mass-article-156730082"
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/sports/qinwen-zheng-says-priority-for-new-season-is-health/story"
             }
           ]
         }
@@ -190,55 +178,55 @@
     }
   ],
   "term": {
-    "name": "Disintermediation",
-    "definition": "The process of removing an intermediary or middleman from a transaction or customer relationship. In financial technology, disintermediation occurs when independent AI platforms interact directly with consumers, bypassing traditional bank apps and services.",
+    "name": "Prediction Market",
+    "definition": "A speculative market where participants buy and trade contracts based on the outcome of future events, such as elections or geopolitical conflicts. Prices reflect the collective probability assigned by users to a specific event happening, much like what was seen with recent bets placed ahead of the Cuba strikes.",
     "sources": [
       {
-        "name": "NewsBytes",
-        "url": "https://www.newsbytesapp.com/news/business/banks-must-adopt-conversational-ai-to-stay-relevant-mckinsey-report/story"
-      },
-      {
-        "name": "The Hindu Business Line",
-        "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece"
+        "name": "HuffPost",
+        "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00"
       }
     ]
   },
   "serve": {
-    "headline": "Raphe mPhibr becomes India's first defense-tech unicorn",
-    "body": "Indian defense startup Raphe mPhibr reached unicorn status in 2026 amid rising military demand and drone procurement. The sector saw increased momentum as startups capitalized on government contracts and military modernization.",
+    "headline": "UNMANND Raised $5M in Seed Funding to Deploy FURY Interceptor",
+    "body": "Bengaluru-based defense tech startup UNMANND raised $5 million in a seed funding round led by Accel and Speciale Invest. The company builds autonomous counter-drone interceptors and plans to use the capital to move its FURY aerial system from proof of concept to customer deployment.",
     "questions": [
-      "How can hardware startups build defensible moats when relying heavily on government procurement cycles?",
-      "What dual-use commercial applications could drone defense startups explore to reduce regulatory dependency?",
-      "If you were launching a campus delivery drone service at UCI, how would you manage high upfront hardware costs?"
+      "How would you price and pitch a hardware-heavy defense tech product to risk-averse government buyers?",
+      "What are the main margin and supply chain hurdles when scaling an autonomous hardware startup from prototype to deployment?",
+      "How does taking early venture capital from institutional firms like Accel change a founder's control over product direction?"
     ],
     "sources": [
       {
-        "name": "The Economic Times",
-        "url": "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
+      },
+      {
+        "name": "The Hindu Business Line",
+        "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "BYD dominates global EV sales while U.S. tariffs keep cars locked out.",
-      "blurb": "The Chinese automaker sold 4.6 million vehicles in 2025 despite trade barriers."
+      "headline": "Wall Street Dips on Chip Curbs and U.S. Strikes on Cuba",
+      "blurb": "New microchip restrictions and military strikes weighed on major indexes."
     },
     {
-      "headline": "Singapore charges cloud firm over $161 million Nvidia server transfer.",
-      "blurb": "Megaspeed faces illicit transfer charges after importing billions in U.S. hardware."
+      "headline": "AMC Records Holiday Revenue Highs",
+      "blurb": "The theater chain reported all-time holiday revenue records over Christmas weekend."
     },
     {
-      "headline": "AI code tools reduce entry-level developer hiring by 40 percent.",
-      "blurb": "An MIT study shows GitHub Copilot adoption is shrinking tech's junior talent pipeline."
+      "headline": "Betting Activity Surges Before Cuba Strikes",
+      "blurb": "Newly created prediction market accounts placed well-timed bets ahead of the military attack."
     },
     {
-      "headline": "Big Four accounting firms project growth through AI and regional capability centers.",
-      "blurb": "Consulting growth in India outpaced global networks as corporate demand shifts to AI integration."
+      "headline": "Researchers File Declarations Highlighting AI Safety Conflicts",
+      "blurb": "Former researchers alleged internal safety safeguards were weakened at major AI labs."
     },
     {
-      "headline": "McKinsey warns banks could lose customer relationships to AI financial agents.",
-      "blurb": "With 57% of users open to third-party agents, banks must redesign their digital interfaces."
+      "headline": "Users Spot Device Checks in Claude Desktop",
+      "blurb": "Anthropic turned off a testing feature that monitored keystrokes and antivirus status."
     }
   ],
-  "emailQuestion": "How can hardware startups build defensible moats when relying heavily on government procurement cycles?"
+  "emailQuestion": "How would you price and pitch a hardware-heavy defense tech product to risk-averse government buyers?"
 }
