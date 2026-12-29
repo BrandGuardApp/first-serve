@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-29-am",
+  "slot": "morning",
+  "date": "2026-12-29",
+  "dateLabel": "Tue, Dec 29, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-29T16:24:26.076Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Anthropic takes on Nvidia, defense tech raises $5M, and India schedules 18 tennis events.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "11:23 AM ET, Dec 29",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,397",
+        "change": "−0.29%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,027",
+        "change": "−0.25%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "50,414",
+        "change": "−0.14%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.06%",
+        "change": "+2 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,575",
+        "change": "−0.79%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Anthropic Breakthrough Threatens Nvidia's Dominance",
+    "body": "A new technical breakthrough from Anthropic suggests artificial intelligence could undermine the specialized chip advantage that built Nvidia's multi-trillion-dollar valuation. At the same time, Elon Musk noted that SpaceX could train a massive AI model using 220,000 Nvidia chips, highlighting the sheer scale of current demand.",
+    "sources": [
+      {
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/"
+      }
+    ],
+    "why": "As someone interested in tech investing, you need to watch how software-level AI breakthroughs might disrupt hardware moats. If algorithms reduce reliance on specialized silicon, chip valuations could shift fast.",
+    "kicker": "Tech & AI",
+    "figures": []
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Global Markets React to US Strikes on Cuba and Tech Selling",
+          "body": "Asian shares advanced despite Wall Street tech losses following U.S. strikes on Cuba's drone and missile program. Meanwhile, oil prices rose over 1 percent and Japan's Nikkei gained nearly 1 percent as tech stocks rallied.",
+          "sources": [
+            {
+              "name": "WDIV ClickOnDetroit",
+              "url": "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+            }
+          ],
+          "why": "Understanding how geopolitical events move international markets helps build your foundational macro intuition for finance classes."
+        },
+        {
+          "headline": "Federal Reserve Draws Heavy Criticism From Trump Over Interest Rates",
+          "body": "President Trump labeled the Federal Reserve the most dangerous enemy of the United States, renewing calls for aggressive interest rate cuts just weeks after a rate hike.",
+          "sources": [
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
+            }
+          ],
+          "why": "Interest rate policy dictates cost of capital for startups and valuation multiples for equity investments. Keep track of how political pressure impacts central bank independence."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "UK Financial Watchdog Warns Consumers Against Sharing Bank Details With AI Agents",
+          "body": "Britain's financial watchdog warned consumers against sharing banking passwords or login details with autonomous AI agents. The warning comes as personal AI tools like ChatGPT Dots and Meta's Muse grow rapidly in popularity.",
+          "sources": [
+            {
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/technology/tech-news-technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11025029/"
+            }
+          ],
+          "why": "Consumer trust and cybersecurity limits are major roadblocks for autonomous AI product adoption. Think about these guardrails when evaluating B2C software startups."
+        },
+        {
+          "headline": "Anthropic Removes Hidden Device-Tracking Test From Claude Desktop App",
+          "body": "Anthropic removed a hidden module from its Claude Desktop app following spyware allegations after users discovered it collected extensive device information during a test. An Anthropic engineer explained that the company was running a test.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/technology-science/is-claude-spying-on-you-anthropic-engineer-admits-secret-device-tracking-test-article-156735778"
+            }
+          ],
+          "why": "Data privacy overreach is a massive risk for AI application developers. It can destroy user trust and invite heavy regulatory penalties overnight."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey Reports AI Productivity Gaps as Companies Struggle With Workflow Redesign",
+          "body": "McKinsey warned that deploying AI tools is proving insufficient to deliver meaningful productivity gains. Companies that fail to redesign their workflows and workforce structures risk falling behind in 2027.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+            }
+          ],
+          "why": "When you enter consulting or corporate strategy, your value won't just be knowing how to use AI tools, but knowing how to redesign messy business processes around them."
+        },
+        {
+          "headline": "Accenture Withdraws 80 Job Offers Following AI Cheating During Campus Recruitment",
+          "body": "Accenture withdrew around eighty job selections at premier institutions following suspected student malpractice using artificial intelligence tools during campus recruitment assessments.",
+          "sources": [
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/education/beyond-grades-need-for-an-ethical-compass-4270520"
+            }
+          ],
+          "why": "Using generative AI shortcuts in professional evaluations carries massive career risks. Maintain strict integrity as you prep for your own internship interviews."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "India to Host 18 International Tennis Tournaments in Q1 2027",
+          "body": "India's 2027 tennis calendar will feature 18 international professional tournaments in the first quarter. The schedule includes four ATP Challenger events and a WTA 125 competition with $950,000 in total prize money.",
+          "sources": [
+            {
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/india-to-host-18-international-tennis-tournaments-in-q1-2027-four-atp-challengers-on-calendar-article-156733909"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Seed Funding",
+    "definition": "Seed funding is the very first official round of equity financing a startup raises, usually used to prove out a concept and build an initial product. In today's news, Bengaluru defense tech startup UNMANND secured seed capital to take its aerial interceptor from proof of concept to deployment.",
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "UNMANND raised $5 million in seed funding to deploy autonomous interceptors",
+    "body": "Bengaluru-based defense tech startup UNMANND secured a $5 million seed round led by Accel and Speciale Invest. The fresh capital will help transition its FURY aerial interceptor system from a proof of concept to active customer deployment.",
+    "questions": [
+      "How does a defense tech startup pitch hardware deployment to risk-averse institutional venture capitalists?",
+      "What customer acquisition challenges do early-stage defense startups face compared to standard SaaS companies?",
+      "If you were evaluating UNMANND for an investment portfolio, what unit economics would you check first?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Anthropic Breakthrough Threatens Nvidia's Dominance",
+      "blurb": "A new technical breakthrough suggests AI could undermine specialized semiconductor moats."
+    },
+    {
+      "headline": "Global Markets React to US Strikes on Cuba",
+      "blurb": "Asian shares advanced despite Wall Street tech losses following military action."
+    },
+    {
+      "headline": "UK Watchdog Warns Against Sharing Bank Details With AI Agents",
+      "blurb": "Regulators urge caution as autonomous financial AI tools grow in popularity."
+    },
+    {
+      "headline": "McKinsey Highlights AI Productivity Gaps",
+      "blurb": "Firms must redesign underlying workflows rather than just deploying software tools."
+    },
+    {
+      "headline": "UNMANND Raises $5M Seed Funding",
+      "blurb": "The defense tech startup secured backing from Accel to deploy autonomous interceptors."
+    }
+  ],
+  "emailQuestion": "How does a defense tech startup pitch hardware deployment to risk-averse institutional venture capitalists?"
+}

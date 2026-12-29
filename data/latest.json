@@ -1,79 +1,62 @@
 {
-  "id": "2026-12-28-pm",
-  "slot": "evening",
-  "date": "2026-12-28",
-  "dateLabel": "Mon, Dec 28, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-29T08:02:59.116Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Wall Street dips on chip curbs and a US strike on Cuba, while AI safety faces legal scrutiny.",
+  "id": "2026-12-29-am",
+  "slot": "morning",
+  "date": "2026-12-29",
+  "dateLabel": "Tue, Dec 29, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-29T16:24:26.076Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Anthropic takes on Nvidia, defense tech raises $5M, and India schedules 18 tennis events.",
   "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 28",
+    "asOf": "11:23 AM ET, Dec 29",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,419",
-        "change": "−0.16%",
+        "value": "7,397",
+        "change": "−0.29%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "25,091",
-        "change": "−0.38%",
+        "value": "25,027",
+        "change": "−0.25%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "50,482",
-        "change": "−0.11%",
+        "value": "50,414",
+        "change": "−0.14%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.04%",
-        "change": "+1 bp",
+        "value": "5.06%",
+        "change": "+2 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,630",
-        "change": "+0.76%",
-        "direction": "up"
+        "value": "$3,575",
+        "change": "−0.79%",
+        "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Wall Street Dips on Chip Curbs and U.S. Strikes on Cuba",
-    "body": "U.S. stocks pulled back as new legislation restricting microchip sales to China weighed on the tech sector. At the same time, U.S. military strikes on Cuba's drone and missile programs heightened geopolitical uncertainties and rattled investor risk appetite.",
+    "headline": "Anthropic Breakthrough Threatens Nvidia's Dominance",
+    "body": "A new technical breakthrough from Anthropic suggests artificial intelligence could undermine the specialized chip advantage that built Nvidia's multi-trillion-dollar valuation. At the same time, Elon Musk noted that SpaceX could train a massive AI model using 220,000 Nvidia chips, highlighting the sheer scale of current demand.",
     "sources": [
       {
-        "name": "Devdiscourse",
-        "url": "https://www.devdiscourse.com/article/international/4026402-us-stocks-wall-street-dips-as-china-chip-curbs-cuba-attack-dampen-risk-appetite"
-      },
-      {
-        "name": "News18",
-        "url": "https://www.news18.com/agency-feeds/us-stocks-fall-following-american-strikes-on-cuba-pullback-in-big-tech-stocks-10486850.html"
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/"
       }
     ],
-    "why": "As an investor and finance student, you need to watch how quickly geopolitical events and sudden regulatory crackdowns on chips can ripple through major indexes and tech valuations.",
-    "kicker": "Markets and Geopolitics",
-    "figures": [
-      {
-        "value": "-0.16%",
-        "label": "S&P 500 drop"
-      },
-      {
-        "value": "-0.38%",
-        "label": "Nasdaq drop"
-      },
-      {
-        "value": "5.04%",
-        "label": "10-year Treasury yield"
-      }
-    ]
+    "why": "As someone interested in tech investing, you need to watch how software-level AI breakthroughs might disrupt hardware moats. If algorithms reduce reliance on specialized silicon, chip valuations could shift fast.",
+    "kicker": "Tech & AI",
+    "figures": []
   },
   "sections": [
     {
@@ -81,26 +64,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "AMC Records Holiday Revenue Highs",
-          "body": "AMC Theatres reported new all-time domestic and global revenue records across Christmas Eve, Christmas Day, and the day after Christmas, drawing over 6.2 million admissions during the holiday frame.",
+          "headline": "Global Markets React to US Strikes on Cuba and Tech Selling",
+          "body": "Asian shares advanced despite Wall Street tech losses following U.S. strikes on Cuba's drone and missile program. Meanwhile, oil prices rose over 1 percent and Japan's Nikkei gained nearly 1 percent as tech stocks rallied.",
           "sources": [
             {
-              "name": "Deadline",
-              "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/"
+              "name": "WDIV ClickOnDetroit",
+              "url": "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
             }
           ],
-          "why": "It is a solid consumer demand data point for entertainment and retail stocks, showing that experiential spending remains resilient during key holiday windows."
+          "why": "Understanding how geopolitical events move international markets helps build your foundational macro intuition for finance classes."
         },
         {
-          "headline": "Betting Activity Surges Before Cuba Strikes",
-          "body": "Scores of newly created accounts on Polymarket made well-timed and lucrative bets ahead of the U.S. military strikes on Cuba, with one account created less than two hours before the attack.",
+          "headline": "Federal Reserve Draws Heavy Criticism From Trump Over Interest Rates",
+          "body": "President Trump labeled the Federal Reserve the most dangerous enemy of the United States, renewing calls for aggressive interest rate cuts just weeks after a rate hike.",
           "sources": [
             {
-              "name": "HuffPost",
-              "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00"
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
             }
           ],
-          "why": "This is a wild case study in prediction markets, insider information, and decentralized betting platforms that you will likely discuss in your finance classes."
+          "why": "Interest rate policy dictates cost of capital for startups and valuation multiples for equity investments. Keep track of how political pressure impacts central bank independence."
         }
       ]
     },
@@ -109,26 +92,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "Researchers File Declarations Highlighting AI Safety Conflicts",
-          "body": "Seven former researchers filed declarations alleging that major AI companies weakened safeguards, ignored internal safety concerns, and rushed deployments. Meanwhile, four states sued to require strict reviews before new AI models are developed or released.",
+          "headline": "UK Financial Watchdog Warns Consumers Against Sharing Bank Details With AI Agents",
+          "body": "Britain's financial watchdog warned consumers against sharing banking passwords or login details with autonomous AI agents. The warning comes as personal AI tools like ChatGPT Dots and Meta's Muse grow rapidly in popularity.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/articleshow/137121298.cms"
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/technology/tech-news-technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11025029/"
             }
           ],
-          "why": "If you want to start or invest in AI companies, regulatory hurdles and internal safety disputes will be major operational risks you have to navigate."
+          "why": "Consumer trust and cybersecurity limits are major roadblocks for autonomous AI product adoption. Think about these guardrails when evaluating B2C software startups."
         },
         {
-          "headline": "Users Spot Device Checks in Claude Desktop",
-          "body": "Developers uncovered software inside Anthropic's Claude Desktop app capable of counting keystrokes, checking antivirus programs, and looking up administrator names. Anthropic called the feature a test and switched it off.",
+          "headline": "Anthropic Removes Hidden Device-Tracking Test From Claude Desktop App",
+          "body": "Anthropic removed a hidden module from its Claude Desktop app following spyware allegations after users discovered it collected extensive device information during a test. An Anthropic engineer explained that the company was running a test.",
           "sources": [
             {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/technology-science/is-claude-spying-on-you-anthropic-engineer-admits-secret-device-tracking-test-article-156735778"
             }
           ],
-          "why": "Data privacy and user trust are massive liabilities for software startups. One hidden feature or invasive telemetry test can trigger a severe public backlash."
+          "why": "Data privacy overreach is a massive risk for AI application developers. It can destroy user trust and invite heavy regulatory penalties overnight."
         }
       ]
     },
@@ -137,26 +120,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey Warns of AI Productivity Gaps",
-          "body": "McKinsey reported that simply deploying AI tools is proving insufficient to deliver meaningful productivity gains, warning that companies must redesign workflows and workforce structures around artificial intelligence.",
+          "headline": "McKinsey Reports AI Productivity Gaps as Companies Struggle With Workflow Redesign",
+          "body": "McKinsey warned that deploying AI tools is proving insufficient to deliver meaningful productivity gains. Companies that fail to redesign their workflows and workforce structures risk falling behind in 2027.",
           "sources": [
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
             }
           ],
-          "why": "For your future consulting interviews, remember that clients are struggling to turn basic software adoption into actual bottom-line efficiency."
+          "why": "When you enter consulting or corporate strategy, your value won't just be knowing how to use AI tools, but knowing how to redesign messy business processes around them."
         },
         {
-          "headline": "India's Deeptech Funding Hits $3.1 Billion",
-          "body": "India's deeptech startups raised a record $3.1 billion in 2026, marking a 38 percent year-on-year growth. Robotics and industrial automation are expected to drive the next wave of investment as physical AI gains traction.",
+          "headline": "Accenture Withdraws 80 Job Offers Following AI Cheating During Campus Recruitment",
+          "body": "Accenture withdrew around eighty job selections at premier institutions following suspected student malpractice using artificial intelligence tools during campus recruitment assessments.",
           "sources": [
             {
-              "name": "Lokmat Times",
-              "url": "https://www.lokmattimes.com/technology/indias-deeptech-funding-reaches-31-billion-in-2026-physical-ai-set-to-drive-future-growth-a001-w02/"
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/education/beyond-grades-need-for-an-ethical-compass-4270520"
             }
           ],
-          "why": "This highlights expanding venture capital opportunities outside of standard software, especially in hardware-heavy emerging markets."
+          "why": "Using generative AI shortcuts in professional evaluations carries massive career risks. Maintain strict integrity as you prep for your own internship interviews."
         }
       ]
     },
@@ -165,12 +148,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Zheng Qinwen Prioritizes Health for 2027 Season",
-          "body": "China's tennis star Zheng Qinwen stated that staying healthy is her absolute top priority as she prepares for her season debut at the Brisbane International ahead of the Australian Open.",
+          "headline": "India to Host 18 International Tennis Tournaments in Q1 2027",
+          "body": "India's 2027 tennis calendar will feature 18 international professional tournaments in the first quarter. The schedule includes four ATP Challenger events and a WTA 125 competition with $950,000 in total prize money.",
           "sources": [
             {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/sports/qinwen-zheng-says-priority-for-new-season-is-health/story"
+              "name": "Times Now",
+              "url": "https://www.timesnownews.com/sports/tennis/india-to-host-18-international-tennis-tournaments-in-q1-2027-four-atp-challengers-on-calendar-article-156733909"
             }
           ]
         }
@@ -178,55 +161,51 @@
     }
   ],
   "term": {
-    "name": "Prediction Market",
-    "definition": "A speculative market where participants buy and trade contracts based on the outcome of future events, such as elections or geopolitical conflicts. Prices reflect the collective probability assigned by users to a specific event happening, much like what was seen with recent bets placed ahead of the Cuba strikes.",
+    "name": "Seed Funding",
+    "definition": "Seed funding is the very first official round of equity financing a startup raises, usually used to prove out a concept and build an initial product. In today's news, Bengaluru defense tech startup UNMANND secured seed capital to take its aerial interceptor from proof of concept to deployment.",
     "sources": [
       {
-        "name": "HuffPost",
-        "url": "https://www.huffpost.com/entry/cuba-strikes-polymarket-bets_n_6b329f1fe4b08783e277fc00"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
       }
     ]
   },
   "serve": {
-    "headline": "UNMANND Raised $5M in Seed Funding to Deploy FURY Interceptor",
-    "body": "Bengaluru-based defense tech startup UNMANND raised $5 million in a seed funding round led by Accel and Speciale Invest. The company builds autonomous counter-drone interceptors and plans to use the capital to move its FURY aerial system from proof of concept to customer deployment.",
+    "headline": "UNMANND raised $5 million in seed funding to deploy autonomous interceptors",
+    "body": "Bengaluru-based defense tech startup UNMANND secured a $5 million seed round led by Accel and Speciale Invest. The fresh capital will help transition its FURY aerial interceptor system from a proof of concept to active customer deployment.",
     "questions": [
-      "How would you price and pitch a hardware-heavy defense tech product to risk-averse government buyers?",
-      "What are the main margin and supply chain hurdles when scaling an autonomous hardware startup from prototype to deployment?",
-      "How does taking early venture capital from institutional firms like Accel change a founder's control over product direction?"
+      "How does a defense tech startup pitch hardware deployment to risk-averse institutional venture capitalists?",
+      "What customer acquisition challenges do early-stage defense startups face compared to standard SaaS companies?",
+      "If you were evaluating UNMANND for an investment portfolio, what unit economics would you check first?"
     ],
     "sources": [
       {
         "name": "NewsBytes",
         "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
-      },
-      {
-        "name": "The Hindu Business Line",
-        "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Wall Street Dips on Chip Curbs and U.S. Strikes on Cuba",
-      "blurb": "New microchip restrictions and military strikes weighed on major indexes."
+      "headline": "Anthropic Breakthrough Threatens Nvidia's Dominance",
+      "blurb": "A new technical breakthrough suggests AI could undermine specialized semiconductor moats."
     },
     {
-      "headline": "AMC Records Holiday Revenue Highs",
-      "blurb": "The theater chain reported all-time holiday revenue records over Christmas weekend."
+      "headline": "Global Markets React to US Strikes on Cuba",
+      "blurb": "Asian shares advanced despite Wall Street tech losses following military action."
     },
     {
-      "headline": "Betting Activity Surges Before Cuba Strikes",
-      "blurb": "Newly created prediction market accounts placed well-timed bets ahead of the military attack."
+      "headline": "UK Watchdog Warns Against Sharing Bank Details With AI Agents",
+      "blurb": "Regulators urge caution as autonomous financial AI tools grow in popularity."
     },
     {
-      "headline": "Researchers File Declarations Highlighting AI Safety Conflicts",
-      "blurb": "Former researchers alleged internal safety safeguards were weakened at major AI labs."
+      "headline": "McKinsey Highlights AI Productivity Gaps",
+      "blurb": "Firms must redesign underlying workflows rather than just deploying software tools."
     },
     {
-      "headline": "Users Spot Device Checks in Claude Desktop",
-      "blurb": "Anthropic turned off a testing feature that monitored keystrokes and antivirus status."
+      "headline": "UNMANND Raises $5M Seed Funding",
+      "blurb": "The defense tech startup secured backing from Accel to deploy autonomous interceptors."
     }
   ],
-  "emailQuestion": "How would you price and pitch a hardware-heavy defense tech product to risk-averse government buyers?"
+  "emailQuestion": "How does a defense tech startup pitch hardware deployment to risk-averse institutional venture capitalists?"
 }
