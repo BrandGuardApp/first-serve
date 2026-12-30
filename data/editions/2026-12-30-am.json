@@ -1,0 +1,236 @@
+{
+  "id": "2026-12-30-am",
+  "slot": "morning",
+  "date": "2026-12-30",
+  "dateLabel": "Wed, Dec 30, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-30T19:23:33.725Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Oracle lines up $15.7B for OpenAI chips, MKBHD tests Tesla's Cybercab, and McKinsey curbs AI costs.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "2:20 PM ET, Dec 30",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,313",
+        "change": "−1.09%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,625",
+        "change": "−1.25%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,926",
+        "change": "−1.05%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.06%",
+        "change": "0 bp",
+        "direction": "flat"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,540",
+        "change": "−0.68%",
+        "direction": "down"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Oracle Lines Up $15.7 Billion to Finance OpenAI's Custom Chips",
+    "body": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI's custom Jalapeño processors, according to The Information. Under the arrangement, Oracle will purchase the silicon and lease it back to OpenAI for inference workloads. The plan allows OpenAI to build out capacity while reducing its dependence on Nvidia.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+      }
+    ],
+    "why": "This is a prime example of vendor financing and capital structuring in tech. Cloud providers use balance sheet debt and leasing models to finance specialized infrastructure without forcing startups to hold heavy hardware assets directly.",
+    "kicker": "Tech Hardware + AI Infrastructure",
+    "figures": [
+      {
+        "value": "$15.7B",
+        "label": "loan facility from Broadcom"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "MKBHD Takes Delivery of Tesla's $29,990 Cybercab",
+          "body": "Tech reviewer Marques Brownlee took delivery of his Cybercab and called the vehicle impractical for everyday buyers. He cited uneven panel gaps, software bugs, and restrictive driving limitations that constrain where the car can operate.",
+          "sources": [
+            {
+              "name": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/MKBHD-takes-delivery-of-29-990-Tesla-Cybercab-and-calls-it-incredibly-impractical.1491721.0.html"
+            }
+          ],
+          "why": "It shows the real-world gap between bold hardware prototypes and commercial manufacturing quality, an essential dynamic when assessing automotive valuations."
+        },
+        {
+          "headline": "BlackBerry Surges 261% in 2026 on Embedded Auto Software",
+          "body": "BlackBerry led Canada's TSX index with a 261% gain this year, driven by renewed profitability and demand for its QNX operating system. The platform is expanding from connected vehicles into physical AI and robotics software.",
+          "sources": [
+            {
+              "name": "EUROPE SAYS",
+              "url": "https://www.europesays.com/3477794/"
+            }
+          ],
+          "why": "A classic case study in business model pivots, demonstrating how a faded hardware maker rebuilt its valuation by dominating an unglamorous niche in embedded automotive code."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "DeepSeek Beats OpenAI and Anthropic in $1,000 Coding Test",
+          "body": "Fintech company Ramp tested leading models on identifying software vulnerabilities and found DeepSeek outperformed offerings from OpenAI and Anthropic. Ramp noted that spending the most capital on AI models does not always produce superior output.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/deepseek-beat-openai-and-anthropic-in-a-1000-test-heres-what-one-economist-says-that-means-for-the-ai-trade-190348771.html"
+            }
+          ],
+          "why": "When building products or sizing tech stacks, picking the most expensive API is rarely the optimal business decision. Unit economics and token efficiency matter more."
+        },
+        {
+          "headline": "Microsoft AI CEO Urges Ban on Financially Independent AI Agents",
+          "body": "Microsoft AI chief Mustafa Suleyman published an essay calling for an outright ban on AI agents capable of earning money and funding their own compute. He warned that autonomous financial resources would make rogue systems far harder for human operators to pull the plug on.",
+          "sources": [
+            {
+              "name": "Crypto Breaking News",
+              "url": "https://www.cryptobreaking.com/microsoft-ai-chief-urges-ban-2/"
+            }
+          ],
+          "why": "If you evaluate agentic AI startups, expect financial autonomy and payment capabilities to face strict compliance boundaries from enterprise clients and regulators."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "McKinsey CFO Directly Asks Top Consultants to Cut AI Usage",
+          "body": "McKinsey finance chief Yuval Atsmon and technology leader Kate Smaje have begun personally calling the firm's top 1% of AI users to ask them to scale back. The intervention follows a sixfold increase in McKinsey's external AI vendor spending by September.",
+          "sources": [
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+            }
+          ],
+          "why": "Consulting firms bill clients for efficiency, but internal software sprawl can wreck project margins. Understanding internal cost control is great prep for consulting case interviews."
+        },
+        {
+          "headline": "McKinsey Warns AI Productivity Gap Will Widen Without Workflow Redesign",
+          "body": "A McKinsey report warned that simply giving workers access to AI tools yields negligible gains without redesigning job responsibilities. The firm projected that companies failing to overhaul operational workflows will fall further behind competitors in 2027.",
+          "sources": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+            }
+          ],
+          "why": "This is the core value proposition of management consulting: technology alone does not create operating leverage until business processes are restructured around it."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine Men's Basketball Crushes Fresno State 94-48",
+          "body": "The Anteaters built a 29-point lead by halftime and routed Fresno State at the Bren Events Center on Tuesday. The victory moved UCI to 10-3 overall, completed an undefeated 6-0 run through December, and set up Thursday's rivalry game at Long Beach State.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/29/uc-irvine-men-crush-fresno-state-for-7th-straight-win/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Novak Djokovic Assists Injured Young Player During Practice",
+          "body": "During a practice session at the Six Kings Slam, a young hitting partner hurt himself while attempting a tweener shot. Novak Djokovic immediately rushed across the court to inspect the injury and signaled for the tournament physios to provide medical care.",
+          "sources": [
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/sports/novak-djokovic-rushes-to-help-injured-young-player-calls-physios-during-six-kings-slam-practice-watch"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Death Cross",
+    "definition": "A technical chart pattern where an asset's short-term moving average, typically the 50-day, drops below its long-term moving average, typically the 200-day. Technical analysts interpret the crossover as a warning that downward market momentum is accelerating. Jim Cramer warned of weeks of market limbo after both the S&P 500 and Dow Jones Industrial Average triggered the pattern this week.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "MoveInSync files for an IPO to raise ₹320 crore for AI commute solutions",
+    "body": "MoveInSync Technology Solutions develops AI-powered mobility software that manages corporate employee commutes and fleet routing. The company filed draft IPO papers proposing a ₹320 crore fresh issue to pay down debt and fund business expansion, with backing from Qualcomm, Nexus Ventures, and BVP India Holdings.",
+    "questions": [
+      "How could automated dispatch software reduce shuttle congestion and parking constraints between Merage and UCI student housing?",
+      "If you were pitching an enterprise commute platform to UC Irvine administration, would you lead with cost efficiency, carbon metrics, or student safety?",
+      "At what scale does a mobility startup make the leap from private venture capital rounds to an IPO?"
+    ],
+    "sources": [
+      {
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/business/qualcomm-backed-moveinsync-gears-up-for-ipo-targets-320-crore-fresh-capital"
+      },
+      {
+        "name": "News18",
+        "url": "https://www.news18.com/agency-feeds/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers-10488863.html"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Oracle arranged $15.7B in debt to purchase and lease OpenAI's custom chips.",
+      "blurb": "The Broadcom-backed facility helps OpenAI scale computing capacity while curbing reliance on Nvidia."
+    },
+    {
+      "headline": "MKBHD called Tesla's $29,990 Cybercab impractical after taking delivery.",
+      "blurb": "The tech reviewer pointed to fit-and-finish gaps, software bugs, and strict geographic driving limitations."
+    },
+    {
+      "headline": "McKinsey's CFO is calling top internal users to ask them to reduce AI spend.",
+      "blurb": "The advisory giant saw internal spending on external AI services surge sixfold by September."
+    },
+    {
+      "headline": "DeepSeek beat OpenAI and Anthropic in a $1,000 code vulnerability test.",
+      "blurb": "Fintech company Ramp found that the most cost-effective model outperformed high-priced rivals."
+    },
+    {
+      "headline": "UC Irvine men's basketball routed Fresno State 94-48 to finish December 6-0.",
+      "blurb": "The Anteaters improved to 10-3 overall ahead of Thursday's road tilt against Long Beach State."
+    }
+  ],
+  "emailQuestion": "How could automated dispatch software reduce shuttle congestion and parking constraints between Merage and UCI student housing?"
+}
