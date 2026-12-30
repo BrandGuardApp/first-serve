@@ -1,62 +1,71 @@
 {
-  "id": "2026-12-29-am",
-  "slot": "morning",
+  "id": "2026-12-29-pm",
+  "slot": "evening",
   "date": "2026-12-29",
   "dateLabel": "Tue, Dec 29, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-29T16:24:26.076Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Anthropic takes on Nvidia, defense tech raises $5M, and India schedules 18 tennis events.",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-30T03:24:54.627Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Anthropic gets Wall Street price targets, Google suffers Gemini breach, and Tesla faces door handle probe.",
   "storyCount": 10,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "11:23 AM ET, Dec 29",
+    "asOf": "Close, Dec 29",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,397",
-        "change": "−0.29%",
+        "value": "7,393",
+        "change": "−0.34%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "25,027",
-        "change": "−0.25%",
+        "value": "24,936",
+        "change": "−0.61%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "50,414",
-        "change": "−0.14%",
+        "value": "50,456",
+        "change": "−0.05%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
         "value": "5.06%",
-        "change": "+2 bp",
+        "change": "+3 bp",
         "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,575",
-        "change": "−0.79%",
+        "value": "$3,563",
+        "change": "−0.03%",
         "direction": "down"
       }
     ]
   },
   "lead": {
-    "headline": "Anthropic Breakthrough Threatens Nvidia's Dominance",
-    "body": "A new technical breakthrough from Anthropic suggests artificial intelligence could undermine the specialized chip advantage that built Nvidia's multi-trillion-dollar valuation. At the same time, Elon Musk noted that SpaceX could train a massive AI model using 220,000 Nvidia chips, highlighting the sheer scale of current demand.",
+    "headline": "Wall Street Banks Issue Bullish Ratings on Anthropic",
+    "body": "Seventeen major investment banks have issued positive ratings on Anthropic stock following its public debut. Financial analysts set price targets for the artificial intelligence company ranging from $140 to $185 per share.",
     "sources": [
       {
-        "name": "The Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/"
+        "name": "Finbold",
+        "url": "https://finbold.com/17-banking-giants-issue-bullish-ratings-on-anthropic-stock/"
       }
     ],
-    "why": "As someone interested in tech investing, you need to watch how software-level AI breakthroughs might disrupt hardware moats. If algorithms reduce reliance on specialized silicon, chip valuations could shift fast.",
-    "kicker": "Tech & AI",
-    "figures": []
+    "why": "Following how Wall Street values major AI players gives you real-world context for equity valuation models in your finance classes.",
+    "kicker": "TECH & INVESTING",
+    "figures": [
+      {
+        "value": "17",
+        "label": "Investment banks issuing bullish ratings"
+      },
+      {
+        "value": "$140, $185",
+        "label": "Price target range per share"
+      }
+    ]
   },
   "sections": [
     {
@@ -64,26 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Global Markets React to US Strikes on Cuba and Tech Selling",
-          "body": "Asian shares advanced despite Wall Street tech losses following U.S. strikes on Cuba's drone and missile program. Meanwhile, oil prices rose over 1 percent and Japan's Nikkei gained nearly 1 percent as tech stocks rallied.",
+          "headline": "NHTSA Expands Tesla Door Handle Investigation to 3.7 Million Vehicles",
+          "body": "Federal regulators expanded an investigation into Tesla's electronic door handles to cover roughly 3.7 million cars, up from 174,290. The agency received 34 complaints about failing handles, with 29 reporting that people were trapped inside.",
           "sources": [
             {
-              "name": "WDIV ClickOnDetroit",
-              "url": "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+              "name": "Electrek",
+              "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/"
             }
           ],
-          "why": "Understanding how geopolitical events move international markets helps build your foundational macro intuition for finance classes."
+          "why": "Understanding software and hardware risk management helps when analyzing consumer auto companies or tech supply chains."
         },
         {
-          "headline": "Federal Reserve Draws Heavy Criticism From Trump Over Interest Rates",
-          "body": "President Trump labeled the Federal Reserve the most dangerous enemy of the United States, renewing calls for aggressive interest rate cuts just weeks after a rate hike.",
+          "headline": "Executives Transferred $178 Billion Tax-Free Using Trusts",
+          "body": "A study showed corporate insiders passed $178 billion in stock gains to their heirs tax-free using Grantor-Retained Annuity Trusts. These specialized trusts allow wealthy owners to move asset appreciation out of their estates with little gift tax.",
           "sources": [
             {
-              "name": "ABC News - Breaking News, Latest News and Videos",
-              "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html"
             }
           ],
-          "why": "Interest rate policy dictates cost of capital for startups and valuation multiples for equity investments. Keep track of how political pressure impacts central bank independence."
+          "why": "Tax-efficient estate and corporate planning techniques are useful foundational concepts for wealth management and accounting courses."
         }
       ]
     },
@@ -92,26 +101,26 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "UK Financial Watchdog Warns Consumers Against Sharing Bank Details With AI Agents",
-          "body": "Britain's financial watchdog warned consumers against sharing banking passwords or login details with autonomous AI agents. The warning comes as personal AI tools like ChatGPT Dots and Meta's Muse grow rapidly in popularity.",
+          "headline": "Google Confirms Theft of Gemini AI Source Code",
+          "body": "Google disclosed that attackers obtained copies of code from two Gemini artificial intelligence models over Christmas. The breach occurred through a compromised employee credential, though Google confirmed no customer data was accessed.",
           "sources": [
             {
-              "name": "The Indian Express",
-              "url": "https://indianexpress.com/article/technology/tech-news-technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11025029/"
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed/"
             }
           ],
-          "why": "Consumer trust and cybersecurity limits are major roadblocks for autonomous AI product adoption. Think about these guardrails when evaluating B2C software startups."
+          "why": "Cybersecurity vulnerabilities can compromise core tech assets, directly affecting enterprise valuation and risk profiles."
         },
         {
-          "headline": "Anthropic Removes Hidden Device-Tracking Test From Claude Desktop App",
-          "body": "Anthropic removed a hidden module from its Claude Desktop app following spyware allegations after users discovered it collected extensive device information during a test. An Anthropic engineer explained that the company was running a test.",
+          "headline": "Bain Study Finds Gen Z Audience Rejecting AI-Generated Content",
+          "body": "Research from consulting firm Bain reveals that consumers aged 18 to 24 are increasingly turning away from AI-generated media. The survey highlights growing frustration among young audiences toward low-effort automated content.",
           "sources": [
             {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/technology-science/is-claude-spying-on-you-anthropic-engineer-admits-secret-device-tracking-test-article-156735778"
+              "name": "VICE",
+              "url": "https://www.vice.com/en/article/how-does-gen-z-really-feel-about-ai-generated-content/"
             }
           ],
-          "why": "Data privacy overreach is a massive risk for AI application developers. It can destroy user trust and invite heavy regulatory penalties overnight."
+          "why": "Consumer startups targeting Gen Z need to balance AI automation with original, authentic branding to avoid alienating users."
         }
       ]
     },
@@ -120,26 +129,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey Reports AI Productivity Gaps as Companies Struggle With Workflow Redesign",
-          "body": "McKinsey warned that deploying AI tools is proving insufficient to deliver meaningful productivity gains. Companies that fail to redesign their workflows and workforce structures risk falling behind in 2027.",
+          "headline": "Big Four Firms Outpace Global Growth Driven by Tech and AI Demand",
+          "body": "Deloitte, PwC, KPMG, and EY saw their Indian businesses outpace global network growth. Strong performance came from client demand in AI integration, tax services, technology consulting, and corporate deals.",
           "sources": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-ride-indias-growth-wave-as-ai-disruption-global-integration-and-audit-rotation-set-up-a-pivotal-2027/articleshow/137089252.cms"
             }
           ],
-          "why": "When you enter consulting or corporate strategy, your value won't just be knowing how to use AI tools, but knowing how to redesign messy business processes around them."
+          "why": "Tracking where professional services firms are growing helps you identify which practice areas have active hiring budgets for consulting internships."
         },
         {
-          "headline": "Accenture Withdraws 80 Job Offers Following AI Cheating During Campus Recruitment",
-          "body": "Accenture withdrew around eighty job selections at premier institutions following suspected student malpractice using artificial intelligence tools during campus recruitment assessments.",
+          "headline": "Study Shows AI Exposure Hurts Entry-Level Hiring",
+          "body": "A research study analyzing 294 occupations found young workers lost ground in AI-exposed jobs even before ChatGPT launched. The findings indicate structural changes in how companies hire entry-level staff.",
           "sources": [
             {
-              "name": "Deccan Herald",
-              "url": "https://www.deccanherald.com/education/beyond-grades-need-for-an-ethical-compass-4270520"
+              "name": "Analytics India Magazine",
+              "url": "https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt"
             }
           ],
-          "why": "Using generative AI shortcuts in professional evaluations carries massive career risks. Maintain strict integrity as you prep for your own internship interviews."
+          "why": "Building specialized technical and analytical skills early helps protect your career prospects against entry-level task automation."
         }
       ]
     },
@@ -148,12 +157,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "India to Host 18 International Tennis Tournaments in Q1 2027",
-          "body": "India's 2027 tennis calendar will feature 18 international professional tournaments in the first quarter. The schedule includes four ATP Challenger events and a WTA 125 competition with $950,000 in total prize money.",
+          "headline": "Novak Djokovic Entertains Crowd With Impromptu Dance",
+          "body": "Novak Djokovic excited fans by dancing on court during the Six Kings Slam exhibition tournament in Riyadh, Saudi Arabia.",
           "sources": [
             {
-              "name": "Times Now",
-              "url": "https://www.timesnownews.com/sports/tennis/india-to-host-18-international-tennis-tournaments-in-q1-2027-four-atp-challengers-on-calendar-article-156733909"
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/sports/novak-djokovic-breaks-into-impromptu-dance-during-six-kings-slam-leaves-fans-in-splits-watch"
             }
           ]
         }
@@ -161,51 +170,55 @@
     }
   ],
   "term": {
-    "name": "Seed Funding",
-    "definition": "Seed funding is the very first official round of equity financing a startup raises, usually used to prove out a concept and build an initial product. In today's news, Bengaluru defense tech startup UNMANND secured seed capital to take its aerial interceptor from proof of concept to deployment.",
+    "name": "Grantor-Retained Annuity Trust (GRAT)",
+    "definition": "A financial trust used to pass appreciating assets to beneficiaries with minimal gift tax liabilities. The original asset holder receives fixed annual payments for a specific period, while excess capital gains pass tax-free to heirs. Today's news highlighted that corporate executives used GRATs to transfer $178 billion in stock gains without paying gift taxes.",
     "sources": [
       {
-        "name": "NewsBytes",
-        "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html"
       }
     ]
   },
   "serve": {
-    "headline": "UNMANND raised $5 million in seed funding to deploy autonomous interceptors",
-    "body": "Bengaluru-based defense tech startup UNMANND secured a $5 million seed round led by Accel and Speciale Invest. The fresh capital will help transition its FURY aerial interceptor system from a proof of concept to active customer deployment.",
+    "headline": "UNMANND raised $5M to build aerial interceptors",
+    "body": "Bengaluru-based defense tech startup UNMANND raised $5 million in seed funding led by Accel and Speciale Invest. The funding brings total capital to $7 million and will help deploy its FURY aerial interceptor system to customers.",
     "questions": [
-      "How does a defense tech startup pitch hardware deployment to risk-averse institutional venture capitalists?",
-      "What customer acquisition challenges do early-stage defense startups face compared to standard SaaS companies?",
-      "If you were evaluating UNMANND for an investment portfolio, what unit economics would you check first?"
+      "How can defense tech founders prove product-market fit to venture firms before securing military contracts?",
+      "What supply chain challenges arise when moving an aerial defense system from prototype to factory production?",
+      "How could UCI student entrepreneurs leverage local aerospace partnerships to build hardware startups?"
     ],
     "sources": [
       {
         "name": "NewsBytes",
         "url": "https://www.newsbytesapp.com/news/business/bengaluru-based-unmannd-raises-5-million-seed-funding-to-deploy-fury-interceptor/tldr"
+      },
+      {
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-based-defence-tech-startup-unmannd-raises-5-million-4270569"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Anthropic Breakthrough Threatens Nvidia's Dominance",
-      "blurb": "A new technical breakthrough suggests AI could undermine specialized semiconductor moats."
+      "headline": "Wall Street banks issue bullish ratings on Anthropic",
+      "blurb": "Seventeen major investment banks set price targets between $140 and $185 per share."
     },
     {
-      "headline": "Global Markets React to US Strikes on Cuba",
-      "blurb": "Asian shares advanced despite Wall Street tech losses following military action."
+      "headline": "NHTSA expands Tesla door handle probe to 3.7 million cars",
+      "blurb": "Federal regulators expanded the safety investigation after receiving 34 user complaints."
     },
     {
-      "headline": "UK Watchdog Warns Against Sharing Bank Details With AI Agents",
-      "blurb": "Regulators urge caution as autonomous financial AI tools grow in popularity."
+      "headline": "Executives passed $178 billion to heirs tax-free using trusts",
+      "blurb": "A new study reveals how corporate insiders used Grantor-Retained Annuity Trusts to minimize gift taxes."
     },
     {
-      "headline": "McKinsey Highlights AI Productivity Gaps",
-      "blurb": "Firms must redesign underlying workflows rather than just deploying software tools."
+      "headline": "Google confirms Gemini AI code stolen in cyberattack",
+      "blurb": "Attackers accessed two AI model codebases over Christmas using a compromised employee credential."
     },
     {
-      "headline": "UNMANND Raises $5M Seed Funding",
-      "blurb": "The defense tech startup secured backing from Accel to deploy autonomous interceptors."
+      "headline": "Big Four firms outpace global growth in India",
+      "blurb": "Deloitte, PwC, KPMG, and EY recorded strong revenue gains driven by AI and tech consulting."
     }
   ],
-  "emailQuestion": "How does a defense tech startup pitch hardware deployment to risk-averse institutional venture capitalists?"
+  "emailQuestion": "How can defense tech founders prove product-market fit to venture firms before securing military contracts?"
 }
