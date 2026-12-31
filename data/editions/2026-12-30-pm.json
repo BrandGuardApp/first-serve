@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-30-pm",
+  "slot": "evening",
+  "date": "2026-12-30",
+  "dateLabel": "Wed, Dec 30, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-31T07:55:42.180Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Fed signals more rate hikes ahead, Nvidia chip smuggling lawsuit, and SpaceX trained Grok on Claude.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 30",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,331",
+        "change": "−0.84%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,730",
+        "change": "−0.83%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,963",
+        "change": "−0.98%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.06%",
+        "change": "−1 bp",
+        "direction": "down"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,581",
+        "change": "+0.48%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Fed Minutes Signal More Rate Hikes Ahead, Halting Stock Rally",
+    "body": "Federal Reserve officials expressed growing concern over persistent inflation during their December meeting, with minutes showing 17 out of 18 officials expect interest rates to stay higher through 2027. The hawkish tone halted the end-of-year market rally, sending the S&P 500 down 1% on Wednesday. Wall Street traders now assign an 85% probability to another rate hike at the Fed's January meeting.",
+    "sources": [
+      {
+        "name": "scanx.trade",
+        "url": "https://scanx.trade/stock-market-news/global/us-stocks-hold-losses-fed-minutes-s-p-500-down-0-96/60203557"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      }
+    ],
+    "why": "Higher interest rates increase borrowing costs and lower stock valuations, which directly affects corporate finance models and VC funding environments.",
+    "kicker": "Macro + Markets",
+    "figures": [
+      {
+        "value": "17 of 18",
+        "label": "Fed officials expecting higher rates through 2027"
+      },
+      {
+        "value": "85%",
+        "label": "trader probability of a Jan 27 rate hike"
+      },
+      {
+        "value": "1%",
+        "label": "drop in the S&P 500 on Wednesday"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Nvidia Inspector Allegedly Paid Off in $2.5 Billion Smuggling Scheme",
+          "body": "A lawsuit against server maker Super Micro Computer claims an Nvidia employee accepted payouts to ignore AI chips being smuggled into China. The suit alleges the scheme involved trafficking $2.5 billion worth of technology through Asian data centers.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
+            }
+          ],
+          "why": "Corporate governance, regulatory compliance, and supply chain oversight are core topics in business ethics and international trade."
+        },
+        {
+          "headline": "WSJ Investigation Questions Fairness of Prediction Market Kalshi",
+          "body": "A new investigation suggests sophisticated traders hold a distinct advantage on event-trading platform Kalshi, despite marketing that promises a fair playing field. Kalshi allows users to trade on news outcomes and is now valued higher than major sportsbooks.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+            }
+          ],
+          "why": "Understanding retail trading mechanics and market integrity is essential when evaluating fintech platforms and quantitative trading."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "SpaceX Used Anthropic's Models to Train Grok Before Tesla Signed Deal",
+          "body": "SpaceX engineers secretly used Anthropic's AI technology to train the Grok chatbot, prompting Anthropic to audit access limits. Elon Musk acknowledged a brief dispute occurred but confirmed Tesla has since signed a long-term agreement with Anthropic.",
+          "sources": [
+            {
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+            }
+          ],
+          "why": "Tech companies balance direct competition with cross-licensing deals, showing how intellectual property shapes AI corporate strategy."
+        },
+        {
+          "headline": "Congress Invites Musk, Altman, and Zuckerberg to AI Hearing",
+          "body": "Five top tech CEOs have been invited to testify before Congress as lawmakers prepare legislation on AI consumer safety and job disruption.",
+          "sources": [
+            {
+              "name": "USA Today",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/30/elon-musk-sam-altman-congress-ai-hearing/93422085007/"
+            }
+          ],
+          "why": "Federal AI regulations will determine the legal boundaries and compliance costs for future tech startups you might join or launch."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "One-Third of Employers Plan to Increase Entry-Level Hiring in 2027",
+          "body": "A survey of 311 employers by the National Association of Colleges and Employers shows 34% plan to expand entry-level college hiring next year, led by construction and social services.",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"
+            }
+          ],
+          "why": "This signals a stabilizing job market as you begin searching for summer business internships and corporate programs."
+        },
+        {
+          "headline": "Gen Z Job Seekers Flocking to In-Person Career Fairs",
+          "body": "College students are opting to wait in long lines at physical campus hiring events rather than submitting online applications. Applicants say meeting recruiters in person helps them bypass automated application filters.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
+            }
+          ],
+          "why": "In-person networking on campus remains one of the most effective ways to land interviews over online resume portals."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "India to Host 18 International Tennis Events in Early 2027",
+          "body": "India will host 18 international tennis events between January and March 2027. The lineup includes five ATP Challenger Tour tournaments, up from four during the same period in 2026.",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/sports/india-set-to-host-18-international-tennis-events-between-january-and-march-2027/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Model Distillation",
+    "definition": "Distillation is a technique where outputs from a larger, highly capable AI model are used to train a smaller model to perform better. Today's news highlighted the term after SpaceX reportedly used outputs from Anthropic's Claude to improve its Grok chatbot.",
+    "sources": [
+      {
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+      },
+      {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Indian space startups raised over $350 million in 2026",
+    "body": "Private space tech companies in India raised $350.19 million in 2026, more than double the $157 million raised in 2025. The Indian Space Association reported cumulative sector funding has reached nearly $968 million across 440 startups.",
+    "questions": [
+      "How can hard-tech startups shorten the timeline between initial fundraising and commercial revenue?",
+      "What business models become viable when satellite infrastructure costs drop?",
+      "How can business students partner with campus engineering teams to commercialize research?"
+    ],
+    "sources": [
+      {
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com/ai-news/indian-space-startups-draw-350-mn-in-2026-as-sector-enters-commercial-phase"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Fed minutes signal more rate hikes ahead.",
+      "blurb": "Seventeen of 18 Fed officials expect higher rates through 2027, sending the S&P 500 down 1%."
+    },
+    {
+      "headline": "Lawsuit alleges $2.5 billion Nvidia chip smuggling scheme.",
+      "blurb": "An inspector was allegedly paid off to ignore smuggled AI chips sent to China."
+    },
+    {
+      "headline": "SpaceX secretly trained Grok on Anthropic's Claude AI.",
+      "blurb": "Elon Musk resolved the brief dispute by signing a long-term Tesla deal with Anthropic."
+    },
+    {
+      "headline": "Employers plan to raise entry-level hiring in 2027.",
+      "blurb": "A new NACE survey shows 34% of employers plan to hire more college grads next year."
+    },
+    {
+      "headline": "Wall Street Journal investigation targets prediction market Kalshi.",
+      "blurb": "Sophisticated traders reportedly hold an edge despite platform claims of equal access."
+    }
+  ],
+  "emailQuestion": "How can hard-tech startups shorten the timeline between initial fundraising and commercial revenue?"
+}

@@ -1,65 +1,77 @@
 {
-  "id": "2026-12-30-am",
-  "slot": "morning",
+  "id": "2026-12-30-pm",
+  "slot": "evening",
   "date": "2026-12-30",
   "dateLabel": "Wed, Dec 30, 2026",
-  "editionLabel": "Morning edition",
-  "nextLabel": "Next edition: 5:00 PM PT",
-  "generatedAt": "2026-12-30T19:23:33.725Z",
-  "greeting": "Morning, Samrudh.",
-  "preheader": "Oracle lines up $15.7B for OpenAI chips, MKBHD tests Tesla's Cybercab, and McKinsey curbs AI costs.",
-  "storyCount": 11,
-  "readMinutes": 4,
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2026-12-31T07:55:42.180Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "Fed signals more rate hikes ahead, Nvidia chip smuggling lawsuit, and SpaceX trained Grok on Claude.",
+  "storyCount": 10,
+  "readMinutes": 3,
   "scoreboard": {
-    "asOf": "2:20 PM ET, Dec 30",
+    "asOf": "Close, Dec 30",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,313",
-        "change": "−1.09%",
+        "value": "7,331",
+        "change": "−0.84%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "24,625",
-        "change": "−1.25%",
+        "value": "24,730",
+        "change": "−0.83%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "49,926",
-        "change": "−1.05%",
+        "value": "49,963",
+        "change": "−0.98%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
         "value": "5.06%",
-        "change": "0 bp",
-        "direction": "flat"
+        "change": "−1 bp",
+        "direction": "down"
       },
       {
         "name": "Gold",
-        "value": "$3,540",
-        "change": "−0.68%",
-        "direction": "down"
+        "value": "$3,581",
+        "change": "+0.48%",
+        "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Oracle Lines Up $15.7 Billion to Finance OpenAI's Custom Chips",
-    "body": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI's custom Jalapeño processors, according to The Information. Under the arrangement, Oracle will purchase the silicon and lease it back to OpenAI for inference workloads. The plan allows OpenAI to build out capacity while reducing its dependence on Nvidia.",
+    "headline": "Fed Minutes Signal More Rate Hikes Ahead, Halting Stock Rally",
+    "body": "Federal Reserve officials expressed growing concern over persistent inflation during their December meeting, with minutes showing 17 out of 18 officials expect interest rates to stay higher through 2027. The hawkish tone halted the end-of-year market rally, sending the S&P 500 down 1% on Wednesday. Wall Street traders now assign an 85% probability to another rate hike at the Fed's January meeting.",
     "sources": [
       {
+        "name": "scanx.trade",
+        "url": "https://scanx.trade/stock-market-news/global/us-stocks-hold-losses-fed-minutes-s-p-500-down-0-96/60203557"
+      },
+      {
         "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
       }
     ],
-    "why": "This is a prime example of vendor financing and capital structuring in tech. Cloud providers use balance sheet debt and leasing models to finance specialized infrastructure without forcing startups to hold heavy hardware assets directly.",
-    "kicker": "Tech Hardware + AI Infrastructure",
+    "why": "Higher interest rates increase borrowing costs and lower stock valuations, which directly affects corporate finance models and VC funding environments.",
+    "kicker": "Macro + Markets",
     "figures": [
       {
-        "value": "$15.7B",
-        "label": "loan facility from Broadcom"
+        "value": "17 of 18",
+        "label": "Fed officials expecting higher rates through 2027"
+      },
+      {
+        "value": "85%",
+        "label": "trader probability of a Jan 27 rate hike"
+      },
+      {
+        "value": "1%",
+        "label": "drop in the S&P 500 on Wednesday"
       }
     ]
   },
@@ -69,26 +81,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "MKBHD Takes Delivery of Tesla's $29,990 Cybercab",
-          "body": "Tech reviewer Marques Brownlee took delivery of his Cybercab and called the vehicle impractical for everyday buyers. He cited uneven panel gaps, software bugs, and restrictive driving limitations that constrain where the car can operate.",
+          "headline": "Nvidia Inspector Allegedly Paid Off in $2.5 Billion Smuggling Scheme",
+          "body": "A lawsuit against server maker Super Micro Computer claims an Nvidia employee accepted payouts to ignore AI chips being smuggled into China. The suit alleges the scheme involved trafficking $2.5 billion worth of technology through Asian data centers.",
           "sources": [
             {
-              "name": "Notebookcheck",
-              "url": "https://www.notebookcheck.net/MKBHD-takes-delivery-of-29-990-Tesla-Cybercab-and-calls-it-incredibly-impractical.1491721.0.html"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
             }
           ],
-          "why": "It shows the real-world gap between bold hardware prototypes and commercial manufacturing quality, an essential dynamic when assessing automotive valuations."
+          "why": "Corporate governance, regulatory compliance, and supply chain oversight are core topics in business ethics and international trade."
         },
         {
-          "headline": "BlackBerry Surges 261% in 2026 on Embedded Auto Software",
-          "body": "BlackBerry led Canada's TSX index with a 261% gain this year, driven by renewed profitability and demand for its QNX operating system. The platform is expanding from connected vehicles into physical AI and robotics software.",
+          "headline": "WSJ Investigation Questions Fairness of Prediction Market Kalshi",
+          "body": "A new investigation suggests sophisticated traders hold a distinct advantage on event-trading platform Kalshi, despite marketing that promises a fair playing field. Kalshi allows users to trade on news outcomes and is now valued higher than major sportsbooks.",
           "sources": [
             {
-              "name": "EUROPE SAYS",
-              "url": "https://www.europesays.com/3477794/"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
             }
           ],
-          "why": "A classic case study in business model pivots, demonstrating how a faded hardware maker rebuilt its valuation by dominating an unglamorous niche in embedded automotive code."
+          "why": "Understanding retail trading mechanics and market integrity is essential when evaluating fintech platforms and quantitative trading."
         }
       ]
     },
@@ -97,26 +109,34 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "DeepSeek Beats OpenAI and Anthropic in $1,000 Coding Test",
-          "body": "Fintech company Ramp tested leading models on identifying software vulnerabilities and found DeepSeek outperformed offerings from OpenAI and Anthropic. Ramp noted that spending the most capital on AI models does not always produce superior output.",
+          "headline": "SpaceX Used Anthropic's Models to Train Grok Before Tesla Signed Deal",
+          "body": "SpaceX engineers secretly used Anthropic's AI technology to train the Grok chatbot, prompting Anthropic to audit access limits. Elon Musk acknowledged a brief dispute occurred but confirmed Tesla has since signed a long-term agreement with Anthropic.",
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/article/deepseek-beat-openai-and-anthropic-in-a-1000-test-heres-what-one-economist-says-that-means-for-the-ai-trade-190348771.html"
+              "name": "International Business Times",
+              "url": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
             }
           ],
-          "why": "When building products or sizing tech stacks, picking the most expensive API is rarely the optimal business decision. Unit economics and token efficiency matter more."
+          "why": "Tech companies balance direct competition with cross-licensing deals, showing how intellectual property shapes AI corporate strategy."
         },
         {
-          "headline": "Microsoft AI CEO Urges Ban on Financially Independent AI Agents",
-          "body": "Microsoft AI chief Mustafa Suleyman published an essay calling for an outright ban on AI agents capable of earning money and funding their own compute. He warned that autonomous financial resources would make rogue systems far harder for human operators to pull the plug on.",
+          "headline": "Congress Invites Musk, Altman, and Zuckerberg to AI Hearing",
+          "body": "Five top tech CEOs have been invited to testify before Congress as lawmakers prepare legislation on AI consumer safety and job disruption.",
           "sources": [
             {
-              "name": "Crypto Breaking News",
-              "url": "https://www.cryptobreaking.com/microsoft-ai-chief-urges-ban-2/"
+              "name": "USA Today",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/30/elon-musk-sam-altman-congress-ai-hearing/93422085007/"
             }
           ],
-          "why": "If you evaluate agentic AI startups, expect financial autonomy and payment capabilities to face strict compliance boundaries from enterprise clients and regulators."
+          "why": "Federal AI regulations will determine the legal boundaries and compliance costs for future tech startups you might join or launch."
         }
       ]
     },
@@ -125,42 +145,26 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "McKinsey CFO Directly Asks Top Consultants to Cut AI Usage",
-          "body": "McKinsey finance chief Yuval Atsmon and technology leader Kate Smaje have begun personally calling the firm's top 1% of AI users to ask them to scale back. The intervention follows a sixfold increase in McKinsey's external AI vendor spending by September.",
+          "headline": "One-Third of Employers Plan to Increase Entry-Level Hiring in 2027",
+          "body": "A survey of 311 employers by the National Association of Colleges and Employers shows 34% plan to expand entry-level college hiring next year, led by construction and social services.",
           "sources": [
             {
-              "name": "TNW",
-              "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"
             }
           ],
-          "why": "Consulting firms bill clients for efficiency, but internal software sprawl can wreck project margins. Understanding internal cost control is great prep for consulting case interviews."
+          "why": "This signals a stabilizing job market as you begin searching for summer business internships and corporate programs."
         },
         {
-          "headline": "McKinsey Warns AI Productivity Gap Will Widen Without Workflow Redesign",
-          "body": "A McKinsey report warned that simply giving workers access to AI tools yields negligible gains without redesigning job responsibilities. The firm projected that companies failing to overhaul operational workflows will fall further behind competitors in 2027.",
+          "headline": "Gen Z Job Seekers Flocking to In-Person Career Fairs",
+          "body": "College students are opting to wait in long lines at physical campus hiring events rather than submitting online applications. Applicants say meeting recruiters in person helps them bypass automated application filters.",
           "sources": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey/articleshow/137079833.cms"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
             }
           ],
-          "why": "This is the core value proposition of management consulting: technology alone does not create operating leverage until business processes are restructured around it."
-        }
-      ]
-    },
-    {
-      "key": "uci",
-      "title": "UC Irvine",
-      "stories": [
-        {
-          "headline": "UC Irvine Men's Basketball Crushes Fresno State 94-48",
-          "body": "The Anteaters built a 29-point lead by halftime and routed Fresno State at the Bren Events Center on Tuesday. The victory moved UCI to 10-3 overall, completed an undefeated 6-0 run through December, and set up Thursday's rivalry game at Long Beach State.",
-          "sources": [
-            {
-              "name": "Santa Ana Orange County Register",
-              "url": "https://www.ocregister.com/2026/12/29/uc-irvine-men-crush-fresno-state-for-7th-straight-win/"
-            }
-          ]
+          "why": "In-person networking on campus remains one of the most effective ways to land interviews over online resume portals."
         }
       ]
     },
@@ -169,12 +173,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Novak Djokovic Assists Injured Young Player During Practice",
-          "body": "During a practice session at the Six Kings Slam, a young hitting partner hurt himself while attempting a tweener shot. Novak Djokovic immediately rushed across the court to inspect the injury and signaled for the tournament physios to provide medical care.",
+          "headline": "India to Host 18 International Tennis Events in Early 2027",
+          "body": "India will host 18 international tennis events between January and March 2027. The lineup includes five ATP Challenger Tour tournaments, up from four during the same period in 2026.",
           "sources": [
             {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/sports/novak-djokovic-rushes-to-help-injured-young-player-calls-physios-during-six-kings-slam-practice-watch"
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/sports/india-set-to-host-18-international-tennis-events-between-january-and-march-2027/"
             }
           ]
         }
@@ -182,55 +186,55 @@
     }
   ],
   "term": {
-    "name": "Death Cross",
-    "definition": "A technical chart pattern where an asset's short-term moving average, typically the 50-day, drops below its long-term moving average, typically the 200-day. Technical analysts interpret the crossover as a warning that downward market momentum is accelerating. Jim Cramer warned of weeks of market limbo after both the S&P 500 and Dow Jones Industrial Average triggered the pattern this week.",
+    "name": "Model Distillation",
+    "definition": "Distillation is a technique where outputs from a larger, highly capable AI model are used to train a smaller model to perform better. Today's news highlighted the term after SpaceX reportedly used outputs from Anthropic's Claude to improve its Grok chatbot.",
     "sources": [
       {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html"
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+      },
+      {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
       }
     ]
   },
   "serve": {
-    "headline": "MoveInSync files for an IPO to raise ₹320 crore for AI commute solutions",
-    "body": "MoveInSync Technology Solutions develops AI-powered mobility software that manages corporate employee commutes and fleet routing. The company filed draft IPO papers proposing a ₹320 crore fresh issue to pay down debt and fund business expansion, with backing from Qualcomm, Nexus Ventures, and BVP India Holdings.",
+    "headline": "Indian space startups raised over $350 million in 2026",
+    "body": "Private space tech companies in India raised $350.19 million in 2026, more than double the $157 million raised in 2025. The Indian Space Association reported cumulative sector funding has reached nearly $968 million across 440 startups.",
     "questions": [
-      "How could automated dispatch software reduce shuttle congestion and parking constraints between Merage and UCI student housing?",
-      "If you were pitching an enterprise commute platform to UC Irvine administration, would you lead with cost efficiency, carbon metrics, or student safety?",
-      "At what scale does a mobility startup make the leap from private venture capital rounds to an IPO?"
+      "How can hard-tech startups shorten the timeline between initial fundraising and commercial revenue?",
+      "What business models become viable when satellite infrastructure costs drop?",
+      "How can business students partner with campus engineering teams to commercialize research?"
     ],
     "sources": [
       {
-        "name": "Free Press Journal",
-        "url": "https://www.freepressjournal.in/business/qualcomm-backed-moveinsync-gears-up-for-ipo-targets-320-crore-fresh-capital"
-      },
-      {
-        "name": "News18",
-        "url": "https://www.news18.com/agency-feeds/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers-10488863.html"
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com/ai-news/indian-space-startups-draw-350-mn-in-2026-as-sector-enters-commercial-phase"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "Oracle arranged $15.7B in debt to purchase and lease OpenAI's custom chips.",
-      "blurb": "The Broadcom-backed facility helps OpenAI scale computing capacity while curbing reliance on Nvidia."
+      "headline": "Fed minutes signal more rate hikes ahead.",
+      "blurb": "Seventeen of 18 Fed officials expect higher rates through 2027, sending the S&P 500 down 1%."
     },
     {
-      "headline": "MKBHD called Tesla's $29,990 Cybercab impractical after taking delivery.",
-      "blurb": "The tech reviewer pointed to fit-and-finish gaps, software bugs, and strict geographic driving limitations."
+      "headline": "Lawsuit alleges $2.5 billion Nvidia chip smuggling scheme.",
+      "blurb": "An inspector was allegedly paid off to ignore smuggled AI chips sent to China."
     },
     {
-      "headline": "McKinsey's CFO is calling top internal users to ask them to reduce AI spend.",
-      "blurb": "The advisory giant saw internal spending on external AI services surge sixfold by September."
+      "headline": "SpaceX secretly trained Grok on Anthropic's Claude AI.",
+      "blurb": "Elon Musk resolved the brief dispute by signing a long-term Tesla deal with Anthropic."
     },
     {
-      "headline": "DeepSeek beat OpenAI and Anthropic in a $1,000 code vulnerability test.",
-      "blurb": "Fintech company Ramp found that the most cost-effective model outperformed high-priced rivals."
+      "headline": "Employers plan to raise entry-level hiring in 2027.",
+      "blurb": "A new NACE survey shows 34% of employers plan to hire more college grads next year."
     },
     {
-      "headline": "UC Irvine men's basketball routed Fresno State 94-48 to finish December 6-0.",
-      "blurb": "The Anteaters improved to 10-3 overall ahead of Thursday's road tilt against Long Beach State."
+      "headline": "Wall Street Journal investigation targets prediction market Kalshi.",
+      "blurb": "Sophisticated traders reportedly hold an edge despite platform claims of equal access."
     }
   ],
-  "emailQuestion": "How could automated dispatch software reduce shuttle congestion and parking constraints between Merage and UCI student housing?"
+  "emailQuestion": "How can hard-tech startups shorten the timeline between initial fundraising and commercial revenue?"
 }
