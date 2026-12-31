@@ -1,77 +1,69 @@
 {
-  "id": "2026-12-30-pm",
-  "slot": "evening",
-  "date": "2026-12-30",
-  "dateLabel": "Wed, Dec 30, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2026-12-31T07:55:42.180Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "Fed signals more rate hikes ahead, Nvidia chip smuggling lawsuit, and SpaceX trained Grok on Claude.",
-  "storyCount": 10,
+  "id": "2026-12-31-am",
+  "slot": "morning",
+  "date": "2026-12-31",
+  "dateLabel": "Thu, Dec 31, 2026",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2026-12-31T16:15:38.890Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "McKinsey reined in AI spending, NSA accelerated encryption shifts, and UCI hoops blew out Fresno State.",
+  "storyCount": 11,
   "readMinutes": 3,
   "scoreboard": {
-    "asOf": "Close, Dec 30",
+    "asOf": "11:13 AM ET, Dec 31",
     "rows": [
       {
         "name": "S&P 500",
-        "value": "7,331",
-        "change": "−0.84%",
+        "value": "7,250",
+        "change": "−1.11%",
         "direction": "down"
       },
       {
         "name": "Nasdaq",
-        "value": "24,730",
-        "change": "−0.83%",
+        "value": "24,395",
+        "change": "−1.35%",
         "direction": "down"
       },
       {
         "name": "Dow",
-        "value": "49,963",
-        "change": "−0.98%",
+        "value": "49,462",
+        "change": "−1.00%",
         "direction": "down"
       },
       {
         "name": "10-yr Treasury",
-        "value": "5.06%",
-        "change": "−1 bp",
-        "direction": "down"
+        "value": "5.19%",
+        "change": "+13 bp",
+        "direction": "up"
       },
       {
         "name": "Gold",
-        "value": "$3,581",
-        "change": "+0.48%",
+        "value": "$3,603",
+        "change": "+1.97%",
         "direction": "up"
       }
     ]
   },
   "lead": {
-    "headline": "Fed Minutes Signal More Rate Hikes Ahead, Halting Stock Rally",
-    "body": "Federal Reserve officials expressed growing concern over persistent inflation during their December meeting, with minutes showing 17 out of 18 officials expect interest rates to stay higher through 2027. The hawkish tone halted the end-of-year market rally, sending the S&P 500 down 1% on Wednesday. Wall Street traders now assign an 85% probability to another rate hike at the Fed's January meeting.",
+    "headline": "McKinsey CFO calls top 1% of internal AI power users to rein in soaring costs",
+    "body": "McKinsey's internal AI spending grew sixfold by September. Finance chief Yuval Atsmon and technology leader Kate Smaje are personally calling the firm's top 1% heaviest AI users to ask them to cut back on usage.",
     "sources": [
       {
-        "name": "scanx.trade",
-        "url": "https://scanx.trade/stock-market-news/global/us-stocks-hold-losses-fed-minutes-s-p-500-down-0-96/60203557"
-      },
-      {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
       }
     ],
-    "why": "Higher interest rates increase borrowing costs and lower stock valuations, which directly affects corporate finance models and VC funding environments.",
-    "kicker": "Macro + Markets",
+    "why": "As a business student interested in consulting, this shows that even top advisory firms are struggling to manage internal operational costs while selling AI strategies to corporate clients.",
+    "kicker": "Consulting + Enterprise AI",
     "figures": [
       {
-        "value": "17 of 18",
-        "label": "Fed officials expecting higher rates through 2027"
-      },
-      {
-        "value": "85%",
-        "label": "trader probability of a Jan 27 rate hike"
+        "value": "6x",
+        "label": "growth in McKinsey AI spending by September"
       },
       {
         "value": "1%",
-        "label": "drop in the S&P 500 on Wednesday"
+        "label": "heaviest AI users contacted by the CFO"
       }
     ]
   },
@@ -81,26 +73,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Nvidia Inspector Allegedly Paid Off in $2.5 Billion Smuggling Scheme",
-          "body": "A lawsuit against server maker Super Micro Computer claims an Nvidia employee accepted payouts to ignore AI chips being smuggled into China. The suit alleges the scheme involved trafficking $2.5 billion worth of technology through Asian data centers.",
+          "headline": "Federal judge clears California youth social media safety law for Jan. 1 start",
+          "body": "A federal judge rejected a bid by Google, Meta, and TikTok to block California's new digital safety law. The legislation bans psychologically exploitative features targeting kids and teens starting January 1.",
           "sources": [
             {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
             }
           ],
-          "why": "Corporate governance, regulatory compliance, and supply chain oversight are core topics in business ethics and international trade."
+          "why": "Understanding state-level tech regulations will help you analyze potential liability and user retention risks when evaluating consumer tech investments."
         },
         {
-          "headline": "WSJ Investigation Questions Fairness of Prediction Market Kalshi",
-          "body": "A new investigation suggests sophisticated traders hold a distinct advantage on event-trading platform Kalshi, despite marketing that promises a fair playing field. Kalshi allows users to trade on news outcomes and is now valued higher than major sportsbooks.",
+          "headline": "Portland's tallest tower sells at 50% discount amid commercial real estate slump",
+          "body": "Swickard Auto Group CEO Jeff Swickard acquired Portland's 40-story Wells Fargo Center for $89 million. That sale price represents half of what the city's tallest building sold for back in 2017.",
           "sources": [
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+              "name": "OregonLive.com",
+              "url": "https://www.oregonlive.com/business/2026/12/portlands-tallest-building-sells-to-las-vegas-auto-tycoon.html"
             }
           ],
-          "why": "Understanding retail trading mechanics and market integrity is essential when evaluating fintech platforms and quantitative trading."
+          "why": "Steep drops in commercial property valuations offer real-world case studies in distressed asset pricing and capital structure restructuring for your corporate finance courses."
         }
       ]
     },
@@ -109,34 +101,34 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "SpaceX Used Anthropic's Models to Train Grok Before Tesla Signed Deal",
-          "body": "SpaceX engineers secretly used Anthropic's AI technology to train the Grok chatbot, prompting Anthropic to audit access limits. Elon Musk acknowledged a brief dispute occurred but confirmed Tesla has since signed a long-term agreement with Anthropic.",
+          "headline": "NSA and NIST fast-track new encryption standards after AI research exposes flaws",
+          "body": "NIST deprecated P-256 and Ed25519 signature algorithms eight years earlier than planned, requiring systems to phase them out by late 2027. The emergency move follows AI lab discoveries that revealed mathematical vulnerabilities in widely used public key standards.",
           "sources": [
             {
-              "name": "International Business Times",
-              "url": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
             },
             {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
             },
             {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
             }
           ],
-          "why": "Tech companies balance direct competition with cross-licensing deals, showing how intellectual property shapes AI corporate strategy."
+          "why": "Security upgrades drive massive infrastructure spending, opening consulting opportunities to help clients update legacy systems."
         },
         {
-          "headline": "Congress Invites Musk, Altman, and Zuckerberg to AI Hearing",
-          "body": "Five top tech CEOs have been invited to testify before Congress as lawmakers prepare legislation on AI consumer safety and job disruption.",
+          "headline": "Anthropic pulls hidden data collection tool from Claude desktop app",
+          "body": "AI startup Anthropic disabled an undisclosed background tool inside its Claude desktop software that collected system specs from user computers. The feature was turned off after users raised spyware concerns and posted public complaints.",
           "sources": [
             {
-              "name": "USA Today",
-              "url": "https://www.usatoday.com/story/news/politics/2026/12/30/elon-musk-sam-altman-congress-ai-hearing/93422085007/"
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-pulls-hidden-tracking-code-after-user-backlash"
             }
           ],
-          "why": "Federal AI regulations will determine the legal boundaries and compliance costs for future tech startups you might join or launch."
+          "why": "Data privacy practices directly affect customer trust, which is a key metric when assessing software startup valuations."
         }
       ]
     },
@@ -145,26 +137,42 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "One-Third of Employers Plan to Increase Entry-Level Hiring in 2027",
-          "body": "A survey of 311 employers by the National Association of Colleges and Employers shows 34% plan to expand entry-level college hiring next year, led by construction and social services.",
+          "headline": "Big Four consulting units in India outpace global parent networks",
+          "body": "Indian practices of Deloitte, PwC, KPMG, and EY reported strong performance, expanding faster than their global networks. The surge is being driven by global capability centers, AI integrations, tax advisory, and tech deals.",
           "sources": [
             {
-              "name": "Fortune",
-              "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/big-four-ride-indias-growth-wave-as-ai-disruption-global-integration-and-audit-rotation-set-up-a-pivotal-2027/articleshow/137089252.cms"
             }
           ],
-          "why": "This signals a stabilizing job market as you begin searching for summer business internships and corporate programs."
+          "why": "Tracking expansion in international business hubs shows where global consulting firms are directing their recruitment budgets and operational resources."
         },
         {
-          "headline": "Gen Z Job Seekers Flocking to In-Person Career Fairs",
-          "body": "College students are opting to wait in long lines at physical campus hiring events rather than submitting online applications. Applicants say meeting recruiters in person helps them bypass automated application filters.",
+          "headline": "McKinsey study finds AI coding tools slow down 30% of tech teams",
+          "body": "Research from McKinsey shows that about 80% of software engineers saw an average productivity gain of just 3% from AI tools. Meanwhile, improper implementation of AI tools actually slowed down work for 30% of engineering teams.",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
+              "name": "Livemint",
+              "url": "https://www.livemint.com/ai/artificial-intelligence/ai-tools-are-slowing-down-30-of-tech-teams-here-s-what-mckinsey-says-companies-are-getting-wrong-11798454608260.html"
             }
           ],
-          "why": "In-person networking on campus remains one of the most effective ways to land interviews over online resume portals."
+          "why": "If you plan to advise tech companies on operations, measuring true productivity metrics is vital to ensure AI investments deliver real returns."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball dominates Fresno State in 94-48 victory",
+          "body": "Guard Nils Cooper scored 15 points on 5-of-7 shooting to lead the UC Irvine Anteaters to a 94-48 win over Fresno State. UCI moved to 10-3 overall on the season with the home win.",
+          "sources": [
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/coopers-15-help-uc-irvine-take-down-fresno-state-94-48/"
+            }
+          ]
         }
       ]
     },
@@ -173,12 +181,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "India to Host 18 International Tennis Events in Early 2027",
-          "body": "India will host 18 international tennis events between January and March 2027. The lineup includes five ATP Challenger Tour tournaments, up from four during the same period in 2026.",
+          "headline": "Novak Djokovic pauses Six Kings Slam practice to help injured hitting partner",
+          "body": "Novak Djokovic stopped his practice session at the Six Kings Slam to assist a young player who hurt himself trying to execute a tweener. The 24-time Grand Slam winner immediately called over medical staff to treat the player.",
           "sources": [
             {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/sports/india-set-to-host-18-international-tennis-events-between-january-and-march-2027/"
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/sports/novak-djokovic-rushes-to-help-injured-young-player-calls-physios-during-six-kings-slam-practice-watch"
             }
           ]
         }
@@ -186,26 +194,22 @@
     }
   ],
   "term": {
-    "name": "Model Distillation",
-    "definition": "Distillation is a technique where outputs from a larger, highly capable AI model are used to train a smaller model to perform better. Today's news highlighted the term after SpaceX reportedly used outputs from Anthropic's Claude to improve its Grok chatbot.",
+    "name": "Earnings Dilution",
+    "definition": "Earnings dilution occurs when a company issues new equity shares, which spreads its total net income across a larger pool of stock. This action reduces the earnings per share for existing shareholders. In markets today, Yes Bank shares fell 6% after accepting a capital infusion proposal from SMBC due to investor concerns over earnings dilution.",
     "sources": [
       {
-        "name": "International Business Times",
-        "url": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
-      },
-      {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html"
       }
     ]
   },
   "serve": {
-    "headline": "Indian space startups raised over $350 million in 2026",
-    "body": "Private space tech companies in India raised $350.19 million in 2026, more than double the $157 million raised in 2025. The Indian Space Association reported cumulative sector funding has reached nearly $968 million across 440 startups.",
+    "headline": "Indian space tech startups raise over $350M in 2026",
+    "body": "India's commercial space startups raised roughly $350 million in venture funding in 2026, doubling the previous year's total. The sector now features around 440 registered space technology startups with nearly $968 million in cumulative backing.",
     "questions": [
-      "How can hard-tech startups shorten the timeline between initial fundraising and commercial revenue?",
-      "What business models become viable when satellite infrastructure costs drop?",
-      "How can business students partner with campus engineering teams to commercialize research?"
+      "How can hardware startups keep capital expenditures low while testing early prototypes?",
+      "What enterprise revenue streams can satellite startups build beyond government contracts?",
+      "How can student founders leverage university research labs to incubate deep tech ideas?"
     ],
     "sources": [
       {
@@ -216,25 +220,25 @@
   },
   "emailItems": [
     {
-      "headline": "Fed minutes signal more rate hikes ahead.",
-      "blurb": "Seventeen of 18 Fed officials expect higher rates through 2027, sending the S&P 500 down 1%."
+      "headline": "McKinsey's CFO is calling internal AI power users to rein in soaring costs.",
+      "blurb": "The consulting firm's AI spending jumped sixfold by September, prompting finance leadership to ask top users to cut back."
     },
     {
-      "headline": "Lawsuit alleges $2.5 billion Nvidia chip smuggling scheme.",
-      "blurb": "An inspector was allegedly paid off to ignore smuggled AI chips sent to China."
+      "headline": "NSA and NIST fast-track new encryption standards after AI discoveries expose security flaws.",
+      "blurb": "Federal agencies retired popular cryptographic signatures eight years ahead of schedule due to AI risks."
     },
     {
-      "headline": "SpaceX secretly trained Grok on Anthropic's Claude AI.",
-      "blurb": "Elon Musk resolved the brief dispute by signing a long-term Tesla deal with Anthropic."
+      "headline": "A federal judge cleared California's new youth social media safety law to take effect January 1.",
+      "blurb": "Google, Meta, and TikTok failed to block rules banning psychologically addictive design features for minors."
     },
     {
-      "headline": "Employers plan to raise entry-level hiring in 2027.",
-      "blurb": "A new NACE survey shows 34% of employers plan to hire more college grads next year."
+      "headline": "India's Big Four consulting units are outgrowing their global parent networks.",
+      "blurb": "Surging demand for AI adoption, global capability centers, and tech deals is fueling rapid expansion."
     },
     {
-      "headline": "Wall Street Journal investigation targets prediction market Kalshi.",
-      "blurb": "Sophisticated traders reportedly hold an edge despite platform claims of equal access."
+      "headline": "UC Irvine men's basketball dominated Fresno State 94-48 behind Nils Cooper's 15 points.",
+      "blurb": "The Anteaters improved to 10-3 on the season with an efficient shooting performance on Tuesday."
     }
   ],
-  "emailQuestion": "How can hard-tech startups shorten the timeline between initial fundraising and commercial revenue?"
+  "emailQuestion": "How can hardware startups keep capital expenditures low while testing early prototypes?"
 }
