@@ -1,0 +1,256 @@
+{
+  "id": "2027-01-01-am",
+  "slot": "morning",
+  "date": "2027-01-01",
+  "dateLabel": "Fri, Jan 1, 2027",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2027-01-01T20:47:24.497Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Zepto takes a pre-IPO cut, Anthropic audits data leaks, and Anteater basketball stays perfect in Big West.",
+  "storyCount": 11,
+  "readMinutes": 4,
+  "scoreboard": {
+    "asOf": "Close, Dec 31",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,266",
+        "change": "−0.90%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,493",
+        "change": "−0.96%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,521",
+        "change": "−0.88%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.20%",
+        "change": "+14 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,589",
+        "change": "+1.56%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "Zepto takes a 19% valuation cut in pre-IPO funding tranche",
+    "body": "Quick-commerce startup Zepto raised 444.36 crore rupees in its first pre-IPO placement tranche from backers like Glade Brook and Goodwater Capital. The company issued preference shares at 30.63 rupees each, marking a 19 percent discount to its October 2025 funding price. Shares of listed rival Swiggy dropped more than 8 percent following the discounted raise.",
+    "sources": [
+      {
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/business/zepto-raises-44436-crore-in-first-pre-ipo-funding-tranche-proposed-fresh-issue-size-reduced-to-756564-crore"
+      },
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"
+      }
+    ],
+    "why": "When a late-stage venture darling accepts a haircut right before an IPO, it resets expectations across the entire delivery sector. Watch this dynamic when studying company valuations and market sentiment in your finance coursework.",
+    "kicker": "Markets + Startups",
+    "figures": [
+      {
+        "value": "19%",
+        "label": "discount to Oct 2025 valuation"
+      },
+      {
+        "value": "₹444.36 Cr",
+        "label": "raised in pre-IPO tranche"
+      },
+      {
+        "value": "−8%",
+        "label": "Swiggy share price drop"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "China proposes draft rules to curb extreme AI risks",
+          "body": "China released a draft law proposal that sets legal and financial penalties for AI providers that fail to maintain control over their models. The draft aims to limit misuse and extreme risks while still encouraging domestic industry growth.",
+          "sources": [
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001"
+            }
+          ],
+          "why": "Understanding how major economies regulate algorithms is essential background if you advise multinational tech firms on global expansion."
+        },
+        {
+          "headline": "Leapmotor becomes first Chinese EV startup to top 1 million annual sales",
+          "body": "Leapmotor and Xpeng both posted record monthly deliveries in December 2026. The surge made Leapmotor the first Chinese electric vehicle startup to cross the 1 million annual delivery threshold, while Li Auto and Nio both topped their fourth-quarter delivery guidance.",
+          "sources": [
+            {
+              "name": "CnEVPost",
+              "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+            }
+          ],
+          "why": "Tracking which EV players achieve scale helps you analyze operational efficiency and competitive moats in capital-heavy industries."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "Anthropic orders audit after two years of user data sent to vendor",
+          "body": "Anthropic acknowledged sending Claude user data dating back to 2024 to anti-fraud vendor Sift without user intent. Chief Technology Officer Rahul Patil stated the company will now audit its internal data collection policies and third-party vendor ties.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+            },
+            {
+              "name": "Deccan Chronicle",
+              "url": "https://www.deccanchronicle.com/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-2019097"
+            }
+          ],
+          "why": "Data governance and vendor oversight are increasingly central to tech due diligence and enterprise consulting engagements."
+        },
+        {
+          "headline": "OpenAI desktop app sent private code despite opted-out settings",
+          "body": "OpenAI confirmed a bug in its Codex desktop app that transmitted users' private code to its servers even when users had disabled analytics and model training. The issue surfaced in June 2026 and impacted accounts across Free, Plus, Pro, and Team tiers.",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms"
+            }
+          ],
+          "why": "If you build or test applications for campus projects, remember that client-side privacy toggles still require rigorous backend verification."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "Students prioritize in-person career fairs over online applications",
+          "body": "College jobseekers are increasingly turning out for on-campus career fairs and waiting in long lines to speak directly with recruiters. Candidates report that face-to-face conversations help them stand out in an uncertain hiring climate where online job portals feel oversaturated.",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
+            }
+          ],
+          "why": "Putting in the legwork at Merage career events can open doors to internships much faster than relying purely on automated portal submissions."
+        },
+        {
+          "headline": "South Korea subsidizes companies to hire young workers in AI roles",
+          "body": "South Korea launched a program paying companies up to 54 million won to hire young jobseekers for AI-related positions. The pilot program aims to counter shrinking entry-level opportunities as companies increasingly favor experienced talent.",
+          "sources": [
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/jobs/story/ai-is-taking-away-entry-level-jobs-south-korea-will-pay-firms-rs-36-lakh-to-hire-them-3071778-2026-12-30"
+            }
+          ],
+          "why": "Keep an eye on how corporate hiring incentives shift as you explore international business models and labor market trends."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball holds off Long Beach State 59-51",
+          "body": "The Anteaters improved to 11-3 overall and 3-0 in Big West play after edging Long Beach State on Thursday. Harrison Carrington led UCI with 16 points and four steals, while the Anteater bench supplied 47 points to preserve the win.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/31/uc-irvine-men-lean-on-depth-hold-off-long-beach-state/"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/carringtons-16-lead-uc-irvine-past-long-beach-state-59-51/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Ben Shelton opens 2027 at United Cup after four-title breakout season",
+          "body": "Ben Shelton is starting his 2027 season with a United Cup debut after a career-best 2026 campaign. The American captured four tournament titles last year in Dallas, Munich, Stuttgart, and Tokyo, and also reached his first Grand Slam final.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2027/01/01/tennis-shelton-seeks-to-take-2026-momentum-forward"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Down round",
+    "definition": "A private financing round where an existing company sells new shares at a lower price or valuation than in its preceding round. Zepto took a 19 percent discount relative to its October 2025 pricing to secure pre-IPO capital, signaling that investors are demanding lower entry prices before committing fresh cash.",
+    "sources": [
+      {
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/business/zepto-raises-44436-crore-in-first-pre-ipo-funding-tranche-proposed-fresh-issue-size-reduced-to-756564-crore"
+      },
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Actively raised $68M to deploy sales AI agents",
+    "body": "Actively develops autonomous AI agents designed to automate customer management and sales outreach for enterprises. The company was founded in 2022 by Mihir Garimella and Anshul Gupta.",
+    "questions": [
+      "What parts of a sales conversation should never be handed off to an automated AI agent?",
+      "If you were selling sales software to local businesses in Orange County, how would you prove measurable ROI?",
+      "How can a college founder validate an enterprise workflow problem before writing software?"
+    ],
+    "sources": [
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/science/pittsburgh-raised-mihir-garimella-raises-68-million-for-ai-startup-actively/tldr"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "Zepto takes a 19% valuation cut in its pre-IPO funding round.",
+      "blurb": "The quick-commerce firm raised 444 crore rupees at a discount, dragging rival Swiggy down 8%."
+    },
+    {
+      "headline": "Anthropic opens data audit after Claude user logs were shared with a vendor.",
+      "blurb": "Two years of user activity went to an anti-fraud firm, prompting new reviews of third-party contracts."
+    },
+    {
+      "headline": "China releases draft regulations to impose strict penalties on AI developers.",
+      "blurb": "The proposal requires firms to maintain model controls to curb extreme societal risks."
+    },
+    {
+      "headline": "College students are waiting in long lines for in-person career fairs.",
+      "blurb": "Applicants are bypassing crowded digital portals to pitch hiring managers face-to-face."
+    },
+    {
+      "headline": "UC Irvine men's basketball stays undefeated in Big West play.",
+      "blurb": "Harrison Carrington scored 16 points as the Anteaters leaned on their bench to beat Long Beach State 59-51."
+    }
+  ],
+  "emailQuestion": "What parts of a sales conversation should never be handed off to an automated AI agent?"
+}

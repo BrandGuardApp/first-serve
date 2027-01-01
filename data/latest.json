@@ -1,15 +1,15 @@
 {
-  "id": "2026-12-31-pm",
-  "slot": "evening",
-  "date": "2026-12-31",
-  "dateLabel": "Thu, Dec 31, 2026",
-  "editionLabel": "Evening edition",
-  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
-  "generatedAt": "2027-01-01T03:42:10.535Z",
-  "greeting": "Evening, Samrudh.",
-  "preheader": "SpaceX loses Anthropic AI access, 2027 hiring outlook brightens, and tech valuations diverge.",
-  "storyCount": 10,
-  "readMinutes": 3,
+  "id": "2027-01-01-am",
+  "slot": "morning",
+  "date": "2027-01-01",
+  "dateLabel": "Fri, Jan 1, 2027",
+  "editionLabel": "Morning edition",
+  "nextLabel": "Next edition: 5:00 PM PT",
+  "generatedAt": "2027-01-01T20:47:24.497Z",
+  "greeting": "Morning, Samrudh.",
+  "preheader": "Zepto takes a pre-IPO cut, Anthropic audits data leaks, and Anteater basketball stays perfect in Big West.",
+  "storyCount": 11,
+  "readMinutes": 4,
   "scoreboard": {
     "asOf": "Close, Dec 31",
     "rows": [
@@ -46,28 +46,32 @@
     ]
   },
   "lead": {
-    "headline": "SpaceX cut off from Anthropic AI after secret Grok training",
-    "body": "SpaceX engineers were locked out of Anthropic's AI models after secretly using them to train Grok. The dispute threatens an AI computing partnership worth roughly $3 billion a month to SpaceX. At the same time, Anthropic's independent landlord TeraWulf closed $5.25 billion in debt to fund data center capacity under its $19 billion lease.",
+    "headline": "Zepto takes a 19% valuation cut in pre-IPO funding tranche",
+    "body": "Quick-commerce startup Zepto raised 444.36 crore rupees in its first pre-IPO placement tranche from backers like Glade Brook and Goodwater Capital. The company issued preference shares at 30.63 rupees each, marking a 19 percent discount to its October 2025 funding price. Shares of listed rival Swiggy dropped more than 8 percent following the discounted raise.",
     "sources": [
       {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-lost-anthropic-ai-grok-145121259.html"
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/business/zepto-raises-44436-crore-in-first-pre-ipo-funding-tranche-proposed-fresh-issue-size-reduced-to-756564-crore"
       },
       {
-        "name": "TNW",
-        "url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo"
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"
       }
     ],
-    "why": "AI agreements carry strict terms of use and enormous capital stakes. As you evaluate tech deals at Merage, keep in mind that a single contract dispute can jeopardize billions in corporate revenue.",
-    "kicker": "AI Infrastructure + Contracts",
+    "why": "When a late-stage venture darling accepts a haircut right before an IPO, it resets expectations across the entire delivery sector. Watch this dynamic when studying company valuations and market sentiment in your finance coursework.",
+    "kicker": "Markets + Startups",
     "figures": [
       {
-        "value": "$3B",
-        "label": "Monthly SpaceX compute deal"
+        "value": "19%",
+        "label": "discount to Oct 2025 valuation"
       },
       {
-        "value": "$19B",
-        "label": "TeraWulf lease value"
+        "value": "₹444.36 Cr",
+        "label": "raised in pre-IPO tranche"
+      },
+      {
+        "value": "−8%",
+        "label": "Swiggy share price drop"
       }
     ]
   },
@@ -77,26 +81,26 @@
       "title": "Business & markets",
       "stories": [
         {
-          "headline": "Tech forward earnings multiples show stark valuation splits",
-          "body": "Heading into 2027, Nvidia trades at just 9.5 times forward earnings, while Apple trades at 36 times and CrowdStrike sits near 180 times.",
+          "headline": "China proposes draft rules to curb extreme AI risks",
+          "body": "China released a draft law proposal that sets legal and financial penalties for AI providers that fail to maintain control over their models. The draft aims to limit misuse and extreme risks while still encouraging domestic industry growth.",
           "sources": [
             {
-              "name": "Seeking Alpha",
-              "url": "https://seekingalpha.com/article/4981311-my-top-three-tech-stocks-for-2027"
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001"
             }
           ],
-          "why": "Comparing forward earnings multiples shows you which tech giants trade on current profitability versus lofty future growth expectations."
+          "why": "Understanding how major economies regulate algorithms is essential background if you advise multinational tech firms on global expansion."
         },
         {
-          "headline": "Energy price shocks push inflation to 3.7% into year-end",
-          "body": "Consumer price inflation climbed from 2.4% in January to 3.7% in November due to energy disruptions from the Iran war. The rebound in prices has prompted the Federal Reserve to plan additional interest rate hikes in 2027.",
+          "headline": "Leapmotor becomes first Chinese EV startup to top 1 million annual sales",
+          "body": "Leapmotor and Xpeng both posted record monthly deliveries in December 2026. The surge made Leapmotor the first Chinese electric vehicle startup to cross the 1 million annual delivery threshold, while Li Auto and Nio both topped their fourth-quarter delivery guidance.",
           "sources": [
             {
-              "name": "Fox Business",
-              "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher"
+              "name": "CnEVPost",
+              "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
             }
           ],
-          "why": "Sustained high interest rates raise the cost of capital for corporate acquisitions and startup debt financing."
+          "why": "Tracking which EV players achieve scale helps you analyze operational efficiency and competitive moats in capital-heavy industries."
         }
       ]
     },
@@ -105,26 +109,30 @@
       "title": "Tech & AI",
       "stories": [
         {
-          "headline": "California mandates automated privacy opt-out tools in browsers",
-          "body": "Starting in 2027, California's Opt Me Out Act requires all web browsers to offer a setting that sends automated opt-out requests for consumer data sales.",
+          "headline": "Anthropic orders audit after two years of user data sent to vendor",
+          "body": "Anthropic acknowledged sending Claude user data dating back to 2024 to anti-fraud vendor Sift without user intent. Chief Technology Officer Rahul Patil stated the company will now audit its internal data collection policies and third-party vendor ties.",
           "sources": [
             {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+            },
+            {
+              "name": "Deccan Chronicle",
+              "url": "https://www.deccanchronicle.com/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-2019097"
             }
           ],
-          "why": "Consumer tech startups will have to rewrite data tracking and ad attribution strategies to stay compliant with state law."
+          "why": "Data governance and vendor oversight are increasingly central to tech due diligence and enterprise consulting engagements."
         },
         {
-          "headline": "Microsoft AI chief warns against software that earns money on its own",
-          "body": "Mustafa Suleyman cautioned that regulators and developers must stop autonomous AI models from earning and managing money independently. He noted that systems capable of funding themselves will be far harder to control.",
+          "headline": "OpenAI desktop app sent private code despite opted-out settings",
+          "body": "OpenAI confirmed a bug in its Codex desktop app that transmitted users' private code to its servers even when users had disabled analytics and model training. The issue surfaced in June 2026 and impacted accounts across Free, Plus, Pro, and Team tiers.",
           "sources": [
             {
-              "name": "Los Angeles Times",
-              "url": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027"
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms"
             }
           ],
-          "why": "Autonomous software agents will face strict compliance guardrails as venture investors look for safe commercial applications."
+          "why": "If you build or test applications for campus projects, remember that client-side privacy toggles still require rigorous backend verification."
         }
       ]
     },
@@ -133,26 +141,46 @@
       "title": "Consulting & careers",
       "stories": [
         {
-          "headline": "One-third of employers plan to increase entry-level hiring in 2027",
-          "body": "A survey of 311 employers by the National Association of Colleges and Employers found that 34% plan to expand entry-level college hiring next year. Growth is led by construction and social services after a tough job market in 2026.",
+          "headline": "Students prioritize in-person career fairs over online applications",
+          "body": "College jobseekers are increasingly turning out for on-campus career fairs and waiting in long lines to speak directly with recruiters. Candidates report that face-to-face conversations help them stand out in an uncertain hiring climate where online job portals feel oversaturated.",
           "sources": [
             {
-              "name": "Fortune",
-              "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
             }
           ],
-          "why": "Recruiting budgets are beginning to rebound, which means more open slots as you prepare for sophomore internship cycles."
+          "why": "Putting in the legwork at Merage career events can open doors to internships much faster than relying purely on automated portal submissions."
         },
         {
-          "headline": "Former Deloitte South Asia chief warns frothy IPOs risk market stability",
-          "body": "N. Venkatram warned that artificial intelligence hype and aggressive public listings could damage market discipline. He argued that regulators should act like brakes on a car, providing the control needed to move fast safely.",
+          "headline": "South Korea subsidizes companies to hire young workers in AI roles",
+          "body": "South Korea launched a program paying companies up to 54 million won to hire young jobseekers for AI-related positions. The pilot program aims to counter shrinking entry-level opportunities as companies increasingly favor experienced talent.",
           "sources": [
             {
-              "name": "CNBC TV18",
-              "url": "https://www.cnbctv18.com/business/tata-sons-listing-amicable-settlement-frothy-ipos-n-venkatram-20063718.htm"
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/jobs/story/ai-is-taking-away-entry-level-jobs-south-korea-will-pay-firms-rs-36-lakh-to-hire-them-3071778-2026-12-30"
             }
           ],
-          "why": "Top consultants evaluate market exuberance with strict risk models, an essential mindset if you advise institutional clients."
+          "why": "Keep an eye on how corporate hiring incentives shift as you explore international business models and labor market trends."
+        }
+      ]
+    },
+    {
+      "key": "uci",
+      "title": "UC Irvine",
+      "stories": [
+        {
+          "headline": "UC Irvine men's basketball holds off Long Beach State 59-51",
+          "body": "The Anteaters improved to 11-3 overall and 3-0 in Big West play after edging Long Beach State on Thursday. Harrison Carrington led UCI with 16 points and four steals, while the Anteater bench supplied 47 points to preserve the win.",
+          "sources": [
+            {
+              "name": "Santa Ana Orange County Register",
+              "url": "https://www.ocregister.com/2026/12/31/uc-irvine-men-lean-on-depth-hold-off-long-beach-state/"
+            },
+            {
+              "name": "WTOP",
+              "url": "https://wtop.com/college-sports/2026/12/carringtons-16-lead-uc-irvine-past-long-beach-state-59-51/"
+            }
+          ]
         }
       ]
     },
@@ -161,12 +189,12 @@
       "title": "Tennis",
       "stories": [
         {
-          "headline": "Alexander Zverev and Elena Rybakina lead 2026 prize money charts",
-          "body": "Zverev topped the ATP Tour with approximately $19.98 million in tournament earnings this season. Rybakina led the WTA Tour, while teenager Mirra Andreeva finished second in women's prize money.",
+          "headline": "Ben Shelton opens 2027 at United Cup after four-title breakout season",
+          "body": "Ben Shelton is starting his 2027 season with a United Cup debut after a career-best 2026 campaign. The American captured four tournament titles last year in Dallas, Munich, Stuttgart, and Tokyo, and also reached his first Grand Slam final.",
           "sources": [
             {
-              "name": "NewsX",
-              "url": "https://www.newsx.com/sports/who-were-the-highest-paid-tennis-players-in-2026-alexander-zverev-elena-rybakina-lead-prize-money-charts-301834/"
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/sport/tennis/2027/01/01/tennis-shelton-seeks-to-take-2026-momentum-forward"
             }
           ]
         }
@@ -174,51 +202,55 @@
     }
   ],
   "term": {
-    "name": "Death Cross",
-    "definition": "A chart pattern that occurs when an asset's short-term moving average drops below its long-term moving average. Analysts view it as a warning sign of potential downward price momentum. However, historical data shows the S&P 500 finished higher during 74% of prior death-cross signals.",
+    "name": "Down round",
+    "definition": "A private financing round where an existing company sells new shares at a lower price or valuation than in its preceding round. Zepto took a 19 percent discount relative to its October 2025 pricing to secure pre-IPO capital, signaling that investors are demanding lower entry prices before committing fresh cash.",
     "sources": [
       {
-        "name": "Seeking Alpha",
-        "url": "https://seekingalpha.com/article/4981324-we-end-year-with-death-cross-for-sp500"
+        "name": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/business/zepto-raises-44436-crore-in-first-pre-ipo-funding-tranche-proposed-fresh-issue-size-reduced-to-756564-crore"
+      },
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"
       }
     ]
   },
   "serve": {
-    "headline": "Instinct raised $1B to build consumer AI personal assistants",
-    "body": "Instinct develops autonomous personal assistants designed to handle everyday consumer tasks. The startup raised a $1 billion funding round with backing from venture capital firm M13.",
+    "headline": "Actively raised $68M to deploy sales AI agents",
+    "body": "Actively develops autonomous AI agents designed to automate customer management and sales outreach for enterprises. The company was founded in 2022 by Mihir Garimella and Anshul Gupta.",
     "questions": [
-      "What campus task at UC Irvine could an AI personal assistant handle better than existing student portals?",
-      "If assistants manage schedules automatically, how can a consumer startup keep users engaged inside its app?",
-      "How would you price a personal assistant app for college students with tight budgets?"
+      "What parts of a sales conversation should never be handed off to an automated AI agent?",
+      "If you were selling sales software to local businesses in Orange County, how would you prove measurable ROI?",
+      "How can a college founder validate an enterprise workflow problem before writing software?"
     ],
     "sources": [
       {
-        "name": "Business Insider",
-        "url": "https://www.businessinsider.com/venture-capital-investment-billions-social-media-consumer-ai-agents-connection-2026-12"
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/science/pittsburgh-raised-mihir-garimella-raises-68-million-for-ai-startup-actively/tldr"
       }
     ]
   },
   "emailItems": [
     {
-      "headline": "SpaceX lost Anthropic AI access after secret Grok training",
-      "blurb": "The dispute puts a $3 billion monthly compute deal at risk."
+      "headline": "Zepto takes a 19% valuation cut in its pre-IPO funding round.",
+      "blurb": "The quick-commerce firm raised 444 crore rupees at a discount, dragging rival Swiggy down 8%."
     },
     {
-      "headline": "Tech forward earnings multiples split sharply across leaders",
-      "blurb": "Nvidia trades at 9.5 times forward earnings while CrowdStrike trades near 180 times."
+      "headline": "Anthropic opens data audit after Claude user logs were shared with a vendor.",
+      "blurb": "Two years of user activity went to an anti-fraud firm, prompting new reviews of third-party contracts."
     },
     {
-      "headline": "Inflation jumped to 3.7%, keeping Fed rate hikes on track",
-      "blurb": "Middle East energy shocks pushed prices higher across 2026."
+      "headline": "China releases draft regulations to impose strict penalties on AI developers.",
+      "blurb": "The proposal requires firms to maintain model controls to curb extreme societal risks."
     },
     {
-      "headline": "One-third of employers plan to expand entry-level hiring in 2027",
-      "blurb": "College recruiting budgets are rebounding after a difficult graduate job market."
+      "headline": "College students are waiting in long lines for in-person career fairs.",
+      "blurb": "Applicants are bypassing crowded digital portals to pitch hiring managers face-to-face."
     },
     {
-      "headline": "California mandates automated browser privacy switches for 2027",
-      "blurb": "SB 566 forces web browsers to let users automatically opt out of data sales."
+      "headline": "UC Irvine men's basketball stays undefeated in Big West play.",
+      "blurb": "Harrison Carrington scored 16 points as the Anteaters leaned on their bench to beat Long Beach State 59-51."
     }
   ],
-  "emailQuestion": "What campus task at UC Irvine could an AI personal assistant handle better than existing student portals?"
+  "emailQuestion": "What parts of a sales conversation should never be handed off to an automated AI agent?"
 }
