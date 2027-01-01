@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-31-pm",
+  "slot": "evening",
+  "date": "2026-12-31",
+  "dateLabel": "Thu, Dec 31, 2026",
+  "editionLabel": "Evening edition",
+  "nextLabel": "Next edition: tomorrow, 6:00 AM PT",
+  "generatedAt": "2027-01-01T03:42:10.535Z",
+  "greeting": "Evening, Samrudh.",
+  "preheader": "SpaceX loses Anthropic AI access, 2027 hiring outlook brightens, and tech valuations diverge.",
+  "storyCount": 10,
+  "readMinutes": 3,
+  "scoreboard": {
+    "asOf": "Close, Dec 31",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,266",
+        "change": "−0.90%",
+        "direction": "down"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,493",
+        "change": "−0.96%",
+        "direction": "down"
+      },
+      {
+        "name": "Dow",
+        "value": "49,521",
+        "change": "−0.88%",
+        "direction": "down"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "5.20%",
+        "change": "+14 bp",
+        "direction": "up"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,589",
+        "change": "+1.56%",
+        "direction": "up"
+      }
+    ]
+  },
+  "lead": {
+    "headline": "SpaceX cut off from Anthropic AI after secret Grok training",
+    "body": "SpaceX engineers were locked out of Anthropic's AI models after secretly using them to train Grok. The dispute threatens an AI computing partnership worth roughly $3 billion a month to SpaceX. At the same time, Anthropic's independent landlord TeraWulf closed $5.25 billion in debt to fund data center capacity under its $19 billion lease.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-lost-anthropic-ai-grok-145121259.html"
+      },
+      {
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo"
+      }
+    ],
+    "why": "AI agreements carry strict terms of use and enormous capital stakes. As you evaluate tech deals at Merage, keep in mind that a single contract dispute can jeopardize billions in corporate revenue.",
+    "kicker": "AI Infrastructure + Contracts",
+    "figures": [
+      {
+        "value": "$3B",
+        "label": "Monthly SpaceX compute deal"
+      },
+      {
+        "value": "$19B",
+        "label": "TeraWulf lease value"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "business",
+      "title": "Business & markets",
+      "stories": [
+        {
+          "headline": "Tech forward earnings multiples show stark valuation splits",
+          "body": "Heading into 2027, Nvidia trades at just 9.5 times forward earnings, while Apple trades at 36 times and CrowdStrike sits near 180 times.",
+          "sources": [
+            {
+              "name": "Seeking Alpha",
+              "url": "https://seekingalpha.com/article/4981311-my-top-three-tech-stocks-for-2027"
+            }
+          ],
+          "why": "Comparing forward earnings multiples shows you which tech giants trade on current profitability versus lofty future growth expectations."
+        },
+        {
+          "headline": "Energy price shocks push inflation to 3.7% into year-end",
+          "body": "Consumer price inflation climbed from 2.4% in January to 3.7% in November due to energy disruptions from the Iran war. The rebound in prices has prompted the Federal Reserve to plan additional interest rate hikes in 2027.",
+          "sources": [
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher"
+            }
+          ],
+          "why": "Sustained high interest rates raise the cost of capital for corporate acquisitions and startup debt financing."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Tech & AI",
+      "stories": [
+        {
+          "headline": "California mandates automated privacy opt-out tools in browsers",
+          "body": "Starting in 2027, California's Opt Me Out Act requires all web browsers to offer a setting that sends automated opt-out requests for consumer data sales.",
+          "sources": [
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+            }
+          ],
+          "why": "Consumer tech startups will have to rewrite data tracking and ad attribution strategies to stay compliant with state law."
+        },
+        {
+          "headline": "Microsoft AI chief warns against software that earns money on its own",
+          "body": "Mustafa Suleyman cautioned that regulators and developers must stop autonomous AI models from earning and managing money independently. He noted that systems capable of funding themselves will be far harder to control.",
+          "sources": [
+            {
+              "name": "Los Angeles Times",
+              "url": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027"
+            }
+          ],
+          "why": "Autonomous software agents will face strict compliance guardrails as venture investors look for safe commercial applications."
+        }
+      ]
+    },
+    {
+      "key": "careers",
+      "title": "Consulting & careers",
+      "stories": [
+        {
+          "headline": "One-third of employers plan to increase entry-level hiring in 2027",
+          "body": "A survey of 311 employers by the National Association of Colleges and Employers found that 34% plan to expand entry-level college hiring next year. Growth is led by construction and social services after a tough job market in 2026.",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"
+            }
+          ],
+          "why": "Recruiting budgets are beginning to rebound, which means more open slots as you prepare for sophomore internship cycles."
+        },
+        {
+          "headline": "Former Deloitte South Asia chief warns frothy IPOs risk market stability",
+          "body": "N. Venkatram warned that artificial intelligence hype and aggressive public listings could damage market discipline. He argued that regulators should act like brakes on a car, providing the control needed to move fast safely.",
+          "sources": [
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/business/tata-sons-listing-amicable-settlement-frothy-ipos-n-venkatram-20063718.htm"
+            }
+          ],
+          "why": "Top consultants evaluate market exuberance with strict risk models, an essential mindset if you advise institutional clients."
+        }
+      ]
+    },
+    {
+      "key": "tennis",
+      "title": "Tennis",
+      "stories": [
+        {
+          "headline": "Alexander Zverev and Elena Rybakina lead 2026 prize money charts",
+          "body": "Zverev topped the ATP Tour with approximately $19.98 million in tournament earnings this season. Rybakina led the WTA Tour, while teenager Mirra Andreeva finished second in women's prize money.",
+          "sources": [
+            {
+              "name": "NewsX",
+              "url": "https://www.newsx.com/sports/who-were-the-highest-paid-tennis-players-in-2026-alexander-zverev-elena-rybakina-lead-prize-money-charts-301834/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "term": {
+    "name": "Death Cross",
+    "definition": "A chart pattern that occurs when an asset's short-term moving average drops below its long-term moving average. Analysts view it as a warning sign of potential downward price momentum. However, historical data shows the S&P 500 finished higher during 74% of prior death-cross signals.",
+    "sources": [
+      {
+        "name": "Seeking Alpha",
+        "url": "https://seekingalpha.com/article/4981324-we-end-year-with-death-cross-for-sp500"
+      }
+    ]
+  },
+  "serve": {
+    "headline": "Instinct raised $1B to build consumer AI personal assistants",
+    "body": "Instinct develops autonomous personal assistants designed to handle everyday consumer tasks. The startup raised a $1 billion funding round with backing from venture capital firm M13.",
+    "questions": [
+      "What campus task at UC Irvine could an AI personal assistant handle better than existing student portals?",
+      "If assistants manage schedules automatically, how can a consumer startup keep users engaged inside its app?",
+      "How would you price a personal assistant app for college students with tight budgets?"
+    ],
+    "sources": [
+      {
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com/venture-capital-investment-billions-social-media-consumer-ai-agents-connection-2026-12"
+      }
+    ]
+  },
+  "emailItems": [
+    {
+      "headline": "SpaceX lost Anthropic AI access after secret Grok training",
+      "blurb": "The dispute puts a $3 billion monthly compute deal at risk."
+    },
+    {
+      "headline": "Tech forward earnings multiples split sharply across leaders",
+      "blurb": "Nvidia trades at 9.5 times forward earnings while CrowdStrike trades near 180 times."
+    },
+    {
+      "headline": "Inflation jumped to 3.7%, keeping Fed rate hikes on track",
+      "blurb": "Middle East energy shocks pushed prices higher across 2026."
+    },
+    {
+      "headline": "One-third of employers plan to expand entry-level hiring in 2027",
+      "blurb": "College recruiting budgets are rebounding after a difficult graduate job market."
+    },
+    {
+      "headline": "California mandates automated browser privacy switches for 2027",
+      "blurb": "SB 566 forces web browsers to let users automatically opt out of data sales."
+    }
+  ],
+  "emailQuestion": "What campus task at UC Irvine could an AI personal assistant handle better than existing student portals?"
+}
